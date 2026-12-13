@@ -25,15 +25,18 @@
     <script src="../assets/js/product/filmkit-data.js"></script>
     <script src="../assets/js/product/product-engine.js"></script>
 
+    <!-- IMMERSIVE PHOTOGRAPHY VIEWER -->
+    <link rel="stylesheet" href="assets/css/photo-viewer.css"/>
+    <script src="assets/js/photo-viewer.js"></script>
+
     <style>
         .fk-minimal-container {
             max-width: 1080px;
-            margin: 20px auto;
-            padding: 28px 32px;
-            background-color: var(--portal-surface);
-            border: 1px solid var(--portal-border);
-            border-radius: var(--portal-radius);
-            box-shadow: 0 6px 25px rgba(0, 0, 0, 0.08);
+            margin: 0 auto;
+            padding: 36px 32px;
+            background-color: transparent;
+            border: none;
+            box-shadow: none;
             font-family: var(--filmkit-font-family) !important;
         }
 
@@ -43,17 +46,17 @@
             }
         }
 
-        /* BRAND IDENTITY SCALE (PLUS JAKARTA SANS) */
+        /* BRAND IDENTITY SCALE */
         .fk-header-brand {
             display: flex;
             align-items: center;
-            gap: 14px;
-            margin-bottom: 36px;
+            gap: 16px;
+            margin-bottom: 44px;
         }
 
         .fk-brand-icon {
-            width: 56px;
-            height: 56px;
+            width: 54px;
+            height: 54px;
             border: none;
             object-fit: contain;
             flex-shrink: 0;
@@ -63,18 +66,19 @@
             font-family: var(--filmkit-font-family);
             font-size: 26px;
             font-weight: 700;
-            color: var(--portal-text);
-            letter-spacing: 0.08em;
+            color: var(--filmkit-text-primary, var(--portal-text));
+            letter-spacing: 0.06em;
             text-transform: uppercase;
-            line-height: 1.1;
+            line-height: 1.2;
         }
 
         .fk-brand-sub {
             font-family: var(--filmkit-font-family);
             font-size: 13px;
             font-weight: 400;
-            color: var(--portal-muted);
-            letter-spacing: 0.02em;
+            color: var(--filmkit-text-secondary, var(--portal-muted));
+            letter-spacing: 0;
+            line-height: 1.4;
             margin-top: 2px;
         }
 
@@ -87,37 +91,31 @@
             }
         }
 
-        /* HERO INTRO & JAPANESE MODERN TYPOGRAPHY SCALE */
+        /* HERO INTRO & TYPOGRAPHY REFINEMENT */
         .fk-hero-intro {
-            margin-bottom: 48px;
+            margin-bottom: 52px;
         }
 
-        .fk-headline {
+        .filmkit-headline, .fk-headline {
             font-family: var(--filmkit-font-family);
-            font-size: clamp(36px, 6vw, 76px);
+            font-size: clamp(34px, 6vw, 80px);
             font-weight: 600;
-            color: var(--portal-text);
-            line-height: 1.08;
-            letter-spacing: -0.045em;
+            color: var(--filmkit-text-primary, var(--portal-text));
+            line-height: 1.06;
+            letter-spacing: -0.035em;
             text-transform: none;
-            margin-bottom: 18px;
-        }
-
-        @media (max-width: 640px) {
-            .fk-headline {
-                font-size: clamp(36px, 8vw, 42px);
-            }
+            margin-bottom: 22px;
         }
 
         .fk-description {
             font-family: var(--filmkit-font-family);
-            font-size: 20px;
+            font-size: 19px;
             font-weight: 400;
-            color: var(--portal-muted);
-            letter-spacing: -0.02em;
-            margin-bottom: 28px;
+            color: var(--filmkit-text-secondary, var(--portal-muted));
+            letter-spacing: -0.005em;
+            margin-bottom: 30px;
             line-height: 1.5;
-            max-width: 760px;
+            max-width: 640px;
         }
 
         @media (max-width: 768px) {
@@ -126,14 +124,28 @@
             }
         }
 
+        /* MINIMAL GOOGLE PLAY ACTION BUTTON */
         .fk-cta-btn {
             font-family: var(--filmkit-font-family) !important;
-            padding: 14px 28px;
+            background-color: var(--filmkit-action-background, #171714);
+            color: var(--filmkit-action-text, #ffffff) !important;
+            padding: 14px 26px;
             font-size: 15px;
             font-weight: 600;
-            letter-spacing: -0.01em;
+            letter-spacing: 0;
+            line-height: 1.3;
             text-transform: none;
+            border-radius: 4px;
+            border: none;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
             display: inline-block;
+            text-decoration: none;
+        }
+
+        .fk-cta-btn:hover {
+            background-color: #38BDF8;
+            color: #171714 !important;
+            text-decoration: none;
         }
 
         @media (max-width: 640px) {
@@ -145,22 +157,22 @@
             }
         }
 
-        /* 9-DEMO PHOTOGRAPHY GALLERY GRID */
+        /* 12-PHOTO EDITORIAL GALLERY GRID (4 COLS x 3 ROWS) */
         .fk-gallery-grid {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 14px;
-            margin-bottom: 48px;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 12px;
+            margin-bottom: 52px;
         }
 
-        @media (max-width: 768px) {
+        @media (max-width: 1024px) {
             .fk-gallery-grid {
-                grid-template-columns: repeat(2, 1fr);
+                grid-template-columns: repeat(3, 1fr);
                 gap: 10px;
             }
         }
 
-        @media (max-width: 420px) {
+        @media (max-width: 640px) {
             .fk-gallery-grid {
                 grid-template-columns: repeat(2, 1fr);
                 gap: 8px;
@@ -168,35 +180,36 @@
         }
 
         .fk-gallery-item {
-            background-color: var(--portal-sidebar);
-            border: 1px solid var(--portal-border);
-            border-radius: var(--portal-radius);
+            background-color: transparent;
+            border: none;
             overflow: hidden;
         }
 
         .fk-gallery-item img {
             width: 100%;
-            height: 240px;
+            height: 200px;
             object-fit: cover;
             display: block;
+            border-radius: 2px;
         }
 
-        @media (max-width: 768px) {
+        @media (max-width: 640px) {
             .fk-gallery-item img {
-                height: 160px;
+                height: 140px;
             }
         }
 
         /* MINIMAL FOOTER */
         .fk-minimal-footer {
             font-family: var(--filmkit-font-family);
-            padding-top: 18px;
+            padding-top: 24px;
             text-align: center;
             font-size: 13px;
             font-weight: 400;
-            color: var(--portal-muted);
+            color: var(--filmkit-text-muted, var(--portal-muted));
             letter-spacing: 0;
-            border-top: 1px solid var(--portal-border);
+            line-height: 1.5;
+            border: none;
         }
 
         @media (max-width: 640px) {
@@ -209,7 +222,17 @@
             margin-bottom: 8px;
             display: flex;
             justify-content: center;
-            gap: 16px;
+            gap: 12px;
+        }
+
+        .fk-footer-nav a {
+            color: var(--filmkit-text-secondary, var(--portal-link));
+            text-decoration: none;
+        }
+
+        .fk-footer-nav a:hover {
+            color: var(--portal-link-hover);
+            text-decoration: underline;
         }
     </style>
 </head>
@@ -227,30 +250,33 @@
 
         <!-- 1. HERO INTRO SECTION -->
         <section class="fk-hero-intro">
-            <h1 class="fk-headline">Build your camera.<br/>Find your film.</h1>
+            <h1 class="filmkit-headline">Build your camera.<br/>Find your film.</h1>
             <p class="fk-description">
-                24 cameras. 64 lenses. 100 films. 40 filters.<br/>Make every frame your own.
+                Combine 24 cameras, 64 lenses, 100 films and 40 filters. Discover your own look, right in the viewfinder.
             </p>
-            <a href="https://play.google.com/store/apps/dev?id=4762229976399806756" target="_blank" rel="noopener noreferrer" class="btn-dl fk-cta-btn">Get it on Google Play ↗</a>
+            <a href="https://play.google.com/store/apps/dev?id=4762229976399806756" target="_blank" rel="noopener noreferrer" class="fk-cta-btn">Google Play ↗</a>
         </section>
 
-        <!-- 2. EXPANDED 9-DEMO PHOTOGRAPHY GALLERY GRID -->
+        <!-- 2. 12-PHOTO EDITORIAL PHOTOGRAPHY GALLERY GRID -->
         <section class="fk-gallery-grid">
-            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-01.webp" alt="FILMKIT Demo Photograph — Golden Hour Coast" loading="eager"/></div>
-            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-02.webp" alt="FILMKIT Demo Photograph — Tungsten City Night" loading="eager"/></div>
-            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-03.webp" alt="FILMKIT Demo Photograph — Street Perspective" loading="eager"/></div>
-            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-04.webp" alt="FILMKIT Demo Photograph — Black and White Mono" loading="lazy"/></div>
-            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-05.webp" alt="FILMKIT Demo Photograph — Pastel Mountain Vista" loading="lazy"/></div>
-            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-06.webp" alt="FILMKIT Demo Photograph — Forest Landscape" loading="lazy"/></div>
-            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-07.webp" alt="FILMKIT Demo Photograph — Vintage Sports Car" loading="lazy"/></div>
-            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-08.webp" alt="FILMKIT Demo Photograph — Cinematic City Lights" loading="lazy"/></div>
-            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-09.webp" alt="FILMKIT Demo Photograph — Everyday Life" loading="lazy"/></div>
+            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-01.webp" alt="FILMKIT Photograph — Warm Color Golden Hour" loading="eager"/></div>
+            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-02.webp" alt="FILMKIT Photograph — Tungsten City Night" loading="eager"/></div>
+            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-03.webp" alt="FILMKIT Photograph — Monochrome B&amp;W Street" loading="eager"/></div>
+            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-04.webp" alt="FILMKIT Photograph — Soft Pastel Landscape" loading="eager"/></div>
+            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-05.webp" alt="FILMKIT Photograph — Japanese Everyday Life" loading="lazy"/></div>
+            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-06.webp" alt="FILMKIT Photograph — Vivid Color Automobile" loading="lazy"/></div>
+            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-07.webp" alt="FILMKIT Photograph — Direct Flash Moment" loading="lazy"/></div>
+            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-08.webp" alt="FILMKIT Photograph — Natural Light Interior" loading="lazy"/></div>
+            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-09.webp" alt="FILMKIT Photograph — Muted Mountain Fog" loading="lazy"/></div>
+            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-10.webp" alt="FILMKIT Photograph — Blue Hour Evening" loading="lazy"/></div>
+            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-11.webp" alt="FILMKIT Photograph — Summer Memory Coast" loading="lazy"/></div>
+            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-12.webp" alt="FILMKIT Photograph — Architectural Mono Shadow" loading="lazy"/></div>
         </section>
 
         <!-- 3. MINIMAL FOOTER -->
         <footer class="fk-minimal-footer">
             <nav class="fk-footer-nav">
-                <a href="privacy.html">Privacy Policy</a> |
+                <a href="privacy.html">Privacy Policy</a> ·
                 <a href="support.html">Support</a>
             </nav>
             <div>© 2026 FILMKIT Project. All rights reserved.</div>

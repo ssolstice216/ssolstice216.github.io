@@ -24,6 +24,15 @@ html, html[data-skin="classic-portal"] {
   --font-mono: Consolas, "Courier New", monospace;
   --portal-radius: 0px;
   --max-width: 1040px;
+
+  /* FILMKIT WARM PAPER PALETTE TOKENS */
+  --filmkit-background: #F8F7F2;
+  --filmkit-text-primary: #171714;
+  --filmkit-text-secondary: #55534D;
+  --filmkit-text-muted: #77756F;
+  --filmkit-divider: #DEDDD5;
+  --filmkit-action-background: #171714;
+  --filmkit-action-text: #FFFFFF;
 }
 
 /* Skin 01: Web 1.5 [web-15] (Transitional 2002–2006) */
