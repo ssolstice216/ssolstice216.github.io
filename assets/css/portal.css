@@ -1,5 +1,11 @@
-/* SSOLSTICE PRODUCTION DESIGN SYSTEM — CONCEPT B: CLASSIC SOFTWARE PORTAL */
-:root {
+/* SSOLSTICE PRODUCTION DESIGN SYSTEM — MULTI-SKIN ARCHITECTURE */
+
+/* --------------------------------------------------------------------------
+   GLOBAL SKIN REGISTRY & TOKENS (9 SKIN DEFINITIONS)
+   -------------------------------------------------------------------------- */
+
+/* Skin 00: Classic Software Portal (Default) [classic-portal] */
+html, html[data-skin="classic-portal"] {
   --portal-bg: #ece9d8;
   --portal-surface: #ffffff;
   --portal-sidebar: #f4f3ee;
@@ -7,17 +13,165 @@
   --portal-header-end: #003399;
   --portal-header-blue: #0046a6;
   --portal-border: #7f9db9;
-  --portal-border-light: #e5e5e0;
   --portal-gray-bar: #e0ded0;
   --portal-link: #0000cc;
   --portal-link-hover: #ff0000;
   --portal-text: #000000;
   --portal-muted: #555555;
+  --portal-tr-even: #fcfbf7;
+  --portal-tr-hover: #f0f6ff;
   --font-main: Tahoma, Verdana, Arial, sans-serif;
   --font-mono: Consolas, "Courier New", monospace;
   --max-width: 1040px;
 }
 
+/* Skin 01: Web 1.5 [web-15] (Transitional 2002–2006) */
+html[data-skin="web-15"] {
+  --portal-bg: #e8ecf0;
+  --portal-surface: #ffffff;
+  --portal-sidebar: #f0f4f8;
+  --portal-header-start: #2b5b84;
+  --portal-header-end: #1a3c5a;
+  --portal-header-blue: #2b5b84;
+  --portal-border: #b0c4de;
+  --portal-gray-bar: #dce4ec;
+  --portal-link: #1d4ed8;
+  --portal-link-hover: #dc2626;
+  --portal-text: #1e293b;
+  --portal-muted: #475569;
+  --portal-tr-even: #f8fafc;
+  --portal-tr-hover: #e0f2fe;
+}
+
+/* Skin 02: Frutiger Metro [frutiger-metro] (Vector Colors 2005–2010) */
+html[data-skin="frutiger-metro"] {
+  --portal-bg: #f0fdf4;
+  --portal-surface: #ffffff;
+  --portal-sidebar: #ecfdf5;
+  --portal-header-start: #0284c7;
+  --portal-header-end: #0369a1;
+  --portal-header-blue: #0284c7;
+  --portal-border: #86efac;
+  --portal-gray-bar: #dcfce7;
+  --portal-link: #0369a1;
+  --portal-link-hover: #ea580c;
+  --portal-text: #0f172a;
+  --portal-muted: #334155;
+  --portal-tr-even: #f0fdf4;
+  --portal-tr-hover: #dbeafe;
+}
+
+/* Skin 03: Frutiger Corporate [frutiger-corporate] (Enterprise Tech 2003–2010) */
+html[data-skin="frutiger-corporate"] {
+  --portal-bg: #e5e7eb;
+  --portal-surface: #ffffff;
+  --portal-sidebar: #f3f4f6;
+  --portal-header-start: #0f4c81;
+  --portal-header-end: #1b365d;
+  --portal-header-blue: #0f4c81;
+  --portal-border: #9ca3af;
+  --portal-gray-bar: #d1d5db;
+  --portal-link: #0f4c81;
+  --portal-link-hover: #d97706;
+  --portal-text: #111827;
+  --portal-muted: #4b5563;
+  --portal-tr-even: #f9fafb;
+  --portal-tr-hover: #e0f2fe;
+}
+
+/* Skin 04: Y2K Futurism [y2k-futurism] (Metallic Silver & Cyan 1998–2004) */
+html[data-skin="y2k-futurism"] {
+  --portal-bg: #090b10;
+  --portal-surface: #121620;
+  --portal-sidebar: #181d2a;
+  --portal-header-start: #1e293b;
+  --portal-header-end: #0f172a;
+  --portal-header-blue: #00f0ff;
+  --portal-border: #2dd4bf;
+  --portal-gray-bar: #1e293b;
+  --portal-link: #00f0ff;
+  --portal-link-hover: #a3ff12;
+  --portal-text: #e2e8f0;
+  --portal-muted: #94a3b8;
+  --portal-tr-even: #161b26;
+  --portal-tr-hover: #1e293b;
+}
+
+/* Skin 05: Neo-GeoCities [neo-geocities] (Handcrafted Personal Web 1996–2003) */
+html[data-skin="neo-geocities"] {
+  --portal-bg: #1a102f;
+  --portal-surface: #241745;
+  --portal-sidebar: #2d1d56;
+  --portal-header-start: #7e22ce;
+  --portal-header-end: #581c87;
+  --portal-header-blue: #c084fc;
+  --portal-border: #c084fc;
+  --portal-gray-bar: #3b256e;
+  --portal-link: #38bdf8;
+  --portal-link-hover: #f472b6;
+  --portal-text: #f3e8ff;
+  --portal-muted: #c084fc;
+  --portal-tr-even: #2b1b54;
+  --portal-tr-hover: #3b256e;
+}
+
+/* Skin 06: Neo-Web 1.0 [neo-web-10] (Minimal Academic / IndieWeb) */
+html[data-skin="neo-web-10"] {
+  --portal-bg: #fcfcfc;
+  --portal-surface: #ffffff;
+  --portal-sidebar: #fafafa;
+  --portal-header-start: #111111;
+  --portal-header-end: #222222;
+  --portal-header-blue: #0000cc;
+  --portal-border: #111111;
+  --portal-gray-bar: #f0f0f0;
+  --portal-link: #0000cc;
+  --portal-link-hover: #ff0000;
+  --portal-text: #000000;
+  --portal-muted: #666666;
+  --portal-tr-even: #f7f7f7;
+  --portal-tr-hover: #e8e8e8;
+}
+
+/* Skin 07: Japanese Tech Retro [japanese-tech-retro] (Sony/Canon Tech 1998–2008) */
+html[data-skin="japanese-tech-retro"] {
+  --portal-bg: #f4f4f0;
+  --portal-surface: #ffffff;
+  --portal-sidebar: #fafaf7;
+  --portal-header-start: #003399;
+  --portal-header-end: #002266;
+  --portal-header-blue: #003399;
+  --portal-border: #cccccc;
+  --portal-gray-bar: #e5e5e0;
+  --portal-link: #003399;
+  --portal-link-hover: #cc0000;
+  --portal-text: #111111;
+  --portal-muted: #666666;
+  --portal-tr-even: #f9f9f5;
+  --portal-tr-hover: #eaf0fa;
+}
+
+/* Skin 08: Digital Industrial [digital-industrial] (Pro Optics & Equipment) */
+html[data-skin="digital-industrial"] {
+  --portal-bg: #111317;
+  --portal-surface: #1a1d24;
+  --portal-sidebar: #222630;
+  --portal-header-start: #2a2f3d;
+  --portal-header-end: #181b22;
+  --portal-header-blue: #f5c518;
+  --portal-border: #3b4252;
+  --portal-gray-bar: #252a36;
+  --portal-link: #f5c518;
+  --portal-link-hover: #38bdf8;
+  --portal-text: #e5e9f0;
+  --portal-muted: #8892b0;
+  --portal-tr-even: #20242f;
+  --portal-tr-hover: #2e3440;
+}
+
+/* --------------------------------------------------------------------------
+   CORE LAYOUT & RESET
+   -------------------------------------------------------------------------- */
 *, *::before, *::after {
   box-sizing: border-box;
   margin: 0;
@@ -51,7 +205,7 @@ a:hover {
   color: var(--portal-link-hover);
 }
 
-a:focus-visible, button:focus-visible, input:focus-visible {
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible {
   outline: 2px solid var(--portal-header-blue);
   outline-offset: 2px;
 }
@@ -129,7 +283,8 @@ img {
   border: 1px solid var(--portal-border);
   border-radius: 2px;
   width: 220px;
-  background-color: #ffffff;
+  background-color: var(--portal-surface);
+  color: var(--portal-text);
 }
 
 .cat-tabs-row {
@@ -140,13 +295,13 @@ img {
 }
 
 .cat-tab-btn {
-  background: linear-gradient(to bottom, #ffffff 0%, #ece9d8 100%);
+  background: linear-gradient(to bottom, var(--portal-surface) 0%, var(--portal-gray-bar) 100%);
   border: 1px solid var(--portal-border);
   padding: 3px 8px;
   font-size: 10px;
   font-weight: bold;
   cursor: pointer;
-  color: #000000;
+  color: var(--portal-text);
 }
 
 .cat-tab-btn:hover, .cat-tab-btn.active {
@@ -192,15 +347,16 @@ img {
 }
 
 .sidebar-box-head {
-  background: linear-gradient(to bottom, #f0f0e0 0%, #e0ded0 100%);
+  background: linear-gradient(to bottom, var(--portal-surface) 0%, var(--portal-gray-bar) 100%);
   font-weight: bold;
   padding: 5px 8px;
   border-bottom: 1px solid var(--portal-border);
-  color: #333333;
+  color: var(--portal-text);
 }
 
 .sidebar-box-body {
   padding: 8px;
+  color: var(--portal-text);
 }
 
 .cat-list {
@@ -223,14 +379,16 @@ img {
 /* MAIN DIRECTORY CONTENT */
 .portal-main {
   padding: 14px;
+  background-color: var(--portal-surface);
 }
 
 .notice-banner {
-  background-color: #ffffcc;
-  border: 1px solid #e6e600;
+  background-color: var(--portal-sidebar);
+  border: 1px solid var(--portal-border);
   padding: 8px 12px;
   margin-bottom: 14px;
   font-size: 11px;
+  color: var(--portal-text);
 }
 
 .section-title-bar {
@@ -252,22 +410,25 @@ img {
   border-collapse: collapse;
   border: 1px solid var(--portal-border);
   margin-bottom: 14px;
+  background-color: var(--portal-surface);
 }
 
 .directory-table th {
-  background: linear-gradient(to bottom, #ffffff 0%, #e0ded0 100%);
+  background: linear-gradient(to bottom, var(--portal-surface) 0%, var(--portal-gray-bar) 100%);
   border: 1px solid var(--portal-border);
   padding: 6px 8px;
   text-align: left;
   font-weight: bold;
   font-size: 11px;
   vertical-align: middle;
+  color: var(--portal-text);
 }
 
 .directory-table td {
-  border: 1px solid #e8e8e0;
+  border: 1px solid var(--portal-border);
   padding: 8px;
   vertical-align: middle;
+  color: var(--portal-text);
 }
 
 .directory-table tbody tr {
@@ -275,11 +436,11 @@ img {
 }
 
 .directory-table tr:nth-child(even) {
-  background-color: #fcfbf7;
+  background-color: var(--portal-tr-even);
 }
 
 .directory-table tr:hover {
-  background-color: #f0f6ff;
+  background-color: var(--portal-tr-hover);
 }
 
 .col-name { width: 28%; }
@@ -379,15 +540,15 @@ img {
 
 /* BEVELED BUTTONS */
 .btn-dl {
-  background: linear-gradient(to bottom, #ffffff 0%, #ece9d8 100%);
+  background: linear-gradient(to bottom, var(--portal-surface) 0%, var(--portal-gray-bar) 100%);
   border: 1px solid var(--portal-border);
   padding: 4px 10px;
   font-size: 10px;
   font-weight: bold;
-  color: #000000;
+  color: var(--portal-text);
   display: inline-block;
   text-decoration: none;
-  box-shadow: 1px 1px 0 #ffffff inset;
+  box-shadow: 1px 1px 0 rgba(255,255,255,0.6) inset;
   cursor: pointer;
   white-space: nowrap;
 }
@@ -399,11 +560,11 @@ img {
   text-decoration: none;
 }
 
-/* FOOTER */
+/* FOOTER & SKIN SWITCHER */
 .portal-footer {
   background-color: var(--portal-gray-bar);
   border-top: 1px solid var(--portal-border);
-  padding: 12px 16px;
+  padding: 14px 16px;
   text-align: center;
   font-size: 10px;
   color: var(--portal-muted);
@@ -411,9 +572,34 @@ img {
 
 .portal-footer nav {
   margin-top: 6px;
+  margin-bottom: 12px;
   display: flex;
   justify-content: center;
   gap: 12px;
+}
+
+.skin-switcher-bar {
+  border-top: 1px solid var(--portal-border);
+  padding-top: 10px;
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-family: var(--font-mono);
+  font-size: 10px;
+}
+
+.skin-select {
+  font-family: var(--font-main);
+  font-size: 10px;
+  font-weight: bold;
+  padding: 3px 6px;
+  border: 1px solid var(--portal-border);
+  background-color: var(--portal-surface);
+  color: var(--portal-text);
+  border-radius: 2px;
 }
 
 /* ACCESSIBILITY & MOTION */

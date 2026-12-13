@@ -8,6 +8,7 @@
     <title>Privacy Policy — S²olstice Studio</title>
     <link rel="icon" type="image/webp" href="icon_filroll.webp"/>
     <link rel="stylesheet" href="assets/css/portal.css"/>
+    <script src="assets/js/skin-engine.js"></script>
 
     <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-BVWXG7SHHD"></script>
@@ -234,6 +235,21 @@
                 <a href="terms.html">Terms of Service</a> |
                 <a href="privacy.html">Privacy Policy</a>
             </nav>
+            <div class="skin-switcher-bar">
+                <span>Website Skin:</span>
+                <select id="global-skin-select" class="skin-select" onchange="changeWebsiteSkin(this.value)">
+                    <option value="classic-portal">Classic Software Portal (Default)</option>
+                    <option value="web-15">Web 1.5 (2002–2006)</option>
+                    <option value="frutiger-metro">Frutiger Metro (2005–2010)</option>
+                    <option value="frutiger-corporate">Frutiger Corporate (2003–2010)</option>
+                    <option value="y2k-futurism">Y2K Futurism (1998–2004)</option>
+                    <option value="neo-geocities">Neo-GeoCities (1996–2003)</option>
+                    <option value="neo-web-10">Neo-Web 1.0 (Academic Minimal)</option>
+                    <option value="japanese-tech-retro">Japanese Tech Retro (1998–2008)</option>
+                    <option value="digital-industrial">Digital Industrial (Pro Optics)</option>
+                </select>
+                <button class="btn-dl" onclick="resetWebsiteSkin()">Reset</button>
+            </div>
         </footer>
     </div>
 </body>
