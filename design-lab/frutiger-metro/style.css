@@ -1,0 +1,449 @@
+/* SSOLSTICE FRUTIGER METRO STYLESHEET (2004–2012 ERA) */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #F5F5EF;
+  color: #1a1a24;
+  font-family: "Trebuchet MS", "Century Gothic", "Segoe UI", Arial, sans-serif;
+  font-size: 12px;
+  line-height: 1.5;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  color: #00B8E4;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  color: #EC2185;
+  text-decoration: underline;
+}
+
+/* METRO CONTAINER */
+.metro-wrapper {
+  max-width: 1280px;
+  margin: 12px auto;
+  background-color: #FFFFFF;
+  border: 2px solid #34318A;
+  box-shadow: 0 10px 30px rgba(52, 49, 138, 0.15);
+}
+
+/* GRAPHIC MASTHEAD */
+.metro-masthead {
+  padding: 16px 28px;
+  background: #FFFFFF;
+  border-bottom: 3px solid #34318A;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.metro-brand h1 {
+  font-size: 28px;
+  font-weight: bold;
+  letter-spacing: -1px;
+  color: #34318A;
+  text-transform: uppercase;
+}
+
+.metro-brand h1 span.pink { color: #EC2185; }
+.metro-brand h1 span.cyan { color: #00B8E4; }
+
+.metro-tagline {
+  font-size: 11px;
+  color: #A4D900;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin-top: 2px;
+  background: #34318A;
+  display: inline-block;
+  padding: 2px 8px;
+}
+
+.metro-top-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 11px;
+}
+
+.metro-search-group {
+  display: flex;
+  gap: 4px;
+}
+
+.metro-search-input {
+  font-family: "Trebuchet MS", sans-serif;
+  font-size: 11px;
+  padding: 5px 10px;
+  border: 2px solid #34318A;
+  width: 200px;
+  background: #FFFFFF;
+}
+
+.metro-search-btn {
+  background: #EC2185;
+  color: #FFFFFF;
+  border: 2px solid #EC2185;
+  font-family: "Trebuchet MS", sans-serif;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 5px 14px;
+  cursor: pointer;
+}
+
+.metro-search-btn:hover {
+  background: #A4D900;
+  border-color: #A4D900;
+  color: #1a1a24;
+}
+
+/* COMPACT HORIZONTAL TEXT NAVIGATION BAR */
+.metro-nav-bar {
+  background: #34318A;
+  padding: 0 20px;
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+}
+
+.metro-nav-tab {
+  color: #FFFFFF;
+  padding: 10px 18px;
+  font-size: 11px;
+  font-weight: bold;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.metro-nav-tab:hover, .metro-nav-tab.active {
+  background-color: #EC2185;
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+/* VECTOR ARTWORK HERO BANNER */
+.metro-hero-banner {
+  background: linear-gradient(135deg, #34318A 0%, #00B8E4 50%, #EC2185 100%);
+  color: #FFFFFF;
+  padding: 36px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  min-height: 340px;
+}
+
+.metro-hero-copy {
+  max-width: 600px;
+  z-index: 2;
+}
+
+.metro-hero-copy h2 {
+  font-size: 42px;
+  font-weight: 900;
+  letter-spacing: -1.5px;
+  line-height: 1.05;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+}
+
+.metro-hero-copy p {
+  font-size: 14px;
+  color: #F5F5EF;
+  margin-bottom: 24px;
+  font-weight: 500;
+}
+
+.metro-hero-btn {
+  background: #A4D900;
+  color: #1a1a24;
+  border: none;
+  font-size: 13px;
+  font-weight: bold;
+  padding: 10px 22px;
+  text-decoration: none;
+  display: inline-block;
+  box-shadow: 4px 4px 0 #34318A;
+}
+
+.metro-hero-btn:hover {
+  background: #FF841B;
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+/* VECTOR ARTWORK DECORATION BOX */
+.metro-hero-vector-box {
+  z-index: 2;
+  position: relative;
+}
+
+/* ASYMMETRIC CATEGORY DISCOVERY MOSAIC (GRID) */
+.metro-mosaic-section {
+  padding: 28px;
+  background-color: #F5F5EF;
+  border-bottom: 3px solid #34318A;
+}
+
+.mosaic-title {
+  font-size: 18px;
+  font-weight: bold;
+  color: #34318A;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  letter-spacing: -0.5px;
+}
+
+.metro-mosaic-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: minmax(140px, auto);
+  gap: 16px;
+}
+
+@media (max-width: 960px) {
+  .metro-mosaic-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .metro-mosaic-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* MOSAIC MODULE VARIATIONS */
+.mosaic-card {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 2px solid #34318A;
+  color: #FFFFFF;
+  position: relative;
+  overflow: hidden;
+}
+
+.mosaic-card.hero-span {
+  grid-column: span 2;
+  grid-row: span 2;
+  background: linear-gradient(135deg, #34318A 0%, #00B8E4 100%);
+}
+
+.mosaic-card.medium-magenta {
+  grid-column: span 2;
+  background: linear-gradient(135deg, #EC2185 0%, #34318A 100%);
+}
+
+.mosaic-card.medium-orange {
+  grid-column: span 1;
+  background: linear-gradient(135deg, #FF841B 0%, #EC2185 100%);
+}
+
+.mosaic-card.small-cyan {
+  grid-column: span 1;
+  background: linear-gradient(135deg, #00B8E4 0%, #34318A 100%);
+}
+
+.mosaic-card.small-indigo {
+  grid-column: span 1;
+  background: linear-gradient(135deg, #34318A 0%, #A4D900 100%);
+}
+
+.mosaic-head {
+  font-size: 18px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.mosaic-count {
+  font-size: 12px;
+  font-weight: bold;
+  background: #FFFFFF;
+  color: #34318A;
+  padding: 2px 8px;
+  display: inline-block;
+  margin-top: 4px;
+}
+
+.mosaic-desc {
+  font-size: 11px;
+  margin: 8px 0;
+  opacity: 0.95;
+}
+
+.mosaic-btn {
+  background: #FFFFFF;
+  color: #34318A;
+  font-size: 10px;
+  font-weight: bold;
+  padding: 5px 12px;
+  text-decoration: none;
+  align-self: flex-start;
+  margin-top: 10px;
+}
+
+.mosaic-btn:hover {
+  background: #A4D900;
+  color: #1a1a24;
+}
+
+/* FULL-WIDTH CREATIVE APPLICATION COLLECTIONS */
+.metro-main-content {
+  padding: 28px;
+}
+
+.metro-collection-block {
+  margin-bottom: 36px;
+}
+
+.metro-collection-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 3px solid #34318A;
+  padding-bottom: 6px;
+  margin-bottom: 16px;
+}
+
+.metro-collection-head h3 {
+  font-size: 18px;
+  font-weight: bold;
+  color: #34318A;
+  text-transform: uppercase;
+}
+
+.metro-collection-head span {
+  font-size: 12px;
+  font-weight: bold;
+  color: #EC2185;
+}
+
+/* PRODUCT STRIPS (HORIZONTAL COMPACT LIST) */
+.metro-product-strip {
+  background: #FFFFFF;
+  border: 2px solid #34318A;
+  padding: 12px 16px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.metro-product-strip:hover {
+  border-color: #EC2185;
+  background-color: #F5F5EF;
+}
+
+.metro-strip-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex: 1;
+}
+
+.metro-strip-left img {
+  width: 44px;
+  height: 44px;
+  border-radius: 6px;
+  border: 1px solid #34318A;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.metro-strip-name {
+  font-size: 13px;
+  font-weight: bold;
+  color: #34318A;
+}
+
+.metro-strip-desc {
+  font-size: 11px;
+  color: #555555;
+  margin-top: 2px;
+}
+
+.metro-tag {
+  display: inline-block;
+  font-size: 9px;
+  font-weight: bold;
+  padding: 2px 6px;
+  color: #FFFFFF;
+  background: #34318A;
+  margin-left: 6px;
+}
+
+.metro-tag.free { background: #A4D900; color: #1a1a24; }
+.metro-tag.paid { background: #FF841B; }
+
+.metro-action-btn {
+  background: #EC2185;
+  color: #FFFFFF;
+  border: 2px solid #EC2185;
+  padding: 6px 14px;
+  font-size: 10px;
+  font-weight: bold;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.metro-action-btn:hover {
+  background: #A4D900;
+  color: #1a1a24;
+  border-color: #A4D900;
+  text-decoration: none;
+}
+
+/* STUDIO INFORMATION SECTION */
+.metro-studio-section {
+  background-color: #F5F5EF;
+  border: 2px solid #34318A;
+  padding: 24px;
+  margin-top: 10px;
+}
+
+.metro-studio-section h3 {
+  font-size: 18px;
+  font-weight: bold;
+  color: #34318A;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+/* MULTICOLOR GRAPHIC SEPARATOR BAR ABOVE FOOTER */
+.multicolor-bar {
+  height: 6px;
+  background: linear-gradient(to right, #00B8E4 0%, #A4D900 25%, #EC2185 50%, #FF841B 75%, #34318A 100%);
+  width: 100%;
+}
+
+/* COLOR-BLOCK FOOTER */
+.metro-footer {
+  background-color: #34318A;
+  color: #FFFFFF;
+  padding: 24px;
+  text-align: center;
+  font-size: 11px;
+}
+
+.metro-footer nav {
+  margin: 12px 0;
+}
+
+.metro-footer nav a {
+  color: #A4D900;
+  margin: 0 8px;
+  font-weight: bold;
+}

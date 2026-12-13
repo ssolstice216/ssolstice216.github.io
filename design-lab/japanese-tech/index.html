@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>S²olstice Studio — Japanese Tech Retro Catalogue (1998–2008)</title>
+    <link rel="icon" type="image/webp" href="../../icon_filroll.webp"/>
+    <link rel="stylesheet" href="style.css"/>
+    <script src="catalogue.js"></script>
+</head>
+<body>
+
+    <!-- 1. TOP RED ACCENT LINE -->
+    <div class="top-red-line"></div>
+
+    <div class="catalogue-container">
+        <!-- 2 & 3. MASTHEAD -->
+        <header class="jp-masthead">
+            <div class="jp-brand">
+                <h1>S²olstice <span>Studio</span></h1>
+                <div class="jp-tagline">INDEPENDENT DIGITAL SOFTWARE // OPTICS &amp; TOOLS</div>
+            </div>
+
+            <div class="jp-top-links">
+                <a href="https://play.google.com/store/apps/dev?id=4762229976399806756" target="_blank" rel="noopener noreferrer">Developer Profile ↗</a>
+                <a href="../../help.html">Support</a>
+                <div class="jp-search-form">
+                    <input type="text" id="jp-search-input" class="jp-search-input" placeholder="Search product model..." onkeyup="searchCatalogue()"/>
+                    <button class="jp-search-btn" onclick="searchCatalogue()">SEARCH</button>
+                </div>
+            </div>
+        </header>
+
+        <!-- 4. PRODUCT NAVIGATION BAR -->
+        <nav class="jp-product-nav">
+            <a href="#" class="jp-nav-item active" onclick="filterCatalogueNav('all', this); return false;">ALL PRODUCTS (21)</a>
+            <a href="#" class="jp-nav-item" onclick="filterCatalogueNav('camera', this); return false;">CAMERA &amp; PHOTOGRAPHY (9)</a>
+            <a href="#" class="jp-nav-item" onclick="filterCatalogueNav('film', this); return false;">FILM &amp; RETRO (6)</a>
+            <a href="#" class="jp-nav-item" onclick="filterCatalogueNav('field', this); return false;">FIELD &amp; SURVEY (1)</a>
+            <a href="#" class="jp-nav-item" onclick="filterCatalogueNav('reading', this); return false;">READING &amp; MEDIA (2)</a>
+            <a href="#" class="jp-nav-item" onclick="filterCatalogueNav('utility', this); return false;">UTILITIES &amp; SECURITY (3)</a>
+        </nav>
+
+        <!-- 5. COLLECTION BANNER -->
+        <section class="jp-hero-banner">
+            <div>
+                <div class="jp-hero-title">Tools for image makers.</div>
+                <div class="jp-hero-subtitle">Professional Android optics, analog film emulation, and creative software catalogue.</div>
+            </div>
+            <div style="font-family: Arial, sans-serif; font-size: 10px; color: #666; font-weight: bold; text-align: right;">
+                MODEL YEAR 2026<br/>S²OLSTICE OPTICS LAB
+            </div>
+        </section>
+
+        <!-- BREADCRUMB NAV -->
+        <div class="jp-breadcrumb">
+            Catalog / <strong id="jp-breadcrumb-cat">ALL PRODUCTS</strong>
+        </div>
+
+        <!-- MAIN CATALOGUE CONTENT -->
+        <main class="jp-catalogue-main">
+
+            <!-- SECTION 01: CAMERA & PHOTOGRAPHY -->
+            <div class="jp-category-block" data-sec-category="camera">
+                <div class="jp-category-head">
+                    <span class="jp-category-num">01</span>
+                    <span class="jp-category-title">CAMERA &amp; PHOTOGRAPHY</span>
+                    <span class="jp-category-count">[9 Products]</span>
+                </div>
+                <hr class="jp-divider"/>
+
+                <div class="jp-grid-3col">
+                    <!-- WTFC -->
+                    <div class="jp-product-card" data-search="wtfc camera raw dng manual com.s2.camera">
+                        <div class="jp-display-area">
+                            <img src="../../wtfc_icon.svg" alt="WTFC"/>
+                        </div>
+                        <div class="jp-info-area">
+                            <div class="jp-product-name"><a href="https://play.google.com/store/apps/details?id=com.s2.camera" target="_blank" rel="noopener noreferrer">WTFC: RAW &amp; Manual Camera</a></div>
+                            <div class="jp-product-desc">Free unlimited RAW DNG capture, manual camera controls, video HDR, zebra exposure monitoring &amp; LUT color library.</div>
+                            <div class="jp-spec-meta">
+                                <span>SYSTEM: ANDROID</span>
+                                <span class="jp-badge pro">FREE / PRO</span>
+                            </div>
+                        </div>
+                        <div class="jp-action-area">
+                            <a href="https://play.google.com/store/apps/details?id=com.s2.camera" target="_blank" rel="noopener noreferrer" class="jp-catalog-btn">CATALOGUE DIRECT ↗</a>
+                        </div>
+                    </div>
+
+                    <!-- Manual 2 -->
+                    <div class="jp-product-card" data-search="manual 2 pro manual camera exposure com.ssolstice.camera.manual">
+                        <div class="jp-display-area">
+                            <img src="../../icon_manual.webp" alt="Manual 2"/>
+                        </div>
+                        <div class="jp-info-area">
+                            <div class="jp-product-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.camera.manual" target="_blank" rel="noopener noreferrer">Manual 2 - Pro Manual Camera</a></div>
+                            <div class="jp-product-desc">Pure manual exposure control camera for Android photography enthusiasts and professionals.</div>
+                            <div class="jp-spec-meta">
+                                <span>SYSTEM: ANDROID</span>
+                                <span class="jp-badge pro">FREE / PRO</span>
+                            </div>
+                        </div>
+                        <div class="jp-action-area">
+                            <a href="https://play.google.com/store/apps/details?id=com.ssolstice.camera.manual" target="_blank" rel="noopener noreferrer" class="jp-catalog-btn">CATALOGUE DIRECT ↗</a>
+                        </div>
+                    </div>
+
+                    <!-- DualView -->
+                    <div class="jp-product-card" data-search="dual camera pip dualview com.ssolstice.dualcamera">
+                        <div class="jp-display-area">
+                            <img src="../../logo_dualview.webp" alt="DualView"/>
+                        </div>
+                        <div class="jp-info-area">
+                            <div class="jp-product-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.dualcamera" target="_blank" rel="noopener noreferrer">Dual Camera &amp; PiP - DualView</a></div>
+                            <div class="jp-product-desc">Dual camera picture-in-picture recording for simultaneous front and rear camera video capture.</div>
+                            <div class="jp-spec-meta">
+                                <span>SYSTEM: ANDROID</span>
+                                <span class="jp-badge">FREE</span>
+                            </div>
+                        </div>
+                        <div class="jp-action-area">
+                            <a href="https://play.google.com/store/apps/details?id=com.ssolstice.dualcamera" target="_blank" rel="noopener noreferrer" class="jp-catalog-btn">CATALOGUE DIRECT ↗</a>
+                        </div>
+                    </div>
+
+                    <!-- AuraRAW -->
+                    <div class="jp-product-card" data-search="auraraw pro manual camera raw zebra com.s2olstice.auraraw.camera">
+                        <div class="jp-display-area">
+                            <img src="../../icon_auraraw.webp" alt="AuraRAW"/>
+                        </div>
+                        <div class="jp-info-area">
+                            <div class="jp-product-name"><a href="https://play.google.com/store/apps/details?id=com.s2olstice.auraraw.camera" target="_blank" rel="noopener noreferrer">AuraRAW – Pro Manual Camera</a></div>
+                            <div class="jp-product-desc">Pro RAW camera &amp; exposure monitor with focus peaking, zebra striping, and hardware controls.</div>
+                            <div class="jp-spec-meta">
+                                <span>SYSTEM: ANDROID</span>
+                                <span class="jp-badge pro">FREE / PRO</span>
+                            </div>
+                        </div>
+                        <div class="jp-action-area">
+                            <a href="https://play.google.com/store/apps/details?id=com.s2olstice.auraraw.camera" target="_blank" rel="noopener noreferrer" class="jp-catalog-btn">CATALOGUE DIRECT ↗</a>
+                        </div>
+                    </div>
+
+                    <!-- AuraPro -->
+                    <div class="jp-product-card" data-search="aurapro manual camera pro exposure com.s2olstice.aurapro">
+                        <div class="jp-display-area">
+                            <img src="../../icon_auraraw.webp" alt="AuraPro"/>
+                        </div>
+                        <div class="jp-info-area">
+                            <div class="jp-product-name"><a href="https://play.google.com/store/apps/details?id=com.s2olstice.aurapro" target="_blank" rel="noopener noreferrer">AuraPro – Manual Camera</a></div>
+                            <div class="jp-product-desc">Professional manual camera offering uncompressed exposure monitoring, histogram, and fine controls.</div>
+                            <div class="jp-spec-meta">
+                                <span>SYSTEM: ANDROID</span>
+                                <span class="jp-badge paid">₫258,000</span>
+                            </div>
+                        </div>
+                        <div class="jp-action-area">
+                            <a href="https://play.google.com/store/apps/details?id=com.s2olstice.aurapro" target="_blank" rel="noopener noreferrer" class="jp-catalog-btn">CATALOGUE DIRECT ↗</a>
+                        </div>
+                    </div>
+
+                    <!-- Photino -->
+                    <div class="jp-product-card" data-search="photino camegram vintage film camera com.s2.camegram">
+                        <div class="jp-display-area">
+                            <img src="https://play-lh.googleusercontent.com/ughQ4XrBwBd1vawIxzGjh7XIMGISmkwKZlJ-5NVNmgPVXdhRYe1mSuKSiFVoV3tFcc2Oh7qDXt1YfLxIu2IU=w480-h960-rw" alt="Photino"/>
+                        </div>
+                        <div class="jp-info-area">
+                            <div class="jp-product-name"><a href="https://play.google.com/store/apps/details?id=com.s2.camegram" target="_blank" rel="noopener noreferrer">Photino - Vintage Film Camera</a></div>
+                            <div class="jp-product-desc">Creative camera filter app for artistic photo effects and retro film color presets.</div>
+                            <div class="jp-spec-meta">
+                                <span>SYSTEM: ANDROID</span>
+                                <span class="jp-badge">FREE</span>
+                            </div>
+                        </div>
+                        <div class="jp-action-area">
+                            <a href="https://play.google.com/store/apps/details?id=com.s2.camegram" target="_blank" rel="noopener noreferrer" class="jp-catalog-btn">CATALOGUE DIRECT ↗</a>
+                        </div>
+                    </div>
+
+                    <!-- Darkmagic -->
+                    <div class="jp-product-card" data-search="darkmagic camera pro manual darkroom com.ssolstice.darkmagic.camera">
+                        <div class="jp-display-area">
+                            <img src="https://play-lh.googleusercontent.com/O2VoL8LTn96fQYp2Axtyvgafsg3d3Tw11EQZ7n8L_PCjBve05swCRKsz-zEOXbJlC9_hDI4X8ODD5lsN9MSqXNg=w480-h960-rw" alt="Darkmagic"/>
+                        </div>
+                        <div class="jp-info-area">
+                            <div class="jp-product-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.darkmagic.camera" target="_blank" rel="noopener noreferrer">Darkmagic Camera: Pro Manual</a></div>
+                            <div class="jp-product-desc">Darkroom photography &amp; creative mood camera for stylized Android shooting.</div>
+                            <div class="jp-spec-meta">
+                                <span>SYSTEM: ANDROID</span>
+                                <span class="jp-badge">FREE</span>
+                            </div>
+                        </div>
+                        <div class="jp-action-area">
+                            <a href="https://play.google.com/store/apps/details?id=com.ssolstice.darkmagic.camera" target="_blank" rel="noopener noreferrer" class="jp-catalog-btn">CATALOGUE DIRECT ↗</a>
+                        </div>
+                    </div>
+
+                    <!-- Framia -->
+                    <div class="jp-product-card" data-search="framia camera composition photography frame com.ssolstice.photography">
+                        <div class="jp-display-area">
+                            <img src="https://play-lh.googleusercontent.com/lrddUAf3yumk9jn92U0v6Ia6ZSAqADGt3pVn46QfyRtEKHTORKu7l68B29Bif1uwmzXm7VASJI5HtGlaZpuSeA=w480-h960-rw" alt="Framia"/>
+                        </div>
+                        <div class="jp-info-area">
+                            <div class="jp-product-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.photography" target="_blank" rel="noopener noreferrer">Framia: Camera Composition</a></div>
+                            <div class="jp-product-desc">Photo framing, aspect ratio composition, and exhibition matting utility.</div>
+                            <div class="jp-spec-meta">
+                                <span>SYSTEM: ANDROID</span>
+                                <span class="jp-badge">FREE</span>
+                            </div>
+                        </div>
+                        <div class="jp-action-area">
+                            <a href="https://play.google.com/store/apps/details?id=com.ssolstice.photography" target="_blank" rel="noopener noreferrer" class="jp-catalog-btn">CATALOGUE DIRECT ↗</a>
+                        </div>
+                    </div>
+
+                    <!-- LAPhoto -->
+                    <div class="jp-product-card" data-search="laphoto photo editor com.ssolstice.photoeditor">
+                        <div class="jp-display-area">
+                            <img src="../../icon_la_photo.webp" alt="LAPhoto"/>
+                        </div>
+                        <div class="jp-info-area">
+                            <div class="jp-product-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.photoeditor" target="_blank" rel="noopener noreferrer">LAPhoto - Photo Editor</a></div>
+                            <div class="jp-product-desc">Versatile mobile photo editor for quick cropping, color adjustments, and exports.</div>
+                            <div class="jp-spec-meta">
+                                <span>SYSTEM: ANDROID</span>
+                                <span class="jp-badge">FREE</span>
+                            </div>
+                        </div>
+                        <div class="jp-action-area">
+                            <a href="https://play.google.com/store/apps/details?id=com.ssolstice.photoeditor" target="_blank" rel="noopener noreferrer" class="jp-catalog-btn">CATALOGUE DIRECT ↗</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SECTION 02: FILM & RETRO -->
+            <div class="jp-category-block" data-sec-category="film">
+                <div class="jp-category-head">
+                    <span class="jp-category-num">02</span>
+                    <span class="jp-category-title">FILM &amp; RETRO SIMULATORS</span>
+                    <span class="jp-category-count">[6 Products]</span>
+                </div>
+                <hr class="jp-divider"/>
+
+                <div class="jp-grid-3col">
+                    <!-- FILROLL -->
+                    <div class="jp-product-card" data-search="filroll vintage film camera com.ssolstice.camera">
+                        <div class="jp-display-area">
+                            <img src="../../icon_filroll.webp" alt="FILROLL"/>
+                        </div>
+                        <div class="jp-info-area">
+                            <div class="jp-product-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.camera" target="_blank" rel="noopener noreferrer">FILROLL: Vintage Film Camera</a></div>
+                            <div class="jp-product-desc">Vintage film simulation camera featuring classic 35mm film stocks, grain profiles, and light leaks.</div>
+                            <div class="jp-spec-meta">
+                                <span>SYSTEM: ANDROID</span>
+                                <span class="jp-badge">FREE</span>
+                            </div>
+                        </div>
+                        <div class="jp-action-area">
+                            <a href="https://play.google.com/store/apps/details?id=com.ssolstice.camera" target="_blank" rel="noopener noreferrer" class="jp-catalog-btn">CATALOGUE DIRECT ↗</a>
+                        </div>
+                    </div>
+
+                    <!-- PixelPocket -->
+                    <div class="jp-product-card" data-search="pixelpocket pixel camera retro dithering com.s2.pixelpocket">
+                        <div class="jp-display-area">
+                            <img src="https://play-lh.googleusercontent.com/pcsb/AEecphZpb1jsnUQWWo66vWP_IFroWSorvJAUGXNcYCVX3TsFcW6-LO7u5CSZHCniAkOxCZ0kUcDQQAkhKNhhkCcV4DwQmlenGg=w480-h960-rw" alt="PixelPocket"/>
+                        </div>
+                        <div class="jp-info-area">
+                            <div class="jp-product-name"><a href="https://play.google.com/store/apps/details?id=com.s2.pixelpocket" target="_blank" rel="noopener noreferrer">PixelPocket: Pixel Camera</a></div>
+                            <div class="jp-product-desc">2-bit pixel camera with retro dithering patterns and 8-bit digital artwork simulation.</div>
+                            <div class="jp-spec-meta">
+                                <span>SYSTEM: ANDROID</span>
+                                <span class="jp-badge">FREE</span>
+                            </div>
+                        </div>
+                        <div class="jp-action-area">
+                            <a href="https://play.google.com/store/apps/details?id=com.s2.pixelpocket" target="_blank" rel="noopener noreferrer" class="jp-catalog-btn">CATALOGUE DIRECT ↗</a>
+                        </div>
+                    </div>
+
+                    <!-- Instant.now -->
+                    <div class="jp-product-card" data-search="instant now camera instant simulator com.s2.instant.camera">
+                        <div class="jp-display-area">
+                            <img src="https://play-lh.googleusercontent.com/LMtMsKwEKr9iBM3VcQV3z9u32646WOKs1owc0IBrcNEckVLWybFpX0Hg2VEviJ2FV1gB4LVxWEFwZvj1Z3GYWb8=w480-h960-rw" alt="Instant.now"/>
+                        </div>
+                        <div class="jp-info-area">
+                            <div class="jp-product-name"><a href="https://play.google.com/store/apps/details?id=com.s2.instant.camera" target="_blank" rel="noopener noreferrer">Instant.now: Instant Camera</a></div>
+                            <div class="jp-product-desc">Instant camera emulator featuring chemical photo development simulation and retro acoustics.</div>
+                            <div class="jp-spec-meta">
+                                <span>SYSTEM: ANDROID</span>
+                                <span class="jp-badge">FREE</span>
+                            </div>
+                        </div>
+                        <div class="jp-action-area">
+                            <a href="https://play.google.com/store/apps/details?id=com.s2.instant.camera" target="_blank" rel="noopener noreferrer" class="jp-catalog-btn">CATALOGUE DIRECT ↗</a>
+                        </div>
+                    </div>
+
+                    <!-- OldSoul -->
+                    <div class="jp-product-card" data-search="oldsoul film camera analog com.ssolstice.camera.oldsoul">
+                        <div class="jp-display-area">
+                            <img src="../../icon_oldsoul.webp" alt="OldSoul"/>
+                        </div>
+                        <div class="jp-info-area">
+                            <div class="jp-product-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.camera.oldsoul" target="_blank" rel="noopener noreferrer">OldSoul – Film Camera</a></div>
+                            <div class="jp-product-desc">Analog film camera with vintage lens flare, light leaks, and retro color tones.</div>
+                            <div class="jp-spec-meta">
+                                <span>SYSTEM: ANDROID</span>
+                                <span class="jp-badge">FREE</span>
+                            </div>
+                        </div>
+                        <div class="jp-action-area">
+                            <a href="https://play.google.com/store/apps/details?id=com.ssolstice.camera.oldsoul" target="_blank" rel="noopener noreferrer" class="jp-catalog-btn">CATALOGUE DIRECT ↗</a>
+                        </div>
+                    </div>
+
+                    <!-- Filmory -->
+                    <div class="jp-product-card" data-search="filmory pro film camera vintage editor com.ssolstice.vintage.camera.editor">
+                        <div class="jp-display-area">
+                            <img src="../../logo_filmory.webp" alt="Filmory"/>
+                        </div>
+                        <div class="jp-info-area">
+                            <div class="jp-product-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.vintage.camera.editor" target="_blank" rel="noopener noreferrer">Filmory – Pro Film Camera</a></div>
+                            <div class="jp-product-desc">Vintage camera photo editor with classic film emulation filters.</div>
+                            <div class="jp-spec-meta">
+                                <span>SYSTEM: ANDROID</span>
+                                <span class="jp-badge">FREE</span>
+                            </div>
+                        </div>
+                        <div class="jp-action-area">
+                            <a href="https://play.google.com/store/apps/details?id=com.ssolstice.vintage.camera.editor" target="_blank" rel="noopener noreferrer" class="jp-catalog-btn">CATALOGUE DIRECT ↗</a>
+                        </div>
+                    </div>
+
+                    <!-- INKDOT -->
+                    <div class="jp-product-card" data-search="inkdot halftone risograph cmyk com.s2.inkdot">
+                        <div class="jp-display-area">
+                            <img src="https://play-lh.googleusercontent.com/pcsb/AEecphY_T9WV6NFwZe4Uu3N1hhI79EJqi1zzIoLvznE7ieda7M-awUAZN-dDM78qB1bjjTyZbykhg9VIuWEY4NjaoK9SrkWYlfDw=w480-h960-rw" alt="INKDOT"/>
+                        </div>
+                        <div class="jp-info-area">
+                            <div class="jp-product-name"><a href="https://play.google.com/store/apps/details?id=com.s2.inkdot" target="_blank" rel="noopener noreferrer">INKDOT: Halftone &amp; Risograph</a></div>
+                            <div class="jp-product-desc">Halftone photography &amp; CMYK risograph print effect camera emulator.</div>
+                            <div class="jp-spec-meta">
+                                <span>SYSTEM: ANDROID</span>
+                                <span class="jp-badge">FREE</span>
+                            </div>
+                        </div>
+                        <div class="jp-action-area">
+                            <a href="https://play.google.com/store/apps/details?id=com.s2.inkdot" target="_blank" rel="noopener noreferrer" class="jp-catalog-btn">CATALOGUE DIRECT ↗</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SECTION 03: FIELD WORK & PRODUCTIVITY -->
+            <div class="jp-category-block" data-sec-category="field">
+                <div class="jp-category-head">
+                    <span class="jp-category-num">03</span>
+                    <span class="jp-category-title">FIELD WORK &amp; PRODUCTIVITY</span>
+                    <span class="jp-category-count">[1 Product]</span>
+                </div>
+                <hr class="jp-divider"/>
+
+                <div class="jp-grid-3col">
+                    <!-- EverLog -->
+                    <div class="jp-product-card" data-search="everlog event timeline log time com.ssolstice.time">
+                        <div class="jp-display-area">
+                            <img src="../../logo_everlog.webp" alt="EverLog"/>
+                        </div>
+                        <div class="jp-info-area">
+                            <div class="jp-product-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.time" target="_blank" rel="noopener noreferrer">EverLog – Event Timeline Log</a></div>
+                            <div class="jp-product-desc">Event timeline tracker and personal milestone logging utility.</div>
+                            <div class="jp-spec-meta">
+                                <span>SYSTEM: ANDROID</span>
+                                <span class="jp-badge">FREE</span>
+                            </div>
+                        </div>
+                        <div class="jp-action-area">
+                            <a href="https://play.google.com/store/apps/details?id=com.ssolstice.time" target="_blank" rel="noopener noreferrer" class="jp-catalog-btn">CATALOGUE DIRECT ↗</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SECTION 04: READING & MEDIA -->
+            <div class="jp-category-block" data-sec-category="reading">
+                <div class="jp-category-head">
+                    <span class="jp-category-num">04</span>
+                    <span class="jp-category-title">READING &amp; MEDIA</span>
+                    <span class="jp-category-count">[2 Products]</span>
+                </div>
+                <hr class="jp-divider"/>
+
+                <div class="jp-grid-3col">
+                    <!-- Paperbook -->
+                    <div class="jp-product-card" data-search="paperbook reader pdf epub com.s2.reader">
+                        <div class="jp-display-area">
+                            <img src="https://play-lh.googleusercontent.com/pcsb/AEecphaJfpYp8FTKy8NxJ9UsioDPN_FcuWEaeJUmSn00rJKI-vygNweAJoCOf9mA7SALQa-P_1uMUoG7EzvSMSNBpV_bQQYc4A=w480-h960-rw" alt="Paperbook"/>
+                        </div>
+                        <div class="jp-info-area">
+                            <div class="jp-product-name"><a href="https://play.google.com/store/apps/details?id=com.s2.reader" target="_blank" rel="noopener noreferrer">Paperbook: PDF &amp; EPUB Reader</a></div>
+                            <div class="jp-product-desc">Minimalist PDF &amp; EPUB document reader for clean, distraction-free reading.</div>
+                            <div class="jp-spec-meta">
+                                <span>SYSTEM: ANDROID</span>
+                                <span class="jp-badge">FREE</span>
+                            </div>
+                        </div>
+                        <div class="jp-action-area">
+                            <a href="https://play.google.com/store/apps/details?id=com.s2.reader" target="_blank" rel="noopener noreferrer" class="jp-catalog-btn">CATALOGUE DIRECT ↗</a>
+                        </div>
+                    </div>
+
+                    <!-- IPTV+ Player -->
+                    <div class="jp-product-card" data-search="iptv player live tv media com.ssolstice.iptv">
+                        <div class="jp-display-area">
+                            <img src="../../logo_iptv.webp" alt="IPTV+ Player"/>
+                        </div>
+                        <div class="jp-info-area">
+                            <div class="jp-product-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.iptv" target="_blank" rel="noopener noreferrer">IPTV+ Player – Live TV</a></div>
+                            <div class="jp-product-desc">Streamlined live TV and playlist player for Android media playback.</div>
+                            <div class="jp-spec-meta">
+                                <span>SYSTEM: ANDROID</span>
+                                <span class="jp-badge">FREE</span>
+                            </div>
+                        </div>
+                        <div class="jp-action-area">
+                            <a href="https://play.google.com/store/apps/details?id=com.ssolstice.iptv" target="_blank" rel="noopener noreferrer" class="jp-catalog-btn">CATALOGUE DIRECT ↗</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SECTION 05: UTILITIES & SECURITY -->
+            <div class="jp-category-block" data-sec-category="utility">
+                <div class="jp-category-head">
+                    <span class="jp-category-num">05</span>
+                    <span class="jp-category-title">UTILITIES &amp; SECURITY</span>
+                    <span class="jp-category-count">[3 Products]</span>
+                </div>
+                <hr class="jp-divider"/>
+
+                <div class="jp-grid-3col">
+                    <!-- Private Vault -->
+                    <div class="jp-product-card" data-search="private vault hide photos security encryption com.ssolstice.vault">
+                        <div class="jp-display-area">
+                            <img src="../../logo_private_vault.webp" alt="Private Vault"/>
+                        </div>
+                        <div class="jp-info-area">
+                            <div class="jp-product-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.vault" target="_blank" rel="noopener noreferrer">Private Vault – Hide Photos</a></div>
+                            <div class="jp-product-desc">Secure encrypted photo &amp; document vault with PIN/Biometric lock.</div>
+                            <div class="jp-spec-meta">
+                                <span>SYSTEM: ANDROID</span>
+                                <span class="jp-badge">FREE</span>
+                            </div>
+                        </div>
+                        <div class="jp-action-area">
+                            <a href="https://play.google.com/store/apps/details?id=com.ssolstice.vault" target="_blank" rel="noopener noreferrer" class="jp-catalog-btn">CATALOGUE DIRECT ↗</a>
+                        </div>
+                    </div>
+
+                    <!-- 10MB Browser -->
+                    <div class="jp-product-card" data-search="10mb browser fast clean light com.ssolstice.browser">
+                        <div class="jp-display-area">
+                            <img src="../../browser.webp" alt="10MB Browser"/>
+                        </div>
+                        <div class="jp-info-area">
+                            <div class="jp-product-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.browser" target="_blank" rel="noopener noreferrer">10MB Browser – Fast &amp; Clean</a></div>
+                            <div class="jp-product-desc">Lightweight ultra-fast Android web browser designed for low RAM devices.</div>
+                            <div class="jp-spec-meta">
+                                <span>SYSTEM: ANDROID</span>
+                                <span class="jp-badge">FREE</span>
+                            </div>
+                        </div>
+                        <div class="jp-action-area">
+                            <a href="https://play.google.com/store/apps/details?id=com.ssolstice.browser" target="_blank" rel="noopener noreferrer" class="jp-catalog-btn">CATALOGUE DIRECT ↗</a>
+                        </div>
+                    </div>
+
+                    <!-- Fake GPS -->
+                    <div class="jp-product-card" data-search="fake gps location mock gps.webp">
+                        <div class="jp-display-area">
+                            <img src="../../gps.webp" alt="Fake GPS"/>
+                        </div>
+                        <div class="jp-info-area">
+                            <div class="jp-product-name"><a href="https://play.google.com/store/apps/dev?id=4762229976399806756" target="_blank" rel="noopener noreferrer">Fake GPS Location</a></div>
+                            <div class="jp-product-desc">Location testing and GPS coordinate simulation tool for developers.</div>
+                            <div class="jp-spec-meta">
+                                <span>SYSTEM: ANDROID</span>
+                                <span class="jp-badge">FREE</span>
+                            </div>
+                        </div>
+                        <div class="jp-action-area">
+                            <a href="https://play.google.com/store/apps/dev?id=4762229976399806756" target="_blank" rel="noopener noreferrer" class="jp-catalog-btn">CATALOGUE DIRECT ↗</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- STUDIO & SUPPORT INFORMATION BOX -->
+            <div class="jp-studio-info">
+                <h3>STUDIO &amp; SUPPORT INFORMATION</h3>
+                <p style="font-size: 11px; margin-bottom: 4px;"><strong>Developer Entity:</strong> S²olstice Studio (ssolstice)</p>
+                <p style="font-size: 11px; margin-bottom: 4px;"><strong>Platform:</strong> Google Play Store (21 Active Products)</p>
+                <p style="font-size: 11px; margin-bottom: 4px;"><strong>Support Email:</strong> <a href="mailto:ssolstice216@gmail.com">ssolstice216@gmail.com</a></p>
+            </div>
+        </main>
+
+        <!-- CATALOGUE FOOTER -->
+        <footer class="jp-footer">
+            <p>© 2026 S²OLSTICE STUDIO. ALL RIGHTS RESERVED. HOSTED ON GITHUB PAGES.</p>
+            <nav>
+                <a href="../../about.html">About Studio</a> |
+                <a href="../../help.html">Help Center</a> |
+                <a href="../../terms.html">Terms of Service</a> |
+                <a href="../../privacy.html">Privacy Policy</a> |
+                <a href="../neo-web-1/index.html">Neo-Web 1.0</a> |
+                <a href="../neo-geocities/index.html">Neo-GeoCities</a> |
+                <a href="../web-15/index.html">Web 1.5 Portal</a>
+            </nav>
+        </footer>
+    </div>
+
+</body>
+</html>

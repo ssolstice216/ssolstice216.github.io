@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>S²olstice Studio — Multi-Layout Renderer Integration Test Harness</title>
+    <link rel="icon" type="image/webp" href="../../icon_filroll.webp"/>
+    <link rel="stylesheet" href="../../assets/css/portal.css"/>
+
+    <!-- CORE ARCHITECTURE MODULES -->
+    <script src="../../assets/js/core/data-validator.js"></script>
+    <script src="../../assets/js/core/app-repository.js"></script>
+    <script src="../../assets/js/core/category-service.js"></script>
+    <script src="../../assets/js/core/search-engine.js"></script>
+    <script src="../../assets/js/core/filter-engine.js"></script>
+    <script src="../../assets/js/core/sort-engine.js"></script>
+    <script src="../../assets/js/core/style-registry.js"></script>
+    <script src="../../assets/js/core/preferences.js"></script>
+    <script src="../../assets/js/core/app-store.js"></script>
+    <script src="../../assets/js/core/selectors.js"></script>
+
+    <!-- 9 INDEPENDENT STYLE RENDERERS -->
+    <script src="../../assets/js/renderers/classic-portal-renderer.js"></script>
+    <script src="../../assets/js/renderers/neo-web-10-renderer.js"></script>
+    <script src="../../assets/js/renderers/neo-geocities-renderer.js"></script>
+    <script src="../../assets/js/renderers/web-15-renderer.js"></script>
+    <script src="../../assets/js/renderers/japanese-tech-renderer.js"></script>
+    <script src="../../assets/js/renderers/frutiger-corporate-renderer.js"></script>
+    <script src="../../assets/js/renderers/frutiger-metro-renderer.js"></script>
+    <script src="../../assets/js/renderers/y2k-futurism-renderer.js"></script>
+    <script src="../../assets/js/renderers/digital-industrial-renderer.js"></script>
+
+    <style>
+        .harness-control-panel {
+            background: #1e293b;
+            color: #f8fafc;
+            padding: 12px 20px;
+            font-family: Consolas, monospace;
+            font-size: 11px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #3b82f6;
+        }
+        .harness-select {
+            background: #0f172a;
+            color: #38bdf8;
+            border: 1px solid #38bdf8;
+            padding: 4px 8px;
+            font-family: Consolas, monospace;
+            font-size: 11px;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- DEVELOPMENT HARNESS CONTROL PANEL -->
+    <div class="harness-control-panel">
+        <div>
+            <strong>S²OLSTICE MULTI-LAYOUT INTEGRATION TEST HARNESS</strong>
+            <span style="color: #94a3b8; margin-left: 8px;">[Phase 09.B Validation]</span>
+        </div>
+        <div>
+            <span>Select Active Renderer:</span>
+            <select id="harness-renderer-select" class="harness-select" onchange="switchHarnessRenderer(this.value)">
+                <option value="classic-portal">00: Classic Software Portal (Default)</option>
+                <option value="web-15">01: Web 1.5 Internet Portal</option>
+                <option value="frutiger-metro">02: Frutiger Metro Vector</option>
+                <option value="frutiger-corporate">03: Frutiger Corporate Ecosystem</option>
+                <option value="y2k-futurism">04: Y2K Futurism Digital Terminal</option>
+                <option value="neo-geocities">05: Neo-GeoCities Personal Log</option>
+                <option value="neo-web-10">06: Neo-Web 1.0 Minimal Document</option>
+                <option value="japanese-tech">07: Japanese Tech Retro Catalogue</option>
+                <option value="digital-industrial">08: Digital Industrial Workspace</option>
+            </select>
+        </div>
+    </div>
+
+    <!-- MAIN PORTAL CONTAINER -->
+    <div class="portal-container">
+        <!-- HEADER -->
+        <header class="portal-header">
+            <div>
+                <a href="../../index.html" class="portal-brand">S²olstice <span>Studio</span></a>
+                <div class="portal-tagline">INDEPENDENT SOFTWARE DEVELOPER // INTEGRATION HARNESS</div>
+            </div>
+            <div style="font-size: 11px; text-align: right;">
+                <a href="https://play.google.com/store/apps/dev?id=4762229976399806756" target="_blank" rel="noopener noreferrer" style="color: #ffcc00; font-weight: bold;">Developer Profile ↗</a>
+            </div>
+        </header>
+
+        <!-- FILTER BAR -->
+        <div class="portal-filter-bar">
+            <div class="search-input-group">
+                <strong>Filter Directory:</strong>
+                <input type="text" id="harness-search" class="search-input" placeholder="Search application..." onkeyup="onHarnessSearch(this.value)"/>
+            </div>
+
+            <div class="cat-tabs-row">
+                <button class="cat-tab-btn active" onclick="onHarnessCat('all', this)">All Software (21)</button>
+                <button class="cat-tab-btn" onclick="onHarnessCat('camera', this)">Camera &amp; Photography (9)</button>
+                <button class="cat-tab-btn" onclick="onHarnessCat('film', this)">Film &amp; Retro (6)</button>
+                <button class="cat-tab-btn" onclick="onHarnessCat('field', this)">Field &amp; Survey (1)</button>
+                <button class="cat-tab-btn" onclick="onHarnessCat('reading', this)">Reading &amp; Media (2)</button>
+                <button class="cat-tab-btn" onclick="onHarnessCat('utility', this)">Utilities &amp; Security (3)</button>
+            </div>
+        </div>
+
+        <div class="portal-main">
+            <div class="section-title-bar" style="margin-top: 0;">
+                <span id="harness-title">RENDERER: CLASSIC SOFTWARE PORTAL</span>
+                <span id="harness-count" style="font-weight: normal; font-size: 11px; color: #555;">Showing 21 of 21 applications</span>
+            </div>
+
+            <!-- DYNAMIC RENDERER CONTENT ROOT -->
+            <div id="harness-content-root"></div>
+        </div>
+
+        <!-- FOOTER -->
+        <footer class="portal-footer">
+            <div>© 2026 S²olstice Studio. Integration Test Harness.</div>
+            <nav>
+                <a href="../../about.html">About Studio</a> |
+                <a href="../../help.html">Help Center</a> |
+                <a href="../../terms.html">Terms of Service</a> |
+                <a href="../../privacy.html">Privacy Policy</a>
+            </nav>
+        </footer>
+    </div>
+
+    <!-- HARNESS ENGINE CONTROLLER -->
+    <script>
+        let activeRenderer = null;
+        let activeStyleId = 'classic-portal';
+
+        const RENDERER_MAP = {
+            'classic-portal': window.ClassicPortalRenderer,
+            'neo-web-10': window.NeoWeb10Renderer,
+            'neo-web-1': window.NeoWeb10Renderer,
+            'neo-geocities': window.NeoGeoCitiesRenderer,
+            'web-15': window.Web15Renderer,
+            'japanese-tech': window.JapaneseTechRenderer,
+            'frutiger-corporate': window.FrutigerCorporateRenderer,
+            'frutiger-metro': window.FrutigerMetroRenderer,
+            'y2k-futurism': window.Y2KFuturismRenderer,
+            'digital-industrial': window.DigitalIndustrialRenderer
+        };
+
+        function getContext() {
+            const state = window.AppStore ? window.AppStore.getState() : {};
+            const apps = window.Selectors ? window.Selectors.selectVisibleApplications(state) : window.AppRepository.getAllApplications();
+            return {
+                styleId: activeStyleId,
+                apps: apps,
+                totalCount: 21,
+                store: window.AppStore,
+                selectors: window.Selectors
+            };
+        }
+
+        function switchHarnessRenderer(styleId) {
+            styleId = window.StyleRegistry ? window.StyleRegistry.normalizeStyleId(styleId) : styleId;
+            activeStyleId = styleId;
+
+            document.documentElement.setAttribute('data-skin', styleId);
+            const container = document.getElementById('harness-content-root');
+
+            if (activeRenderer && activeRenderer.unmount) {
+                activeRenderer.unmount(container);
+            }
+
+            activeRenderer = RENDERER_MAP[styleId] || window.ClassicPortalRenderer;
+            if (activeRenderer && activeRenderer.mount) {
+                activeRenderer.mount(container, getContext());
+            }
+
+            document.getElementById('harness-title').textContent = `RENDERER: ${styleId.toUpperCase()}`;
+            const count = window.Selectors ? window.Selectors.selectResultCount() : 21;
+            document.getElementById('harness-count').textContent = `Showing ${count} of 21 applications`;
+        }
+
+        function onHarnessSearch(query) {
+            if (window.AppStore) window.AppStore.setQuery(query);
+            if (activeRenderer && activeRenderer.update) {
+                activeRenderer.update(document.getElementById('harness-content-root'), getContext());
+            }
+        }
+
+        function onHarnessCat(cat, btn) {
+            if (btn) {
+                document.querySelectorAll('.cat-tab-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+            }
+            if (window.AppStore) window.AppStore.setCategory(cat);
+            if (activeRenderer && activeRenderer.update) {
+                activeRenderer.update(document.getElementById('harness-content-root'), getContext());
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const saved = window.PreferenceService ? window.PreferenceService.getSavedStyleId() : 'classic-portal';
+            document.getElementById('harness-renderer-select').value = saved;
+            switchHarnessRenderer(saved);
+        });
+    </script>
+</body>
+</html>

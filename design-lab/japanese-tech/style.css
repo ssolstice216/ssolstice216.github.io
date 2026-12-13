@@ -1,0 +1,368 @@
+/* SSOLSTICE JAPANESE TECH RETRO CATALOGUE STYLESHEET (1998–2008 ERA) */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #F1F2F3;
+  color: #25282B;
+  font-family: Arial, Helvetica, "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+  font-size: 11px;
+  line-height: 1.5;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  color: #365D80;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #C51F30;
+  text-decoration: underline;
+}
+
+/* TOP JAPAN RED ACCENT LINE */
+.top-red-line {
+  height: 3px;
+  background-color: #C51F30;
+  width: 100%;
+}
+
+/* CATALOGUE WRAPPER */
+.catalogue-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  background-color: #FFFFFF;
+  border-left: 1px solid #C8CDD1;
+  border-right: 1px solid #C8CDD1;
+  border-bottom: 1px solid #C8CDD1;
+  box-shadow: 0 4px 20px rgba(37, 40, 43, 0.08);
+}
+
+/* MASTHEAD */
+.jp-masthead {
+  padding: 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #E1E4E7;
+}
+
+.jp-brand h1 {
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  color: #25282B;
+  text-transform: uppercase;
+}
+
+.jp-brand h1 span {
+  color: #C51F30;
+}
+
+.jp-tagline {
+  font-size: 10px;
+  color: #666666;
+  letter-spacing: 1px;
+  margin-top: 2px;
+}
+
+.jp-top-links {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 10px;
+}
+
+.jp-search-form {
+  display: flex;
+  gap: 4px;
+}
+
+.jp-search-input {
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  padding: 4px 8px;
+  border: 1px solid #C8CDD1;
+  width: 180px;
+  background: #FFFFFF;
+}
+
+.jp-search-btn {
+  background: #25282B;
+  color: #FFFFFF;
+  border: 1px solid #25282B;
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  font-weight: bold;
+  padding: 4px 10px;
+  cursor: pointer;
+}
+
+.jp-search-btn:hover {
+  background: #C51F30;
+  border-color: #C51F30;
+}
+
+/* PRODUCT NAVIGATION BAR */
+.jp-product-nav {
+  background-color: #25282B;
+  border-bottom: 1px solid #111111;
+  display: flex;
+  overflow-x: auto;
+}
+
+.jp-nav-item {
+  color: #C8CDD1;
+  padding: 10px 18px;
+  font-size: 11px;
+  font-weight: bold;
+  text-decoration: none;
+  border-right: 1px solid #3b4045;
+  white-space: nowrap;
+}
+
+.jp-nav-item:hover, .jp-nav-item.active {
+  background-color: #C51F30;
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+/* COLLECTION BANNER */
+.jp-hero-banner {
+  background: linear-gradient(135deg, #F1F2F3 0%, #E1E4E7 100%);
+  border-bottom: 1px solid #C8CDD1;
+  padding: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.jp-hero-title {
+  font-size: 24px;
+  font-weight: bold;
+  color: #25282B;
+  letter-spacing: -0.5px;
+}
+
+.jp-hero-subtitle {
+  font-size: 12px;
+  color: #555555;
+  margin-top: 4px;
+}
+
+/* BREADCRUMB NAV */
+.jp-breadcrumb {
+  padding: 8px 24px;
+  background-color: #F1F2F3;
+  border-bottom: 1px solid #C8CDD1;
+  font-size: 10px;
+  color: #666666;
+}
+
+/* MAIN CATALOGUE CONTENT */
+.jp-catalogue-main {
+  padding: 24px;
+}
+
+/* NUMBERED CATEGORY SECTIONS */
+.jp-category-head {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  border-left: 3px solid #C51F30;
+  padding-left: 10px;
+  margin-top: 28px;
+  margin-bottom: 8px;
+}
+
+.jp-category-num {
+  font-size: 16px;
+  font-weight: bold;
+  color: #C51F30;
+  font-family: Arial, sans-serif;
+}
+
+.jp-category-title {
+  font-size: 16px;
+  font-weight: bold;
+  color: #25282B;
+}
+
+.jp-category-count {
+  font-size: 11px;
+  color: #666666;
+  margin-left: auto;
+}
+
+.jp-divider {
+  border: none;
+  border-top: 1px solid #C8CDD1;
+  margin-bottom: 16px;
+}
+
+/* 3-COLUMN PRODUCT CATALOGUE GRID */
+.jp-grid-3col {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+@media (max-width: 1024px) {
+  .jp-grid-3col {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .jp-grid-3col {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* PRODUCT CATALOGUE CARD MODULE */
+.jp-product-card {
+  border: 1px solid #C8CDD1;
+  background-color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.jp-product-card:hover {
+  border-color: #25282B;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.jp-display-area {
+  background-color: #F1F2F3;
+  border-bottom: 1px solid #C8CDD1;
+  padding: 16px;
+  text-align: center;
+}
+
+.jp-display-area img {
+  width: 104px;
+  height: 104px;
+  object-fit: cover;
+  border: 1px solid #C8CDD1;
+  border-radius: 4px;
+  margin: 0 auto;
+  background-color: #FFFFFF;
+}
+
+.jp-info-area {
+  padding: 12px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.jp-product-name {
+  font-size: 13px;
+  font-weight: bold;
+  color: #25282B;
+  margin-bottom: 6px;
+}
+
+.jp-product-desc {
+  font-size: 10px;
+  color: #555555;
+  margin-bottom: 12px;
+  flex: 1;
+}
+
+.jp-spec-meta {
+  border-top: 1px dashed #C8CDD1;
+  padding-top: 8px;
+  margin-top: auto;
+  font-size: 9px;
+  color: #666666;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.jp-badge {
+  background-color: #25282B;
+  color: #FFFFFF;
+  font-size: 8px;
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 2px;
+  text-transform: uppercase;
+}
+
+.jp-badge.pro {
+  background-color: #365D80;
+}
+
+.jp-badge.paid {
+  background-color: #C51F30;
+}
+
+.jp-action-area {
+  border-top: 1px solid #C8CDD1;
+  padding: 8px 12px;
+  background-color: #F1F2F3;
+  text-align: right;
+}
+
+.jp-catalog-btn {
+  background-color: #FFFFFF;
+  color: #25282B;
+  border: 1px solid #25282B;
+  font-size: 10px;
+  font-weight: bold;
+  padding: 4px 10px;
+  display: inline-block;
+  text-decoration: none;
+}
+
+.jp-catalog-btn:hover {
+  background-color: #C51F30;
+  color: #FFFFFF;
+  border-color: #C51F30;
+  text-decoration: none;
+}
+
+/* STUDIO INFO BOX */
+.jp-studio-info {
+  background-color: #F1F2F3;
+  border: 1px solid #C8CDD1;
+  padding: 16px;
+  margin: 32px 0 16px;
+}
+
+.jp-studio-info h3 {
+  font-size: 14px;
+  font-weight: bold;
+  color: #25282B;
+  margin-bottom: 8px;
+  border-bottom: 1px solid #C8CDD1;
+  padding-bottom: 4px;
+}
+
+/* CATALOGUE FOOTER */
+.jp-footer {
+  background-color: #25282B;
+  color: #C8CDD1;
+  padding: 16px 24px;
+  text-align: center;
+  font-size: 10px;
+}
+
+.jp-footer nav {
+  margin: 8px 0;
+}
+
+.jp-footer nav a {
+  color: #FFFFFF;
+  margin: 0 6px;
+}

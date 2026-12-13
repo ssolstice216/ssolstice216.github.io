@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>S²olstice Studio — Frutiger Metro Website (2004–2012)</title>
+    <link rel="icon" type="image/webp" href="../../icon_filroll.webp"/>
+    <link rel="stylesheet" href="style.css"/>
+    <script src="metro.js"></script>
+</head>
+<body>
+
+    <div class="metro-wrapper">
+        <!-- GRAPHIC MASTHEAD -->
+        <header class="metro-masthead">
+            <div class="metro-brand">
+                <h1>S²olstice <span class="pink">Creative</span> <span class="cyan">Studio</span></h1>
+                <div class="metro-tagline">INDEPENDENT CREATIVE SOFTWARE // OPTICS &amp; TOOLS</div>
+            </div>
+
+            <div class="metro-top-actions">
+                <a href="#explore">Explore</a>
+                <a href="../../about.html">About Studio</a>
+                <a href="../../help.html">Support</a>
+                <div class="metro-search-group">
+                    <input type="text" id="metro-search-input" class="metro-search-input" placeholder="Search application..." onkeyup="searchMetro()"/>
+                    <button class="metro-search-btn" onclick="searchMetro()">SEARCH</button>
+                </div>
+            </div>
+        </header>
+
+        <!-- COMPACT HORIZONTAL NAVIGATION BAR -->
+        <nav class="metro-nav-bar">
+            <a href="#" class="metro-nav-tab active" onclick="filterMetroCategory('all', this); return false;">ALL PRODUCTS (21)</a>
+            <a href="#" class="metro-nav-tab" onclick="filterMetroCategory('camera', this); return false;">CAMERA &amp; PHOTOGRAPHY (9)</a>
+            <a href="#" class="metro-nav-tab" onclick="filterMetroCategory('film', this); return false;">FILM &amp; RETRO (6)</a>
+            <a href="#" class="metro-nav-tab" onclick="filterMetroCategory('field', this); return false;">FIELD &amp; SURVEY (1)</a>
+            <a href="#" class="metro-nav-tab" onclick="filterMetroCategory('reading', this); return false;">READING &amp; MEDIA (2)</a>
+            <a href="#" class="metro-nav-tab" onclick="filterMetroCategory('utility', this); return false;">UTILITIES &amp; SECURITY (3)</a>
+        </nav>
+
+        <!-- VECTOR ARTWORK HERO BANNER -->
+        <section class="metro-hero-banner">
+            <div class="metro-hero-copy">
+                <h2>CREATE.<br/>CAPTURE.<br/>EXPERIMENT.</h2>
+                <p>Independent mobile tools crafted for a creative world. Explore professional camera optics, analog film simulations, and digital utilities.</p>
+                <a href="#explore" class="metro-hero-btn">EXPLORE CREATIVE CATALOGUE ↓</a>
+            </div>
+
+            <!-- ORIGINAL LOCAL SVG VECTOR ARTWORK -->
+            <div class="metro-hero-vector-box">
+                <svg width="300" height="240" viewBox="0 0 300 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="150" cy="120" r="100" stroke="#A4D900" stroke-width="4" stroke-dasharray="10 6" opacity="0.8"/>
+                    <circle cx="150" cy="120" r="70" stroke="#FFFFFF" stroke-width="2"/>
+                    <circle cx="150" cy="120" r="40" fill="#EC2185" opacity="0.9"/>
+                    <circle cx="150" cy="120" r="15" fill="#FF841B"/>
+                    <path d="M10 200 C 100 120, 200 220, 290 140" stroke="#00B8E4" stroke-width="6" fill="none"/>
+                    <rect x="220" y="30" width="40" height="40" fill="#A4D900" rx="8" transform="rotate(15 220 30)"/>
+                    <rect x="40" y="160" width="30" height="30" fill="#FF841B" rx="6" transform="rotate(-20 40 160)"/>
+                </svg>
+            </div>
+        </section>
+
+        <!-- ASYMMETRIC CATEGORY DISCOVERY MOSAIC (GRID) -->
+        <section class="metro-mosaic-section" id="explore">
+            <div class="mosaic-title">CATEGORY DISCOVERY MOSAIC</div>
+
+            <div class="metro-mosaic-grid">
+                <!-- HERO SPAN MODULE: CAMERA & PHOTOGRAPHY -->
+                <div class="mosaic-card hero-span">
+                    <div>
+                        <div class="mosaic-head">CAMERA &amp; PHOTOGRAPHY</div>
+                        <span class="mosaic-count">9 APPLICATIONS</span>
+                        <p class="mosaic-desc">Pro RAW DNG capture, manual exposure controls, focus peaking, zebra monitoring &amp; cinema optics.</p>
+                    </div>
+                    <a href="#" class="mosaic-btn" onclick="filterMetroCategory('camera'); return false;">EXPLORE OPTICS FAMILY &rarr;</a>
+                </div>
+
+                <!-- MEDIUM MODULE: FILM & RETRO -->
+                <div class="mosaic-card medium-magenta">
+                    <div>
+                        <div class="mosaic-head">FILM &amp; RETRO</div>
+                        <span class="mosaic-count">6 APPLICATIONS</span>
+                        <p class="mosaic-desc">Analog 35mm film emulation, 2-bit pixel camera dithering &amp; instant photo chemical development.</p>
+                    </div>
+                    <a href="#" class="mosaic-btn" onclick="filterMetroCategory('film'); return false;">EXPLORE FILM FAMILY &rarr;</a>
+                </div>
+
+                <!-- MEDIUM MODULE: FIELD & SURVEY -->
+                <div class="mosaic-card medium-orange">
+                    <div>
+                        <div class="mosaic-head">FIELD SURVEY</div>
+                        <span class="mosaic-count">1 APPLICATION</span>
+                        <p class="mosaic-desc">Timeline event logging and personal milestone tracking.</p>
+                    </div>
+                    <a href="#" class="mosaic-btn" onclick="filterMetroCategory('field'); return false;">EXPLORE FIELD &rarr;</a>
+                </div>
+
+                <!-- SMALL MODULE: READING & MEDIA -->
+                <div class="mosaic-card small-cyan">
+                    <div>
+                        <div class="mosaic-head">READING &amp; MEDIA</div>
+                        <span class="mosaic-count">2 APPS</span>
+                        <p class="mosaic-desc">Minimalist PDF/EPUB reader &amp; live TV playlist player.</p>
+                    </div>
+                    <a href="#" class="mosaic-btn" onclick="filterMetroCategory('reading'); return false;">EXPLORE MEDIA &rarr;</a>
+                </div>
+
+                <!-- SMALL MODULE: UTILITIES & SECURITY -->
+                <div class="mosaic-card small-indigo">
+                    <div>
+                        <div class="mosaic-head">UTILITIES &amp; VAULT</div>
+                        <span class="mosaic-count">3 APPS</span>
+                        <p class="mosaic-desc">Encrypted photo vault, 10MB web browser &amp; mock location tools.</p>
+                    </div>
+                    <a href="#" class="mosaic-btn" onclick="filterMetroCategory('utility'); return false;">EXPLORE VAULT &rarr;</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- FULL-WIDTH CREATIVE APPLICATION COLLECTIONS -->
+        <main class="metro-main-content">
+            <div style="font-size: 11px; font-weight: bold; color: #34318A; margin-bottom: 16px; display: flex; justify-content: space-between;">
+                <span>CREATIVE APPLICATION CATALOGUE</span>
+                <span id="metro-result-counter">Showing 21 of 21 applications</span>
+            </div>
+
+            <!-- COLLECTION 1: CAMERA & PHOTOGRAPHY -->
+            <div class="metro-collection-block" data-sec-category="camera">
+                <div class="metro-collection-head">
+                    <h3>Camera &amp; Photography Solutions</h3>
+                    <span>[9 Applications]</span>
+                </div>
+
+                <!-- WTFC -->
+                <div class="metro-product-strip" data-search="wtfc camera raw dng manual com.s2.camera">
+                    <div class="metro-strip-left">
+                        <img src="../../wtfc_icon.svg" alt="WTFC"/>
+                        <div>
+                            <div class="metro-strip-name"><a href="https://play.google.com/store/apps/details?id=com.s2.camera" target="_blank" rel="noopener noreferrer">WTFC: RAW &amp; Manual Camera</a> <span class="metro-tag free">FREE / PRO</span></div>
+                            <div class="metro-strip-desc">Free unlimited RAW DNG capture, manual camera controls, video HDR, zebra exposure monitoring &amp; LUT color library.</div>
+                        </div>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.s2.camera" target="_blank" rel="noopener noreferrer" class="metro-action-btn">GOOGLE PLAY ↗</a>
+                </div>
+
+                <!-- Manual 2 -->
+                <div class="metro-product-strip" data-search="manual 2 pro manual camera exposure com.ssolstice.camera.manual">
+                    <div class="metro-strip-left">
+                        <img src="../../icon_manual.webp" alt="Manual 2"/>
+                        <div>
+                            <div class="metro-strip-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.camera.manual" target="_blank" rel="noopener noreferrer">Manual 2 - Pro Manual Camera</a> <span class="metro-tag free">FREE / PRO</span></div>
+                            <div class="metro-strip-desc">Pure manual exposure control camera for Android photography enthusiasts and professionals.</div>
+                        </div>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.ssolstice.camera.manual" target="_blank" rel="noopener noreferrer" class="metro-action-btn">GOOGLE PLAY ↗</a>
+                </div>
+
+                <!-- DualView -->
+                <div class="metro-product-strip" data-search="dual camera pip dualview com.ssolstice.dualcamera">
+                    <div class="metro-strip-left">
+                        <img src="../../logo_dualview.webp" alt="DualView"/>
+                        <div>
+                            <div class="metro-strip-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.dualcamera" target="_blank" rel="noopener noreferrer">Dual Camera &amp; PiP - DualView</a> <span class="metro-tag free">FREE</span></div>
+                            <div class="metro-strip-desc">Dual camera picture-in-picture recording for simultaneous front and rear camera video capture.</div>
+                        </div>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.ssolstice.dualcamera" target="_blank" rel="noopener noreferrer" class="metro-action-btn">GOOGLE PLAY ↗</a>
+                </div>
+
+                <!-- AuraRAW -->
+                <div class="metro-product-strip" data-search="auraraw pro manual camera raw zebra com.s2olstice.auraraw.camera">
+                    <div class="metro-strip-left">
+                        <img src="../../icon_auraraw.webp" alt="AuraRAW"/>
+                        <div>
+                            <div class="metro-strip-name"><a href="https://play.google.com/store/apps/details?id=com.s2olstice.auraraw.camera" target="_blank" rel="noopener noreferrer">AuraRAW – Pro Manual Camera</a> <span class="metro-tag free">FREE / PRO</span></div>
+                            <div class="metro-strip-desc">Pro RAW camera &amp; exposure monitor with focus peaking, zebra striping, and hardware controls.</div>
+                        </div>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.s2olstice.auraraw.camera" target="_blank" rel="noopener noreferrer" class="metro-action-btn">GOOGLE PLAY ↗</a>
+                </div>
+
+                <!-- AuraPro -->
+                <div class="metro-product-strip" data-search="aurapro manual camera pro exposure com.s2olstice.aurapro">
+                    <div class="metro-strip-left">
+                        <img src="../../icon_auraraw.webp" alt="AuraPro"/>
+                        <div>
+                            <div class="metro-strip-name"><a href="https://play.google.com/store/apps/details?id=com.s2olstice.aurapro" target="_blank" rel="noopener noreferrer">AuraPro – Manual Camera</a> <span class="metro-tag paid">₫258,000</span></div>
+                            <div class="metro-strip-desc">Professional manual camera offering uncompressed exposure monitoring, histogram, and fine controls.</div>
+                        </div>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.s2olstice.aurapro" target="_blank" rel="noopener noreferrer" class="metro-action-btn">GOOGLE PLAY ↗</a>
+                </div>
+
+                <!-- Photino -->
+                <div class="metro-product-strip" data-search="photino camegram vintage film camera com.s2.camegram">
+                    <div class="metro-strip-left">
+                        <img src="https://play-lh.googleusercontent.com/ughQ4XrBwBd1vawIxzGjh7XIMGISmkwKZlJ-5NVNmgPVXdhRYe1mSuKSiFVoV3tFcc2Oh7qDXt1YfLxIu2IU=w480-h960-rw" alt="Photino"/>
+                        <div>
+                            <div class="metro-strip-name"><a href="https://play.google.com/store/apps/details?id=com.s2.camegram" target="_blank" rel="noopener noreferrer">Photino - Vintage Film Camera</a> <span class="metro-tag free">FREE</span></div>
+                            <div class="metro-strip-desc">Creative camera filter app for artistic photo effects and retro film color presets.</div>
+                        </div>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.s2.camegram" target="_blank" rel="noopener noreferrer" class="metro-action-btn">GOOGLE PLAY ↗</a>
+                </div>
+
+                <!-- Darkmagic -->
+                <div class="metro-product-strip" data-search="darkmagic camera pro manual darkroom com.ssolstice.darkmagic.camera">
+                    <div class="metro-strip-left">
+                        <img src="https://play-lh.googleusercontent.com/O2VoL8LTn96fQYp2Axtyvgafsg3d3Tw11EQZ7n8L_PCjBve05swCRKsz-zEOXbJlC9_hDI4X8ODD5lsN9MSqXNg=w480-h960-rw" alt="Darkmagic"/>
+                        <div>
+                            <div class="metro-strip-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.darkmagic.camera" target="_blank" rel="noopener noreferrer">Darkmagic Camera: Pro Manual</a> <span class="metro-tag free">FREE</span></div>
+                            <div class="metro-strip-desc">Darkroom photography &amp; creative mood camera for stylized Android shooting.</div>
+                        </div>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.ssolstice.darkmagic.camera" target="_blank" rel="noopener noreferrer" class="metro-action-btn">GOOGLE PLAY ↗</a>
+                </div>
+
+                <!-- Framia -->
+                <div class="metro-product-strip" data-search="framia camera composition photography frame com.ssolstice.photography">
+                    <div class="metro-strip-left">
+                        <img src="https://play-lh.googleusercontent.com/lrddUAf3yumk9jn92U0v6Ia6ZSAqADGt3pVn46QfyRtEKHTORKu7l68B29Bif1uwmzXm7VASJI5HtGlaZpuSeA=w480-h960-rw" alt="Framia"/>
+                        <div>
+                            <div class="metro-strip-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.photography" target="_blank" rel="noopener noreferrer">Framia: Camera Composition</a> <span class="metro-tag free">FREE</span></div>
+                            <div class="metro-strip-desc">Photo framing, aspect ratio composition, and exhibition matting utility.</div>
+                        </div>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.ssolstice.photography" target="_blank" rel="noopener noreferrer" class="metro-action-btn">GOOGLE PLAY ↗</a>
+                </div>
+
+                <!-- LAPhoto -->
+                <div class="metro-product-strip" data-search="laphoto photo editor com.ssolstice.photoeditor">
+                    <div class="metro-strip-left">
+                        <img src="../../icon_la_photo.webp" alt="LAPhoto"/>
+                        <div>
+                            <div class="metro-strip-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.photoeditor" target="_blank" rel="noopener noreferrer">LAPhoto - Photo Editor</a> <span class="metro-tag free">FREE</span></div>
+                            <div class="metro-strip-desc">Versatile mobile photo editor for quick cropping, color adjustments, and exports.</div>
+                        </div>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.ssolstice.photoeditor" target="_blank" rel="noopener noreferrer" class="metro-action-btn">GOOGLE PLAY ↗</a>
+                </div>
+            </div>
+
+            <!-- COLLECTION 2: FILM & RETRO -->
+            <div class="metro-collection-block" data-sec-category="film">
+                <div class="metro-collection-head">
+                    <h3>Film &amp; Retro Emulation Suite</h3>
+                    <span>[6 Applications]</span>
+                </div>
+
+                <!-- FILROLL -->
+                <div class="metro-product-strip" data-search="filroll vintage film camera com.ssolstice.camera">
+                    <div class="metro-strip-left">
+                        <img src="../../icon_filroll.webp" alt="FILROLL"/>
+                        <div>
+                            <div class="metro-strip-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.camera" target="_blank" rel="noopener noreferrer">FILROLL: Vintage Film Camera</a> <span class="metro-tag free">FREE</span></div>
+                            <div class="metro-strip-desc">Vintage film simulation camera featuring classic 35mm film stocks, grain profiles, and light leaks.</div>
+                        </div>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.ssolstice.camera" target="_blank" rel="noopener noreferrer" class="metro-action-btn">GOOGLE PLAY ↗</a>
+                </div>
+
+                <!-- PixelPocket -->
+                <div class="metro-product-strip" data-search="pixelpocket pixel camera retro dithering com.s2.pixelpocket">
+                    <div class="metro-strip-left">
+                        <img src="https://play-lh.googleusercontent.com/pcsb/AEecphZpb1jsnUQWWo66vWP_IFroWSorvJAUGXNcYCVX3TsFcW6-LO7u5CSZHCniAkOxCZ0kUcDQQAkhKNhhkCcV4DwQmlenGg=w480-h960-rw" alt="PixelPocket"/>
+                        <div>
+                            <div class="metro-strip-name"><a href="https://play.google.com/store/apps/details?id=com.s2.pixelpocket" target="_blank" rel="noopener noreferrer">PixelPocket: Pixel Camera</a> <span class="metro-tag free">FREE</span></div>
+                            <div class="metro-strip-desc">2-bit pixel camera with retro dithering patterns and 8-bit digital artwork simulation.</div>
+                        </div>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.s2.pixelpocket" target="_blank" rel="noopener noreferrer" class="metro-action-btn">GOOGLE PLAY ↗</a>
+                </div>
+
+                <!-- Instant.now -->
+                <div class="metro-product-strip" data-search="instant now camera instant simulator com.s2.instant.camera">
+                    <div class="metro-strip-left">
+                        <img src="https://play-lh.googleusercontent.com/LMtMsKwEKr9iBM3VcQV3z9u32646WOKs1owc0IBrcNEckVLWybFpX0Hg2VEviJ2FV1gB4LVxWEFwZvj1Z3GYWb8=w480-h960-rw" alt="Instant.now"/>
+                        <div>
+                            <div class="metro-strip-name"><a href="https://play.google.com/store/apps/details?id=com.s2.instant.camera" target="_blank" rel="noopener noreferrer">Instant.now: Instant Camera</a> <span class="metro-tag free">FREE</span></div>
+                            <div class="metro-strip-desc">Instant camera emulator featuring chemical photo development simulation and retro acoustics.</div>
+                        </div>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.s2.instant.camera" target="_blank" rel="noopener noreferrer" class="metro-action-btn">GOOGLE PLAY ↗</a>
+                </div>
+
+                <!-- OldSoul -->
+                <div class="metro-product-strip" data-search="oldsoul film camera analog com.ssolstice.camera.oldsoul">
+                    <div class="metro-strip-left">
+                        <img src="../../icon_oldsoul.webp" alt="OldSoul"/>
+                        <div>
+                            <div class="metro-strip-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.camera.oldsoul" target="_blank" rel="noopener noreferrer">OldSoul – Film Camera</a> <span class="metro-tag free">FREE</span></div>
+                            <div class="metro-strip-desc">Analog film camera with vintage lens flare, light leaks, and retro color tones.</div>
+                        </div>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.ssolstice.camera.oldsoul" target="_blank" rel="noopener noreferrer" class="metro-action-btn">GOOGLE PLAY ↗</a>
+                </div>
+
+                <!-- Filmory -->
+                <div class="metro-product-strip" data-search="filmory pro film camera vintage editor com.ssolstice.vintage.camera.editor">
+                    <div class="metro-strip-left">
+                        <img src="../../logo_filmory.webp" alt="Filmory"/>
+                        <div>
+                            <div class="metro-strip-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.vintage.camera.editor" target="_blank" rel="noopener noreferrer">Filmory – Pro Film Camera</a> <span class="metro-tag free">FREE</span></div>
+                            <div class="metro-strip-desc">Vintage camera photo editor with classic film emulation filters.</div>
+                        </div>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.ssolstice.vintage.camera.editor" target="_blank" rel="noopener noreferrer" class="metro-action-btn">GOOGLE PLAY ↗</a>
+                </div>
+
+                <!-- INKDOT -->
+                <div class="metro-product-strip" data-search="inkdot halftone risograph cmyk com.s2.inkdot">
+                    <div class="metro-strip-left">
+                        <img src="https://play-lh.googleusercontent.com/pcsb/AEecphY_T9WV6NFwZe4Uu3N1hhI79EJqi1zzIoLvznE7ieda7M-awUAZN-dDM78qB1bjjTyZbykhg9VIuWEY4NjaoK9SrkWYlfDw=w480-h960-rw" alt="INKDOT"/>
+                        <div>
+                            <div class="metro-strip-name"><a href="https://play.google.com/store/apps/details?id=com.s2.inkdot" target="_blank" rel="noopener noreferrer">INKDOT: Halftone &amp; Risograph</a> <span class="metro-tag free">FREE</span></div>
+                            <div class="metro-strip-desc">Halftone photography &amp; CMYK risograph print effect camera emulator.</div>
+                        </div>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.s2.inkdot" target="_blank" rel="noopener noreferrer" class="metro-action-btn">GOOGLE PLAY ↗</a>
+                </div>
+            </div>
+
+            <!-- COLLECTION 3: FIELD & PRODUCTIVITY -->
+            <div class="metro-collection-block" data-sec-category="field">
+                <div class="metro-collection-head">
+                    <h3>Field Work &amp; Productivity</h3>
+                    <span>[1 Application]</span>
+                </div>
+
+                <!-- EverLog -->
+                <div class="metro-product-strip" data-search="everlog event timeline log time com.ssolstice.time">
+                    <div class="metro-strip-left">
+                        <img src="../../logo_everlog.webp" alt="EverLog"/>
+                        <div>
+                            <div class="metro-strip-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.time" target="_blank" rel="noopener noreferrer">EverLog – Event Timeline Log</a> <span class="metro-tag free">FREE</span></div>
+                            <div class="metro-strip-desc">Event timeline tracker and personal milestone logging utility.</div>
+                        </div>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.ssolstice.time" target="_blank" rel="noopener noreferrer" class="metro-action-btn">GOOGLE PLAY ↗</a>
+                </div>
+            </div>
+
+            <!-- COLLECTION 4: READING & MEDIA -->
+            <div class="metro-collection-block" data-sec-category="reading">
+                <div class="metro-collection-head">
+                    <h3>Reading &amp; Media Applications</h3>
+                    <span>[2 Applications]</span>
+                </div>
+
+                <!-- Paperbook -->
+                <div class="metro-product-strip" data-search="paperbook reader pdf epub com.s2.reader">
+                    <div class="metro-strip-left">
+                        <img src="https://play-lh.googleusercontent.com/pcsb/AEecphaJfpYp8FTKy8NxJ9UsioDPN_FcuWEaeJUmSn00rJKI-vygNweAJoCOf9mA7SALQa-P_1uMUoG7EzvSMSNBpV_bQQYc4A=w480-h960-rw" alt="Paperbook"/>
+                        <div>
+                            <div class="metro-strip-name"><a href="https://play.google.com/store/apps/details?id=com.s2.reader" target="_blank" rel="noopener noreferrer">Paperbook: PDF &amp; EPUB Reader</a> <span class="metro-tag free">FREE</span></div>
+                            <div class="metro-strip-desc">Minimalist PDF &amp; EPUB document reader for clean, distraction-free reading.</div>
+                        </div>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.s2.reader" target="_blank" rel="noopener noreferrer" class="metro-action-btn">GOOGLE PLAY ↗</a>
+                </div>
+
+                <!-- IPTV+ Player -->
+                <div class="metro-product-strip" data-search="iptv player live tv media com.ssolstice.iptv">
+                    <div class="metro-strip-left">
+                        <img src="../../logo_iptv.webp" alt="IPTV+ Player"/>
+                        <div>
+                            <div class="metro-strip-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.iptv" target="_blank" rel="noopener noreferrer">IPTV+ Player – Live TV</a> <span class="metro-tag free">FREE</span></div>
+                            <div class="metro-strip-desc">Streamlined live TV and playlist player for Android media playback.</div>
+                        </div>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.ssolstice.iptv" target="_blank" rel="noopener noreferrer" class="metro-action-btn">GOOGLE PLAY ↗</a>
+                </div>
+            </div>
+
+            <!-- COLLECTION 5: UTILITIES & SECURITY -->
+            <div class="metro-collection-block" data-sec-category="utility">
+                <div class="metro-collection-head">
+                    <h3>Utilities &amp; Security Tools</h3>
+                    <span>[3 Applications]</span>
+                </div>
+
+                <!-- Private Vault -->
+                <div class="metro-product-strip" data-search="private vault hide photos security encryption com.ssolstice.vault">
+                    <div class="metro-strip-left">
+                        <img src="../../logo_private_vault.webp" alt="Private Vault"/>
+                        <div>
+                            <div class="metro-strip-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.vault" target="_blank" rel="noopener noreferrer">Private Vault – Hide Photos</a> <span class="metro-tag free">FREE</span></div>
+                            <div class="metro-strip-desc">Secure encrypted photo &amp; document vault with PIN/Biometric lock.</div>
+                        </div>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.ssolstice.vault" target="_blank" rel="noopener noreferrer" class="metro-action-btn">GOOGLE PLAY ↗</a>
+                </div>
+
+                <!-- 10MB Browser -->
+                <div class="metro-product-strip" data-search="10mb browser fast clean light com.ssolstice.browser">
+                    <div class="metro-strip-left">
+                        <img src="../../browser.webp" alt="10MB Browser"/>
+                        <div>
+                            <div class="metro-strip-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.browser" target="_blank" rel="noopener noreferrer">10MB Browser – Fast &amp; Clean</a> <span class="metro-tag free">FREE</span></div>
+                            <div class="metro-strip-desc">Lightweight ultra-fast Android web browser designed for low RAM devices.</div>
+                        </div>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.ssolstice.browser" target="_blank" rel="noopener noreferrer" class="metro-action-btn">GOOGLE PLAY ↗</a>
+                </div>
+
+                <!-- Fake GPS -->
+                <div class="metro-product-strip" data-search="fake gps location mock gps.webp">
+                    <div class="metro-strip-left">
+                        <img src="../../gps.webp" alt="Fake GPS"/>
+                        <div>
+                            <div class="metro-strip-name"><a href="https://play.google.com/store/apps/dev?id=4762229976399806756" target="_blank" rel="noopener noreferrer">Fake GPS Location</a> <span class="metro-tag free">FREE</span></div>
+                            <div class="metro-strip-desc">Location testing and GPS coordinate simulation tool for developers.</div>
+                        </div>
+                    </div>
+                    <a href="https://play.google.com/store/apps/dev?id=4762229976399806756" target="_blank" rel="noopener noreferrer" class="metro-action-btn">GOOGLE PLAY ↗</a>
+                </div>
+            </div>
+
+            <!-- STUDIO INFORMATION SECTION -->
+            <div class="metro-studio-section">
+                <h3>Creative technology made for Android.</h3>
+                <p style="font-size: 11px; color: #555555; margin-bottom: 6px;">
+                    S²olstice Studio is an independent creative software lab crafting high-performance mobile optics, analog film simulators, and digital utilities.
+                </p>
+                <p style="font-size: 11px; color: #555555;">
+                    <strong>Developer Entity:</strong> S²olstice Studio (ssolstice) | <strong>Portfolio:</strong> 21 Active Applications on Google Play | <strong>Contact Email:</strong> <a href="mailto:ssolstice216@gmail.com">ssolstice216@gmail.com</a>
+                </p>
+            </div>
+        </main>
+
+        <!-- MULTICOLOR GRAPHIC SEPARATOR BAR ABOVE FOOTER -->
+        <div class="multicolor-bar"></div>
+
+        <!-- COLOR-BLOCK FOOTER -->
+        <footer class="metro-footer">
+            <p>© 2026 S²OLSTICE STUDIO. ALL RIGHTS RESERVED. HOSTED ON GITHUB PAGES.</p>
+            <nav>
+                <a href="../../about.html">About Studio</a> |
+                <a href="../../help.html">Help Center</a> |
+                <a href="../../terms.html">Terms of Service</a> |
+                <a href="../../privacy.html">Privacy Policy</a> |
+                <a href="../neo-web-1/index.html">Neo-Web 1.0</a> |
+                <a href="../neo-geocities/index.html">Neo-GeoCities</a> |
+                <a href="../web-15/index.html">Web 1.5 Portal</a> |
+                <a href="../japanese-tech/index.html">Japanese Tech</a> |
+                <a href="../frutiger-corporate/index.html">Frutiger Corporate</a>
+            </nav>
+        </footer>
+    </div>
+
+</body>
+</html>

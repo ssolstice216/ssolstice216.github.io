@@ -1,0 +1,379 @@
+/* SSOLSTICE Y2K FUTURISM TERMINAL STYLESHEET (1997–2004 ERA) */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #101D35;
+  background-image: radial-gradient(circle at 50% 30%, #1e2e4a 0%, #101D35 100%);
+  color: #C8F3FF;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  font-size: 11px;
+  line-height: 1.5;
+  margin: 0;
+  padding: 20px 10px;
+}
+
+a {
+  color: #C8F3FF;
+  text-decoration: underline;
+}
+
+a:hover {
+  color: #C6F64B;
+}
+
+/* INTEGRATED METALLIC SHELL */
+.y2k-shell {
+  max-width: 1200px;
+  margin: 0 auto;
+  background: linear-gradient(180deg, #C8D0DA 0%, #78899D 50%, #56677a 100%);
+  border: 2px solid #9bb0c9;
+  border-radius: 12px;
+  padding: 8px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6), inset 0 2px 3px #FFFFFF;
+}
+
+.y2k-inner-frame {
+  background-color: #0d1525;
+  border: 2px solid #3c495e;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+/* DIGITAL IDENTITY DISPLAY (HEADER) */
+.y2k-header {
+  background: linear-gradient(180deg, #18253a 0%, #0d1525 100%);
+  border: 1px solid #283750;
+  border-radius: 6px;
+  padding: 14px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  box-shadow: inset 0 0 10px rgba(0, 240, 255, 0.05);
+}
+
+.y2k-brand h1 {
+  font-size: 24px;
+  font-weight: bold;
+  font-family: "Trebuchet MS", sans-serif;
+  color: #FFFFFF;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.y2k-brand h1 span {
+  color: #C8F3FF;
+}
+
+.y2k-tagline {
+  font-size: 10px;
+  color: #C6F64B;
+  font-family: Consolas, monospace;
+  letter-spacing: 1px;
+  margin-top: 2px;
+}
+
+.y2k-top-links {
+  display: flex;
+  gap: 12px;
+  font-size: 10px;
+  font-family: Consolas, monospace;
+}
+
+/* TRANSLUCENT CAPSULE NAVIGATION CONTROLS */
+.y2k-capsule-nav {
+  background: linear-gradient(180deg, #182844 0%, #0c1628 100%);
+  border: 1px solid #2464E8;
+  border-radius: 20px;
+  padding: 4px 8px;
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 8px rgba(36, 100, 232, 0.2);
+}
+
+.y2k-capsule-btn {
+  background: linear-gradient(180deg, rgba(36, 100, 232, 0.6) 0%, rgba(12, 22, 40, 0.8) 100%);
+  color: #C8F3FF;
+  border: 1px solid #2464E8;
+  padding: 6px 14px;
+  font-size: 10px;
+  font-weight: bold;
+  font-family: Consolas, monospace;
+  text-decoration: none;
+  border-radius: 14px;
+  white-space: nowrap;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.4);
+}
+
+.y2k-capsule-btn:hover, .y2k-capsule-btn.active {
+  background: linear-gradient(180deg, #C6F64B 0%, #8ebd1a 100%);
+  color: #0d1525;
+  border-color: #C6F64B;
+  text-decoration: none;
+}
+
+/* FUTURISTIC FEATURE DISPLAY BANNER */
+.y2k-feature-banner {
+  background: linear-gradient(135deg, #182844 0%, #0d182b 60%, #15396b 100%);
+  border: 2px solid #2464E8;
+  border-radius: 8px;
+  padding: 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: inset 0 0 20px rgba(36, 100, 232, 0.2);
+}
+
+.y2k-feature-copy {
+  max-width: 580px;
+  z-index: 2;
+}
+
+.y2k-feature-copy h2 {
+  font-size: 36px;
+  font-weight: 900;
+  color: #FFFFFF;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+  font-family: "Trebuchet MS", sans-serif;
+  text-shadow: 0 0 10px rgba(200, 243, 255, 0.3);
+}
+
+.y2k-feature-copy p {
+  font-size: 12px;
+  color: #C8F3FF;
+  margin-bottom: 20px;
+}
+
+.y2k-feature-btn {
+  background: linear-gradient(180deg, #2464E8 0%, #1541a0 100%);
+  color: #FFFFFF;
+  border: 1px solid #C8F3FF;
+  font-size: 11px;
+  font-weight: bold;
+  font-family: Consolas, monospace;
+  padding: 8px 18px;
+  border-radius: 16px;
+  text-decoration: none;
+  display: inline-block;
+  box-shadow: 0 4px 12px rgba(36, 100, 232, 0.4);
+}
+
+.y2k-feature-btn:hover {
+  background: #C6F64B;
+  color: #0d1525;
+  border-color: #C6F64B;
+  text-decoration: none;
+}
+
+/* SOFTWARE CONTROL STRIP (SEARCH BAR) */
+.y2k-control-strip {
+  background: #18253a;
+  border: 1px solid #283750;
+  border-radius: 6px;
+  padding: 10px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.y2k-search-box {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.y2k-search-input {
+  font-family: Consolas, monospace;
+  font-size: 11px;
+  padding: 5px 10px;
+  border: 1px solid #2464E8;
+  background: #0d1525;
+  color: #C8F3FF;
+  border-radius: 12px;
+  width: 240px;
+}
+
+.y2k-search-btn {
+  background: #2464E8;
+  color: #FFFFFF;
+  border: 1px solid #2464E8;
+  font-family: Consolas, monospace;
+  font-size: 10px;
+  font-weight: bold;
+  padding: 5px 12px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.y2k-search-btn:hover {
+  background: #C6F64B;
+  color: #0d1525;
+  border-color: #C6F64B;
+}
+
+/* TWO-COLUMN SOFTWARE MODULE ARCHITECTURE */
+.y2k-modules-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 900px) {
+  .y2k-modules-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.y2k-cat-module {
+  background: #121c2d;
+  border: 1px solid #283a54;
+  border-radius: 6px;
+  padding: 14px;
+}
+
+.y2k-cat-head {
+  border-bottom: 1px solid #2464E8;
+  padding-bottom: 6px;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: Consolas, monospace;
+}
+
+.y2k-cat-title {
+  font-size: 13px;
+  font-weight: bold;
+  color: #C8F3FF;
+}
+
+.y2k-cat-count {
+  font-size: 10px;
+  color: #C6F64B;
+}
+
+.y2k-app-entry {
+  background: #0d1525;
+  border: 1px solid #1f2d42;
+  padding: 10px;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-radius: 4px;
+}
+
+.y2k-app-entry:hover {
+  border-color: #2464E8;
+  background: #152236;
+}
+
+.y2k-entry-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+}
+
+.y2k-entry-left img {
+  width: 40px;
+  height: 40px;
+  border-radius: 6px;
+  border: 1px solid #2464E8;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.y2k-app-title {
+  font-weight: bold;
+  font-size: 12px;
+  color: #FFFFFF;
+}
+
+.y2k-app-desc {
+  font-size: 10px;
+  color: #94a3b8;
+  margin-top: 2px;
+}
+
+.y2k-badge {
+  display: inline-block;
+  font-size: 8px;
+  font-weight: bold;
+  font-family: Consolas, monospace;
+  padding: 1px 5px;
+  border-radius: 2px;
+  background: #2464E8;
+  color: #FFFFFF;
+  margin-left: 4px;
+}
+
+.y2k-badge.free { background: #10b981; color: #000; }
+.y2k-badge.paid { background: #C6F64B; color: #000; }
+
+.y2k-action-btn {
+  background: linear-gradient(180deg, #2464E8 0%, #15396b 100%);
+  color: #FFFFFF;
+  border: 1px solid #2464E8;
+  padding: 5px 12px;
+  font-size: 9px;
+  font-weight: bold;
+  font-family: Consolas, monospace;
+  border-radius: 10px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.y2k-action-btn:hover {
+  background: #C6F64B;
+  color: #0d1525;
+  border-color: #C6F64B;
+  text-decoration: none;
+}
+
+/* DIGITAL INFORMATION STRIP & FOOTER */
+.y2k-info-strip {
+  background: #18253a;
+  border: 1px solid #283750;
+  border-radius: 4px;
+  padding: 10px 14px;
+  font-family: Consolas, monospace;
+  font-size: 10px;
+  color: #94a3b8;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.y2k-footer {
+  background: #0d1525;
+  border-top: 2px solid #2464E8;
+  padding: 16px;
+  text-align: center;
+  font-size: 10px;
+  color: #94a3b8;
+  border-radius: 0 0 6px 6px;
+}
+
+.y2k-footer nav {
+  margin: 8px 0;
+}
+
+.y2k-footer nav a {
+  color: #C8F3FF;
+  margin: 0 6px;
+}

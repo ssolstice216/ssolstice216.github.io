@@ -1,0 +1,316 @@
+/* SSOLSTICE DIGITAL INDUSTRIAL WORKSPACE STYLESHEET (PRO OPTICS ERA) */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #111317;
+  color: #E5E9F0;
+  font-family: Consolas, Monaco, "Courier New", monospace;
+  font-size: 11px;
+  line-height: 1.45;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  color: #F5C518;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #38BDF8;
+  text-decoration: underline;
+}
+
+/* INDUSTRIAL CONTAINER */
+.ind-wrapper {
+  max-width: 1200px;
+  margin: 12px auto;
+  background-color: #1A1D24;
+  border: 1px solid #3B4252;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.7);
+  border-radius: 4px;
+}
+
+/* HEADER & TOOLBAR */
+.ind-masthead {
+  background-color: #222630;
+  border-bottom: 1px solid #3B4252;
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ind-brand h1 {
+  font-size: 20px;
+  font-weight: bold;
+  color: #E5E9F0;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.ind-brand h1 span {
+  color: #F5C518;
+}
+
+.ind-tagline {
+  font-size: 9px;
+  color: #8892B0;
+  letter-spacing: 1px;
+  margin-top: 2px;
+}
+
+.ind-search-group {
+  display: flex;
+  gap: 6px;
+}
+
+.ind-search-input {
+  font-family: Consolas, monospace;
+  font-size: 10px;
+  padding: 4px 8px;
+  border: 1px solid #3B4252;
+  background: #111317;
+  color: #F5C518;
+  border-radius: 2px;
+  width: 220px;
+}
+
+.ind-search-btn {
+  background: #F5C518;
+  color: #111317;
+  border: 1px solid #F5C518;
+  font-family: Consolas, monospace;
+  font-size: 10px;
+  font-weight: bold;
+  padding: 4px 10px;
+  cursor: pointer;
+  border-radius: 2px;
+}
+
+.ind-search-btn:hover {
+  background: #38BDF8;
+  border-color: #38BDF8;
+}
+
+/* INSTRUMENT TOOLBAR NAV */
+.ind-toolbar-nav {
+  background-color: #252A36;
+  border-bottom: 2px solid #3B4252;
+  padding: 0 16px;
+  display: flex;
+  gap: 4px;
+  overflow-x: auto;
+}
+
+.ind-nav-tab {
+  color: #8892B0;
+  padding: 8px 14px;
+  font-size: 10px;
+  font-weight: bold;
+  text-decoration: none;
+  border-top-left-radius: 3px;
+  border-top-right-radius: 3px;
+  white-space: nowrap;
+}
+
+.ind-nav-tab:hover, .ind-nav-tab.active {
+  background-color: #1A1D24;
+  color: #F5C518;
+  border-top: 2px solid #F5C518;
+  text-decoration: none;
+}
+
+/* WORKSPACE GRID (RAIL + MAIN + INSPECTOR) */
+.ind-workspace-grid {
+  display: grid;
+  grid-template-columns: 200px 1fr 260px;
+  min-height: 500px;
+}
+
+@media (max-width: 1024px) {
+  .ind-workspace-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* LEFT NAVIGATION RAIL */
+.ind-nav-rail {
+  background-color: #222630;
+  border-right: 1px solid #3B4252;
+  padding: 12px;
+}
+
+.ind-rail-box {
+  border: 1px solid #3B4252;
+  background-color: #1A1D24;
+  margin-bottom: 12px;
+}
+
+.ind-rail-head {
+  background-color: #252A36;
+  color: #F5C518;
+  font-weight: bold;
+  font-size: 10px;
+  padding: 5px 8px;
+  border-bottom: 1px solid #3B4252;
+}
+
+.ind-rail-body {
+  padding: 8px;
+  font-size: 10px;
+}
+
+.ind-rail-list {
+  list-style: none;
+}
+
+.ind-rail-list li {
+  margin-bottom: 6px;
+}
+
+/* CENTRAL WORKSPACE */
+.ind-center-workspace {
+  padding: 16px;
+  background-color: #1A1D24;
+}
+
+.ind-section-title {
+  font-size: 12px;
+  font-weight: bold;
+  color: #F5C518;
+  border-bottom: 1px solid #3B4252;
+  padding-bottom: 4px;
+  margin-top: 14px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* CARDS GRID */
+.ind-card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 640px) {
+  .ind-card-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.ind-card {
+  background-color: #20242F;
+  border: 1px solid #3B4252;
+  border-left: 3px solid #F5C518;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.ind-card:hover {
+  background-color: #2E3440;
+  border-color: #F5C518;
+}
+
+.ind-card-top {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.ind-card-top img {
+  width: 36px;
+  height: 36px;
+  border-radius: 4px;
+  border: 1px solid #3B4252;
+}
+
+.ind-card-title {
+  font-weight: bold;
+  font-size: 11px;
+  color: #E5E9F0;
+}
+
+.ind-card-desc {
+  font-size: 10px;
+  color: #8892B0;
+  margin-bottom: 10px;
+}
+
+.ind-badge {
+  display: inline-block;
+  font-size: 8px;
+  font-weight: bold;
+  padding: 2px 6px;
+  background: #3B4252;
+  color: #F5C518;
+  border-radius: 2px;
+}
+
+.ind-badge.free { background: #14532d; color: #4ade80; }
+.ind-badge.paid { background: #F5C518; color: #111317; }
+
+.ind-btn {
+  background-color: #252A36;
+  color: #F5C518;
+  border: 1px solid #3B4252;
+  padding: 4px 10px;
+  font-size: 9px;
+  font-weight: bold;
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+}
+
+.ind-btn:hover {
+  background-color: #F5C518;
+  color: #111317;
+  border-color: #F5C518;
+  text-decoration: none;
+}
+
+/* RIGHT PRODUCT INSPECTOR PANEL */
+.ind-inspector-panel {
+  background-color: #222630;
+  border-left: 1px solid #3B4252;
+  padding: 12px;
+}
+
+/* BOTTOM STATUS BAR & FOOTER */
+.ind-status-bar {
+  background-color: #252A36;
+  border-top: 1px solid #3B4252;
+  padding: 8px 16px;
+  font-size: 9px;
+  color: #8892B0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.ind-footer {
+  background-color: #111317;
+  border-top: 1px solid #3B4252;
+  padding: 14px;
+  text-align: center;
+  font-size: 10px;
+  color: #8892B0;
+}
+
+.ind-footer nav {
+  margin: 6px 0;
+}
+
+.ind-footer nav a {
+  color: #F5C518;
+  margin: 0 6px;
+}

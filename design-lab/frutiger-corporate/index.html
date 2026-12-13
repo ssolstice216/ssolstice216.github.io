@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>S²olstice Studio — Frutiger Corporate Website (2003–2010)</title>
+    <link rel="icon" type="image/webp" href="../../icon_filroll.webp"/>
+    <link rel="stylesheet" href="style.css"/>
+    <script src="corporate.js"></script>
+</head>
+<body>
+
+    <div class="corp-wrapper">
+        <!-- MASTHEAD -->
+        <header class="corp-masthead">
+            <div class="corp-brand">
+                <h1>S²olstice <span>Studio</span></h1>
+                <div class="corp-tagline">CREATIVE SOFTWARE &amp; MOBILE OPTICS ECOSYSTEM // HO CHI MINH CITY</div>
+            </div>
+
+            <div class="corp-top-actions">
+                <a href="https://play.google.com/store/apps/dev?id=4762229976399806756" target="_blank" rel="noopener noreferrer">Developer Profile ↗</a>
+                <a href="../../about.html">About Studio</a>
+                <a href="../../help.html">Support</a>
+                <div class="corp-search-group">
+                    <input type="text" id="corp-search-input" class="corp-search-input" placeholder="Search product portfolio..." onkeyup="searchCorporate()"/>
+                    <button class="corp-search-btn" onclick="searchCorporate()">SEARCH</button>
+                </div>
+            </div>
+        </header>
+
+        <!-- GLOSSY CORPORATE NAVIGATION -->
+        <nav class="corp-nav-bar">
+            <a href="#" class="corp-nav-tab active" onclick="filterCorporateCategory('all', this); return false;">ALL PRODUCTS (21)</a>
+            <a href="#" class="corp-nav-tab" onclick="filterCorporateCategory('camera', this); return false;">CAMERA &amp; PHOTOGRAPHY (9)</a>
+            <a href="#" class="corp-nav-tab" onclick="filterCorporateCategory('film', this); return false;">FILM &amp; RETRO (6)</a>
+            <a href="#" class="corp-nav-tab" onclick="filterCorporateCategory('field', this); return false;">FIELD &amp; SURVEY (1)</a>
+            <a href="#" class="corp-nav-tab" onclick="filterCorporateCategory('reading', this); return false;">READING &amp; MEDIA (2)</a>
+            <a href="#" class="corp-nav-tab" onclick="filterCorporateCategory('utility', this); return false;">UTILITIES &amp; SECURITY (3)</a>
+        </nav>
+
+        <!-- PROMOTIONAL FEATURE BANNER -->
+        <section class="corp-promo-banner">
+            <div class="corp-promo-copy">
+                <h2>Creativity. Without boundaries.</h2>
+                <p>Discover a world of professional photography, vintage film emulation, and creative mobile software crafted for Android creators.</p>
+                <a href="#showcases" class="corp-promo-btn">EXPLORE PRODUCT FAMILIES ↓</a>
+            </div>
+
+            <div class="corp-promo-showcase">
+                <img src="../../wtfc_icon.svg" alt="WTFC"/>
+                <img src="../../icon_filroll.webp" alt="FILROLL"/>
+                <img src="../../icon_manual.webp" alt="Manual 2"/>
+                <img src="../../fiedly_app_logo.png" alt="Fieldly"/>
+            </div>
+        </section>
+
+        <!-- PRODUCT FAMILY OVERVIEW -->
+        <section class="corp-overview-section">
+            <div class="corp-overview-grid">
+                <div class="corp-family-card">
+                    <div class="corp-family-name">Camera Optics</div>
+                    <div class="corp-family-count">9 Products</div>
+                    <a href="#" onclick="filterCorporateCategory('camera'); return false;">Explore Family &rarr;</a>
+                </div>
+                <div class="corp-family-card">
+                    <div class="corp-family-name">Film Simulators</div>
+                    <div class="corp-family-count">6 Products</div>
+                    <a href="#" onclick="filterCorporateCategory('film'); return false;">Explore Family &rarr;</a>
+                </div>
+                <div class="corp-family-card">
+                    <div class="corp-family-name">Field Survey</div>
+                    <div class="corp-family-count">1 Product</div>
+                    <a href="#" onclick="filterCorporateCategory('field'); return false;">Explore Family &rarr;</a>
+                </div>
+                <div class="corp-family-card">
+                    <div class="corp-family-name">Reading &amp; Media</div>
+                    <div class="corp-family-count">2 Products</div>
+                    <a href="#" onclick="filterCorporateCategory('reading'); return false;">Explore Family &rarr;</a>
+                </div>
+                <div class="corp-family-card">
+                    <div class="corp-family-name">Vault &amp; Security</div>
+                    <div class="corp-family-count">3 Products</div>
+                    <a href="#" onclick="filterCorporateCategory('utility'); return false;">Explore Family &rarr;</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- MAIN PRODUCT SHOWCASES -->
+        <main class="corp-main-content" id="showcases">
+            <div style="font-size: 11px; color: #5d6f80; margin-bottom: 16px; display: flex; justify-content: space-between;">
+                <strong>CORPORATE PRODUCT SHOWCASES</strong>
+                <span id="corp-result-counter">Showing 21 of 21 applications</span>
+            </div>
+
+            <!-- SHOWCASE 1: CAMERA & PHOTOGRAPHY -->
+            <div class="corp-showcase-section" data-sec-category="camera">
+                <div class="corp-showcase-head">
+                    <span class="corp-showcase-title">Camera &amp; Photography Solutions</span>
+                    <span class="corp-showcase-count">[9 Products]</span>
+                </div>
+
+                <!-- WTFC -->
+                <div class="corp-product-row" data-search="wtfc camera raw dng manual com.s2.camera">
+                    <div class="corp-prod-left">
+                        <img src="../../wtfc_icon.svg" alt="WTFC"/>
+                        <div class="corp-prod-info">
+                            <div class="corp-prod-title">WTFC: RAW &amp; Manual Camera <span class="corp-tag free">FREE / PRO</span></div>
+                            <div class="corp-prod-desc">Free unlimited RAW DNG capture, manual camera controls, video HDR, zebra exposure monitoring &amp; LUT color library.</div>
+                        </div>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.s2.camera" target="_blank" rel="noopener noreferrer" class="corp-action-btn">DOWNLOAD ON GOOGLE PLAY ↗</a>
+                </div>
+
+                <!-- Manual 2 -->
+                <div class="corp-product-row" data-search="manual 2 pro manual camera exposure com.ssolstice.camera.manual">
+                    <div class="corp-prod-left">
+                        <img src="../../icon_manual.webp" alt="Manual 2"/>
+                        <div class="corp-prod-info">
+                            <div class="corp-prod-title">Manual 2 - Pro Manual Camera <span class="corp-tag free">FREE / PRO</span></div>
+                            <div class="corp-prod-desc">Pure manual exposure control camera for Android photography enthusiasts and professionals.</div>
+                        </div>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.ssolstice.camera.manual" target="_blank" rel="noopener noreferrer" class="corp-action-btn">DOWNLOAD ON GOOGLE PLAY ↗</a>
+                </div>
+
+                <!-- DualView -->
+                <div class="corp-product-row" data-search="dual camera pip dualview com.ssolstice.dualcamera">
+                    <div class="corp-prod-left">
+                        <img src="../../logo_dualview.webp" alt="DualView"/>
+                        <div class="corp-prod-info">
+                            <div class="corp-prod-title">Dual Camera &amp; PiP - DualView <span class="corp-tag free">FREE</span></div>
+                            <div class="corp-prod-desc">Dual camera picture-in-picture recording for simultaneous front and rear camera video capture.</div>
+                        </div>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.ssolstice.dualcamera" target="_blank" rel="noopener noreferrer" class="corp-action-btn">DOWNLOAD ON GOOGLE PLAY ↗</a>
+                </div>
+
+                <!-- AuraRAW -->
+                <div class="corp-product-row" data-search="auraraw pro manual camera raw zebra com.s2olstice.auraraw.camera">
+                    <div class="corp-prod-left">
+                        <img src="../../icon_auraraw.webp" alt="AuraRAW"/>
+                        <div class="corp-prod-info">
+                            <div class="corp-prod-title">AuraRAW – Pro Manual Camera <span class="corp-tag free">FREE / PRO</span></div>
+                            <div class="corp-prod-desc">Pro RAW camera &amp; exposure monitor with focus peaking, zebra striping, and hardware controls.</div>
+                        </div>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.s2olstice.auraraw.camera" target="_blank" rel="noopener noreferrer" class="corp-action-btn">DOWNLOAD ON GOOGLE PLAY ↗</a>
+                </div>
+
+                <!-- AuraPro -->
+                <div class="corp-product-row" data-search="aurapro manual camera pro exposure com.s2olstice.aurapro">
+                    <div class="corp-prod-left">
+                        <img src="../../icon_auraraw.webp" alt="AuraPro"/>
+                        <div class="corp-prod-info">
+                            <div class="corp-prod-title">AuraPro – Manual Camera <span class="corp-tag paid">₫258,000</span></div>
+                            <div class="corp-prod-desc">Professional manual camera offering uncompressed exposure monitoring, histogram, and fine controls.</div>
+                        </div>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.s2olstice.aurapro" target="_blank" rel="noopener noreferrer" class="corp-action-btn">DOWNLOAD ON GOOGLE PLAY ↗</a>
+                </div>
+
+                <!-- Photino -->
+                <div class="corp-product-row" data-search="photino camegram vintage film camera com.s2.camegram">
+                    <div class="corp-prod-left">
+                        <img src="https://play-lh.googleusercontent.com/ughQ4XrBwBd1vawIxzGjh7XIMGISmkwKZlJ-5NVNmgPVXdhRYe1mSuKSiFVoV3tFcc2Oh7qDXt1YfLxIu2IU=w480-h960-rw" alt="Photino"/>
+                        <div class="corp-prod-info">
+                            <div class="corp-prod-title">Photino - Vintage Film Camera <span class="corp-tag free">FREE</span></div>
+                            <div class="corp-prod-desc">Creative camera filter app for artistic photo effects and retro film color presets.</div>
+                        </div>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.s2.camegram" target="_blank" rel="noopener noreferrer" class="corp-action-btn">DOWNLOAD ON GOOGLE PLAY ↗</a>
+                </div>
+
+                <!-- Darkmagic -->
+                <div class="corp-product-row" data-search="darkmagic camera pro manual darkroom com.ssolstice.darkmagic.camera">
+                    <div class="corp-prod-left">
+                        <img src="https://play-lh.googleusercontent.com/O2VoL8LTn96fQYp2Axtyvgafsg3d3Tw11EQZ7n8L_PCjBve05swCRKsz-zEOXbJlC9_hDI4X8ODD5lsN9MSqXNg=w480-h960-rw" alt="Darkmagic"/>
+                        <div class="corp-prod-info">
+                            <div class="corp-prod-title">Darkmagic Camera: Pro Manual <span class="corp-tag free">FREE</span></div>
+                            <div class="corp-prod-desc">Darkroom photography &amp; creative mood camera for stylized Android shooting.</div>
+                        </div>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.ssolstice.darkmagic.camera" target="_blank" rel="noopener noreferrer" class="corp-action-btn">DOWNLOAD ON GOOGLE PLAY ↗</a>
+                </div>
+
+                <!-- Framia -->
+                <div class="corp-product-row" data-search="framia camera composition photography frame com.ssolstice.photography">
+                    <div class="corp-prod-left">
+                        <img src="https://play-lh.googleusercontent.com/lrddUAf3yumk9jn92U0v6Ia6ZSAqADGt3pVn46QfyRtEKHTORKu7l68B29Bif1uwmzXm7VASJI5HtGlaZpuSeA=w480-h960-rw" alt="Framia"/>
+                        <div class="corp-prod-info">
+                            <div class="corp-prod-title">Framia: Camera Composition <span class="corp-tag free">FREE</span></div>
+                            <div class="corp-prod-desc">Photo framing, aspect ratio composition, and exhibition matting utility.</div>
+                        </div>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.ssolstice.photography" target="_blank" rel="noopener noreferrer" class="corp-action-btn">DOWNLOAD ON GOOGLE PLAY ↗</a>
+                </div>
+
+                <!-- LAPhoto -->
+                <div class="corp-product-row" data-search="laphoto photo editor com.ssolstice.photoeditor">
+                    <div class="corp-prod-left">
+                        <img src="../../icon_la_photo.webp" alt="LAPhoto"/>
+                        <div class="corp-prod-info">
+                            <div class="corp-prod-title">LAPhoto - Photo Editor <span class="corp-tag free">FREE</span></div>
+                            <div class="corp-prod-desc">Versatile mobile photo editor for quick cropping, color adjustments, and exports.</div>
+                        </div>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.ssolstice.photoeditor" target="_blank" rel="noopener noreferrer" class="corp-action-btn">DOWNLOAD ON GOOGLE PLAY ↗</a>
+                </div>
+            </div>
+
+            <!-- SHOWCASE 2: FILM & RETRO -->
+            <div class="corp-showcase-section" data-sec-category="film">
+                <div class="corp-showcase-head">
+                    <span class="corp-showcase-title">Film &amp; Retro Emulation Suite</span>
+                    <span class="corp-showcase-count">[6 Products]</span>
+                </div>
+
+                <!-- FILROLL -->
+                <div class="corp-product-row" data-search="filroll vintage film camera com.ssolstice.camera">
+                    <div class="corp-prod-left">
+                        <img src="../../icon_filroll.webp" alt="FILROLL"/>
+                        <div class="corp-prod-info">
+                            <div class="corp-prod-title">FILROLL: Vintage Film Camera <span class="corp-tag free">FREE</span></div>
+                            <div class="corp-prod-desc">Vintage film simulation camera featuring classic 35mm film stocks, grain profiles, and light leaks.</div>
+                        </div>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.ssolstice.camera" target="_blank" rel="noopener noreferrer" class="corp-action-btn">DOWNLOAD ON GOOGLE PLAY ↗</a>
+                </div>
+
+                <!-- PixelPocket -->
+                <div class="corp-product-row" data-search="pixelpocket pixel camera retro dithering com.s2.pixelpocket">
+                    <div class="corp-prod-left">
+                        <img src="https://play-lh.googleusercontent.com/pcsb/AEecphZpb1jsnUQWWo66vWP_IFroWSorvJAUGXNcYCVX3TsFcW6-LO7u5CSZHCniAkOxCZ0kUcDQQAkhKNhhkCcV4DwQmlenGg=w480-h960-rw" alt="PixelPocket"/>
+                        <div class="corp-prod-info">
+                            <div class="corp-prod-title">PixelPocket: Pixel Camera <span class="corp-tag free">FREE</span></div>
+                            <div class="corp-prod-desc">2-bit pixel camera with retro dithering patterns and 8-bit digital artwork simulation.</div>
+                        </div>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.s2.pixelpocket" target="_blank" rel="noopener noreferrer" class="corp-action-btn">DOWNLOAD ON GOOGLE PLAY ↗</a>
+                </div>
+
+                <!-- Instant.now -->
+                <div class="corp-product-row" data-search="instant now camera instant simulator com.s2.instant.camera">
+                    <div class="corp-prod-left">
+                        <img src="https://play-lh.googleusercontent.com/LMtMsKwEKr9iBM3VcQV3z9u32646WOKs1owc0IBrcNEckVLWybFpX0Hg2VEviJ2FV1gB4LVxWEFwZvj1Z3GYWb8=w480-h960-rw" alt="Instant.now"/>
+                        <div class="corp-prod-info">
+                            <div class="corp-prod-title">Instant.now: Instant Camera <span class="corp-tag free">FREE</span></div>
+                            <div class="corp-prod-desc">Instant camera emulator featuring chemical photo development simulation and retro acoustics.</div>
+                        </div>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.s2.instant.camera" target="_blank" rel="noopener noreferrer" class="corp-action-btn">DOWNLOAD ON GOOGLE PLAY ↗</a>
+                </div>
+
+                <!-- OldSoul -->
+                <div class="corp-product-row" data-search="oldsoul film camera analog com.ssolstice.camera.oldsoul">
+                    <div class="corp-prod-left">
+                        <img src="../../icon_oldsoul.webp" alt="OldSoul"/>
+                        <div class="corp-prod-info">
+                            <div class="corp-prod-title">OldSoul – Film Camera <span class="corp-tag free">FREE</span></div>
+                            <div class="corp-prod-desc">Analog film camera with vintage lens flare, light leaks, and retro color tones.</div>
+                        </div>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.ssolstice.camera.oldsoul" target="_blank" rel="noopener noreferrer" class="corp-action-btn">DOWNLOAD ON GOOGLE PLAY ↗</a>
+                </div>
+
+                <!-- Filmory -->
+                <div class="corp-product-row" data-search="filmory pro film camera vintage editor com.ssolstice.vintage.camera.editor">
+                    <div class="corp-prod-left">
+                        <img src="../../logo_filmory.webp" alt="Filmory"/>
+                        <div class="corp-prod-info">
+                            <div class="corp-prod-title">Filmory – Pro Film Camera <span class="corp-tag free">FREE</span></div>
+                            <div class="corp-prod-desc">Vintage camera photo editor with classic film emulation filters.</div>
+                        </div>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.ssolstice.vintage.camera.editor" target="_blank" rel="noopener noreferrer" class="corp-action-btn">DOWNLOAD ON GOOGLE PLAY ↗</a>
+                </div>
+
+                <!-- INKDOT -->
+                <div class="corp-product-row" data-search="inkdot halftone risograph cmyk com.s2.inkdot">
+                    <div class="corp-prod-left">
+                        <img src="https://play-lh.googleusercontent.com/pcsb/AEecphY_T9WV6NFwZe4Uu3N1hhI79EJqi1zzIoLvznE7ieda7M-awUAZN-dDM78qB1bjjTyZbykhg9VIuWEY4NjaoK9SrkWYlfDw=w480-h960-rw" alt="INKDOT"/>
+                        <div class="corp-prod-info">
+                            <div class="corp-prod-title">INKDOT: Halftone &amp; Risograph <span class="corp-tag free">FREE</span></div>
+                            <div class="corp-prod-desc">Halftone photography &amp; CMYK risograph print effect camera emulator.</div>
+                        </div>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.s2.inkdot" target="_blank" rel="noopener noreferrer" class="corp-action-btn">DOWNLOAD ON GOOGLE PLAY ↗</a>
+                </div>
+            </div>
+
+            <!-- SHOWCASE 3: FIELD & PRODUCTIVITY -->
+            <div class="corp-showcase-section" data-sec-category="field">
+                <div class="corp-showcase-head">
+                    <span class="corp-showcase-title">Field Work &amp; Productivity Solutions</span>
+                    <span class="corp-showcase-count">[1 Product]</span>
+                </div>
+
+                <!-- EverLog -->
+                <div class="corp-product-row" data-search="everlog event timeline log time com.ssolstice.time">
+                    <div class="corp-prod-left">
+                        <img src="../../logo_everlog.webp" alt="EverLog"/>
+                        <div class="corp-prod-info">
+                            <div class="corp-prod-title">EverLog – Event Timeline Log <span class="corp-tag free">FREE</span></div>
+                            <div class="corp-prod-desc">Event timeline tracker and personal milestone logging utility.</div>
+                        </div>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.ssolstice.time" target="_blank" rel="noopener noreferrer" class="corp-action-btn">DOWNLOAD ON GOOGLE PLAY ↗</a>
+                </div>
+            </div>
+
+            <!-- SHOWCASE 4: READING & MEDIA -->
+            <div class="corp-showcase-section" data-sec-category="reading">
+                <div class="corp-showcase-head">
+                    <span class="corp-showcase-title">Reading &amp; Media Applications</span>
+                    <span class="corp-showcase-count">[2 Products]</span>
+                </div>
+
+                <!-- Paperbook -->
+                <div class="corp-product-row" data-search="paperbook reader pdf epub com.s2.reader">
+                    <div class="corp-prod-left">
+                        <img src="https://play-lh.googleusercontent.com/pcsb/AEecphaJfpYp8FTKy8NxJ9UsioDPN_FcuWEaeJUmSn00rJKI-vygNweAJoCOf9mA7SALQa-P_1uMUoG7EzvSMSNBpV_bQQYc4A=w480-h960-rw" alt="Paperbook"/>
+                        <div class="corp-prod-info">
+                            <div class="corp-prod-title">Paperbook: PDF &amp; EPUB Reader <span class="corp-tag free">FREE</span></div>
+                            <div class="corp-prod-desc">Minimalist PDF &amp; EPUB document reader for clean, distraction-free reading.</div>
+                        </div>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.s2.reader" target="_blank" rel="noopener noreferrer" class="corp-action-btn">DOWNLOAD ON GOOGLE PLAY ↗</a>
+                </div>
+
+                <!-- IPTV+ Player -->
+                <div class="corp-product-row" data-search="iptv player live tv media com.ssolstice.iptv">
+                    <div class="corp-prod-left">
+                        <img src="../../logo_iptv.webp" alt="IPTV+ Player"/>
+                        <div class="corp-prod-info">
+                            <div class="corp-prod-title">IPTV+ Player – Live TV <span class="corp-tag free">FREE</span></div>
+                            <div class="corp-prod-desc">Streamlined live TV and playlist player for Android media playback.</div>
+                        </div>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.ssolstice.iptv" target="_blank" rel="noopener noreferrer" class="corp-action-btn">DOWNLOAD ON GOOGLE PLAY ↗</a>
+                </div>
+            </div>
+
+            <!-- SHOWCASE 5: UTILITIES & SECURITY -->
+            <div class="corp-showcase-section" data-sec-category="utility">
+                <div class="corp-showcase-head">
+                    <span class="corp-showcase-title">Utilities &amp; Security Tools</span>
+                    <span class="corp-showcase-count">[3 Products]</span>
+                </div>
+
+                <!-- Private Vault -->
+                <div class="corp-product-row" data-search="private vault hide photos security encryption com.ssolstice.vault">
+                    <div class="corp-prod-left">
+                        <img src="../../logo_private_vault.webp" alt="Private Vault"/>
+                        <div class="corp-prod-info">
+                            <div class="corp-prod-title">Private Vault – Hide Photos <span class="corp-tag free">FREE</span></div>
+                            <div class="corp-prod-desc">Secure encrypted photo &amp; document vault with PIN/Biometric lock.</div>
+                        </div>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.ssolstice.vault" target="_blank" rel="noopener noreferrer" class="corp-action-btn">DOWNLOAD ON GOOGLE PLAY ↗</a>
+                </div>
+
+                <!-- 10MB Browser -->
+                <div class="corp-product-row" data-search="10mb browser fast clean light com.ssolstice.browser">
+                    <div class="corp-prod-left">
+                        <img src="../../browser.webp" alt="10MB Browser"/>
+                        <div class="corp-prod-info">
+                            <div class="corp-prod-title">10MB Browser – Fast &amp; Clean <span class="corp-tag free">FREE</span></div>
+                            <div class="corp-prod-desc">Lightweight ultra-fast Android web browser designed for low RAM devices.</div>
+                        </div>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.ssolstice.browser" target="_blank" rel="noopener noreferrer" class="corp-action-btn">DOWNLOAD ON GOOGLE PLAY ↗</a>
+                </div>
+
+                <!-- Fake GPS -->
+                <div class="corp-product-row" data-search="fake gps location mock gps.webp">
+                    <div class="corp-prod-left">
+                        <img src="../../gps.webp" alt="Fake GPS"/>
+                        <div class="corp-prod-info">
+                            <div class="corp-prod-title">Fake GPS Location <span class="corp-tag free">FREE</span></div>
+                            <div class="corp-prod-desc">Location testing and GPS coordinate simulation tool for developers.</div>
+                        </div>
+                    </div>
+                    <a href="https://play.google.com/store/apps/dev?id=4762229976399806756" target="_blank" rel="noopener noreferrer" class="corp-action-btn">DOWNLOAD ON GOOGLE PLAY ↗</a>
+                </div>
+            </div>
+
+            <!-- STUDIO INTRODUCTION SECTION -->
+            <div class="corp-studio-section">
+                <h3>Technology made personal.</h3>
+                <p style="font-size: 11px; margin-bottom: 8px; color: #4a5568;">
+                    S²olstice Studio is an independent mobile software development studio dedicated to crafting professional tools that respect user privacy, run 100% on-device, and bring desktop-level precision to your pocket.
+                </p>
+                <p style="font-size: 11px; color: #4a5568;">
+                    <strong>Developer Entity:</strong> S²olstice Studio (ssolstice) | <strong>Portfolio:</strong> 21 Active Applications on Google Play Store | <strong>Support Email:</strong> <a href="mailto:ssolstice216@gmail.com">ssolstice216@gmail.com</a>
+                </p>
+            </div>
+        </main>
+
+        <!-- CORPORATE FOOTER -->
+        <footer class="corp-footer">
+            <p>© 2026 S²OLSTICE STUDIO. ALL RIGHTS RESERVED. HOSTED ON GITHUB PAGES.</p>
+            <nav>
+                <a href="../../about.html">About Studio</a> |
+                <a href="../../help.html">Help Center</a> |
+                <a href="../../terms.html">Terms of Service</a> |
+                <a href="../../privacy.html">Privacy Policy</a> |
+                <a href="../neo-web-1/index.html">Neo-Web 1.0</a> |
+                <a href="../neo-geocities/index.html">Neo-GeoCities</a> |
+                <a href="../web-15/index.html">Web 1.5 Portal</a> |
+                <a href="../japanese-tech/index.html">Japanese Tech Retro</a>
+            </nav>
+        </footer>
+    </div>
+
+</body>
+</html>

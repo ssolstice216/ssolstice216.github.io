@@ -1,0 +1,329 @@
+/* SSOLSTICE WEB 1.5 INTERNET PORTAL STYLESHEET (2002–2006 ERA) */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #E7EBEF;
+  color: #173653;
+  font-family: Tahoma, Verdana, Arial, sans-serif;
+  font-size: 11px;
+  line-height: 1.45;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  color: #24578A;
+  text-decoration: underline;
+}
+
+a:hover {
+  color: #E88719;
+}
+
+/* PORTAL WRAPPER */
+.portal-wrapper {
+  max-width: 1200px;
+  margin: 10px auto;
+  background-color: #FFFFFF;
+  border: 1px solid #B0C4DE;
+  box-shadow: 0 4px 15px rgba(23, 54, 83, 0.15);
+}
+
+/* HEADER & MASTHEAD */
+.portal-header {
+  background: linear-gradient(to bottom, #FFFFFF 0%, #E7EBEF 100%);
+  border-bottom: 1px solid #B0C4DE;
+  padding: 12px 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand-box h1 {
+  font-size: 22px;
+  font-weight: bold;
+  color: #173653;
+  letter-spacing: -0.5px;
+}
+
+.brand-box h1 span {
+  color: #E88719;
+}
+
+.brand-tagline {
+  font-size: 10px;
+  color: #556b2f;
+  margin-top: 2px;
+}
+
+.search-box-group {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.search-box-input {
+  font-family: Tahoma, sans-serif;
+  font-size: 11px;
+  padding: 4px 8px;
+  border: 1px solid #B0C4DE;
+  width: 220px;
+  background: #FFFFFF;
+}
+
+.search-box-btn {
+  background: linear-gradient(to bottom, #24578A 0%, #173653 100%);
+  color: #FFFFFF;
+  border: 1px solid #173653;
+  font-family: Tahoma, sans-serif;
+  font-size: 10px;
+  font-weight: bold;
+  padding: 4px 10px;
+  cursor: pointer;
+}
+
+.search-box-btn:hover {
+  background: #E88719;
+  border-color: #E88719;
+}
+
+/* HORIZONTAL NAVIGATION TABS */
+.portal-nav-tabs {
+  background-color: #24578A;
+  border-bottom: 2px solid #173653;
+  padding: 0 12px;
+  display: flex;
+  gap: 4px;
+  overflow-x: auto;
+}
+
+.tab-link {
+  background: #173653;
+  color: #D5E2EF;
+  padding: 6px 14px;
+  font-size: 11px;
+  font-weight: bold;
+  text-decoration: none;
+  border-top-left-radius: 3px;
+  border-top-right-radius: 3px;
+  white-space: nowrap;
+}
+
+.tab-link:hover, .tab-link.active {
+  background: #FFFFFF;
+  color: #173653;
+}
+
+/* 3-COLUMN PORTAL GRID */
+.portal-3col-grid {
+  display: grid;
+  grid-template-columns: 18% 62% 20%;
+  border-bottom: 1px solid #B0C4DE;
+}
+
+@media (max-width: 1024px) {
+  .portal-3col-grid {
+    grid-template-columns: 22% 78%;
+  }
+  .portal-right-col {
+    grid-column: span 2;
+    border-left: none !important;
+    border-top: 1px solid #B0C4DE;
+  }
+}
+
+@media (max-width: 640px) {
+  .portal-3col-grid {
+    grid-template-columns: 1fr;
+  }
+  .portal-right-col {
+    grid-column: span 1;
+  }
+}
+
+/* LEFT COLUMN MODULES */
+.portal-left-col {
+  background-color: #F4F7FA;
+  border-right: 1px solid #B0C4DE;
+  padding: 10px;
+}
+
+.portal-module {
+  background: #FFFFFF;
+  border: 1px solid #B0C4DE;
+  margin-bottom: 12px;
+}
+
+.module-header {
+  background: linear-gradient(to bottom, #D5E2EF 0%, #B0C4DE 100%);
+  color: #173653;
+  font-weight: bold;
+  padding: 5px 8px;
+  font-size: 11px;
+  border-bottom: 1px solid #B0C4DE;
+}
+
+.module-body {
+  padding: 8px;
+}
+
+.cat-nav-list {
+  list-style: none;
+}
+
+.cat-nav-list li {
+  margin-bottom: 5px;
+  padding-left: 10px;
+  position: relative;
+}
+
+.cat-nav-list li::before {
+  content: "›";
+  position: absolute;
+  left: 0;
+  color: #24578A;
+  font-weight: bold;
+}
+
+/* CENTER COLUMN CONTENT */
+.portal-center-col {
+  padding: 12px 16px;
+  background-color: #FFFFFF;
+}
+
+/* FEATURED MODULE */
+.featured-hero {
+  background: linear-gradient(to bottom, #F4F7FA 0%, #E7EBEF 100%);
+  border: 1px solid #24578A;
+  padding: 10px 14px;
+  margin-bottom: 16px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.featured-hero img {
+  width: 48px;
+  height: 48px;
+  border-radius: 4px;
+  border: 1px solid #B0C4DE;
+}
+
+.featured-title {
+  font-size: 13px;
+  font-weight: bold;
+  color: #173653;
+}
+
+.featured-badge {
+  background: #E88719;
+  color: #FFFFFF;
+  font-size: 9px;
+  font-weight: bold;
+  padding: 1px 5px;
+  border-radius: 2px;
+}
+
+/* COMPACT ENTRY LIST */
+.section-bar {
+  font-size: 12px;
+  font-weight: bold;
+  color: #173653;
+  border-bottom: 2px solid #24578A;
+  padding-bottom: 3px;
+  margin-top: 14px;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.entry-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.entry-row {
+  background-color: #FFFFFF;
+  border: 1px solid #E7EBEF;
+  border-left: 3px solid #24578A;
+  padding: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.entry-row:hover {
+  background-color: #F4F7FA;
+  border-color: #B0C4DE;
+  border-left-color: #E88719;
+}
+
+.entry-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.entry-left img {
+  width: 32px;
+  height: 32px;
+  border-radius: 4px;
+  border: 1px solid #B0C4DE;
+  object-fit: cover;
+}
+
+.entry-name {
+  font-weight: bold;
+  font-size: 11px;
+}
+
+.entry-desc {
+  font-size: 10px;
+  color: #555555;
+  margin-top: 2px;
+}
+
+.portal-btn {
+  background: linear-gradient(to bottom, #FFFFFF 0%, #D5E2EF 100%);
+  border: 1px solid #24578A;
+  color: #173653;
+  padding: 3px 8px;
+  font-size: 10px;
+  font-weight: bold;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.portal-btn:hover {
+  background: #24578A;
+  color: #FFFFFF;
+}
+
+/* RIGHT COLUMN MODULES */
+.portal-right-col {
+  background-color: #F4F7FA;
+  border-left: 1px solid #B0C4DE;
+  padding: 10px;
+}
+
+/* FOOTER */
+.portal-footer {
+  background-color: #E7EBEF;
+  border-top: 1px solid #B0C4DE;
+  padding: 12px 18px;
+  text-align: center;
+  font-size: 10px;
+  color: #555555;
+}
+
+.portal-footer nav {
+  margin-top: 4px;
+}

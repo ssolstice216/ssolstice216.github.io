@@ -1,0 +1,304 @@
+/* SSOLSTICE STANDALONE NEO-GEOCITIES PROTOTYPE STYLESHEET (1996–2003 ERA) */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #100b20;
+  background-image:
+    radial-gradient(1px 1px at 20px 30px, #ffffff, rgba(0,0,0,0)),
+    radial-gradient(1px 1px at 40px 70px, #c084fc, rgba(0,0,0,0)),
+    radial-gradient(1px 1px at 50px 160px, #38bdf8, rgba(0,0,0,0)),
+    radial-gradient(1px 1px at 90px 40px, #ffffff, rgba(0,0,0,0)),
+    radial-gradient(1.5px 1.5px at 130px 80px, #f472b6, rgba(0,0,0,0)),
+    radial-gradient(1px 1px at 160px 120px, #ffffff, rgba(0,0,0,0));
+  background-repeat: repeat;
+  background-size: 200px 200px;
+  color: #f3e8ff;
+  font-family: Verdana, Arial, sans-serif;
+  font-size: 13px;
+  line-height: 1.6;
+  padding: 20px 10px;
+}
+
+a {
+  color: #38bdf8;
+  text-decoration: underline;
+}
+
+a:visited {
+  color: #c084fc;
+}
+
+a:hover {
+  color: #f472b6;
+}
+
+/* CENTERED GEOCITIES CONTAINER */
+.geocities-container {
+  max-width: 940px;
+  margin: 0 auto;
+  background-color: #241745;
+  border: 2px dashed #c084fc;
+  box-shadow: 0 0 20px rgba(192, 132, 252, 0.25);
+  padding: 20px;
+}
+
+/* TOP WELCOME & HEADER */
+.top-notice {
+  text-align: center;
+  font-size: 11px;
+  color: #f472b6;
+  font-family: "Courier New", monospace;
+  margin-bottom: 8px;
+}
+
+.title-header {
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.title-header h1 {
+  font-family: "Times New Roman", Times, Georgia, serif;
+  font-size: 40px;
+  font-weight: bold;
+  color: #facc15;
+  text-shadow: 2px 2px 4px #000000;
+  letter-spacing: -0.5px;
+}
+
+.tagline {
+  font-size: 12px;
+  color: #38bdf8;
+  font-family: "Courier New", monospace;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin-top: 4px;
+}
+
+/* HORIZONTAL NAVIGATION */
+.geo-nav {
+  text-align: center;
+  margin: 16px 0 12px;
+  font-size: 12px;
+}
+
+.geo-nav a {
+  margin: 0 8px;
+  font-weight: bold;
+}
+
+/* RAINBOW SEPARATOR BAR */
+.rainbow-bar {
+  height: 4px;
+  background: linear-gradient(to right, #ff0000, #ff7f00, #ffff00, #00ff00, #0000ff, #4b0082, #8b00ff);
+  margin: 16px 0 20px;
+  border: none;
+}
+
+/* WELCOME BOX */
+.welcome-box {
+  background-color: #2d1d56;
+  border: 1px solid #c084fc;
+  padding: 14px 18px;
+  margin-bottom: 24px;
+}
+
+.welcome-box h2 {
+  font-family: "Times New Roman", Times, serif;
+  color: #facc15;
+  font-size: 20px;
+  margin-bottom: 8px;
+  border-bottom: 1px dashed #c084fc;
+  padding-bottom: 4px;
+}
+
+/* CATEGORY COLLECTIONS */
+.section-head {
+  font-family: "Times New Roman", Times, serif;
+  color: #facc15;
+  font-size: 22px;
+  margin: 24px 0 12px;
+  border-bottom: 2px solid #38bdf8;
+  padding-bottom: 4px;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.section-head span.count {
+  font-size: 12px;
+  color: #f472b6;
+  font-family: "Courier New", monospace;
+}
+
+/* 3-COLUMN DESKTOP ENTRY GRID */
+.collection-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 800px) {
+  .collection-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .collection-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.app-entry-card {
+  background-color: #2d1d56;
+  border: 1px solid #c084fc;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.app-entry-card:hover {
+  border-color: #f472b6;
+  background-color: #352264;
+}
+
+.app-header-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.app-header-row img {
+  width: 40px;
+  height: 40px;
+  border-radius: 6px;
+  border: 1px solid #c084fc;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.app-title-text {
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.app-desc-text {
+  font-size: 11px;
+  color: #d8b4fe;
+  margin-bottom: 10px;
+}
+
+.app-footer-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px dashed rgba(192, 132, 252, 0.4);
+  padding-top: 8px;
+  margin-top: auto;
+}
+
+.price-tag {
+  font-size: 9px;
+  font-weight: bold;
+  font-family: "Courier New", monospace;
+  background: #38bdf8;
+  color: #000000;
+  padding: 2px 6px;
+  border-radius: 2px;
+  text-transform: uppercase;
+}
+
+.price-tag.pro {
+  background: #f472b6;
+  color: #000000;
+}
+
+.price-tag.paid {
+  background: #facc15;
+  color: #000000;
+}
+
+.link-btn {
+  font-size: 10px;
+  font-weight: bold;
+  color: #38bdf8;
+  text-decoration: underline;
+}
+
+/* STUDIO INFO & CONTACT BOX */
+.studio-info-box {
+  background-color: #2d1d56;
+  border: 1px solid #38bdf8;
+  padding: 16px;
+  margin: 28px 0;
+}
+
+.studio-info-box h3 {
+  font-family: "Times New Roman", Times, serif;
+  color: #facc15;
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+/* 88x31 RETRO WEB BADGES PANEL */
+.badges-panel {
+  text-align: center;
+  margin: 24px 0;
+}
+
+.badges-panel h4 {
+  font-family: "Courier New", monospace;
+  font-size: 11px;
+  color: #f472b6;
+  margin-bottom: 10px;
+}
+
+.badges-flex {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.retro-badge {
+  width: 88px;
+  height: 31px;
+  border: 1px solid #c084fc;
+  font-family: "Courier New", monospace;
+  font-size: 8px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  line-height: 1.1;
+  box-shadow: 1px 1px 0 #ffffff inset;
+  user-select: none;
+}
+
+.b-indie { background: #0c4a6e; color: #38bdf8; }
+.b-vn { background: #991b1b; color: #facc15; }
+.b-android { background: #14532d; color: #4ade80; }
+.b-web { background: #701a75; color: #f472b6; }
+
+/* FOOTER */
+.geo-footer {
+  text-align: center;
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 2px dashed #c084fc;
+  font-size: 11px;
+  color: #d8b4fe;
+}
+
+.geo-footer nav {
+  margin: 8px 0;
+}

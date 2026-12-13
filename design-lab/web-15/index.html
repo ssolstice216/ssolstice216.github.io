@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>S²olstice Studio — Web 1.5 Internet Portal (2002–2006)</title>
+    <link rel="icon" type="image/webp" href="../../icon_filroll.webp"/>
+    <link rel="stylesheet" href="style.css"/>
+    <script src="portal.js"></script>
+</head>
+<body>
+
+    <div class="portal-wrapper">
+        <!-- HEADER & MASTHEAD -->
+        <header class="portal-header">
+            <div class="brand-box">
+                <h1>S²olstice <span>Studio</span></h1>
+                <div class="brand-tagline">INDEPENDENT SOFTWARE PORTAL // HO CHI MINH CITY</div>
+            </div>
+            <div class="search-box-group">
+                <input type="text" id="web15-search-input" class="search-box-input" placeholder="Search application name or keyword..." onkeyup="searchPortal()"/>
+                <button class="search-box-btn" onclick="searchPortal()">Search</button>
+            </div>
+        </header>
+
+        <!-- HORIZONTAL NAVIGATION TABS -->
+        <nav class="portal-nav-tabs">
+            <a href="#" class="tab-link active" onclick="filterPortalCategory('all', this); return false;">All Software (21)</a>
+            <a href="#" class="tab-link" onclick="filterPortalCategory('camera', this); return false;">Camera &amp; Photography (9)</a>
+            <a href="#" class="tab-link" onclick="filterPortalCategory('film', this); return false;">Film &amp; Retro (6)</a>
+            <a href="#" class="tab-link" onclick="filterPortalCategory('field', this); return false;">Field &amp; Survey (1)</a>
+            <a href="#" class="tab-link" onclick="filterPortalCategory('reading', this); return false;">Reading &amp; Media (2)</a>
+            <a href="#" class="tab-link" onclick="filterPortalCategory('utility', this); return false;">Utilities &amp; Security (3)</a>
+        </nav>
+
+        <!-- 3-COLUMN PORTAL GRID -->
+        <div class="portal-3col-grid">
+            <!-- LEFT COLUMN -->
+            <aside class="portal-left-col">
+                <div class="portal-module">
+                    <div class="module-header">Browse Software</div>
+                    <div class="module-body">
+                        <ul class="cat-nav-list">
+                            <li><a href="#" onclick="filterPortalCategory('camera'); return false;">Camera &amp; Manual (9)</a></li>
+                            <li><a href="#" onclick="filterPortalCategory('film'); return false;">Film &amp; Retro (6)</a></li>
+                            <li><a href="#" onclick="filterPortalCategory('field'); return false;">Field &amp; Survey (1)</a></li>
+                            <li><a href="#" onclick="filterPortalCategory('reading'); return false;">Reading &amp; Media (2)</a></li>
+                            <li><a href="#" onclick="filterPortalCategory('utility'); return false;">Vault &amp; Security (3)</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="portal-module">
+                    <div class="module-header">Quick Links</div>
+                    <div class="module-body">
+                        <ul class="cat-nav-list">
+                            <li><a href="https://play.google.com/store/apps/dev?id=4762229976399806756" target="_blank" rel="noopener noreferrer">Developer Profile ↗</a></li>
+                            <li><a href="../../about.html">About Studio</a></li>
+                            <li><a href="../../help.html">Help Center</a></li>
+                            <li><a href="mailto:ssolstice216@gmail.com">Contact Support</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- CENTER COLUMN (PRIMARY CONTENT AREA) -->
+            <main class="portal-center-col">
+                <!-- FEATURED SOFTWARE MODULE -->
+                <div class="featured-hero">
+                    <img src="../../wtfc_icon.svg" alt="WTFC"/>
+                    <div style="flex: 1;">
+                        <div style="display: flex; gap: 8px; align-items: center;">
+                            <span class="featured-title">WTFC: RAW &amp; Manual Camera</span>
+                            <span class="featured-badge">FEATURED</span>
+                        </div>
+                        <div style="font-size: 10px; color: #555555; margin: 3px 0 6px;">Free unlimited RAW DNG capture, manual camera controls, video HDR, zebra exposure monitoring &amp; LUT color library. [FREE / PRO]</div>
+                        <a href="https://play.google.com/store/apps/details?id=com.s2.camera" target="_blank" rel="noopener noreferrer" class="portal-btn">DOWNLOAD ON GOOGLE PLAY ↗</a>
+                    </div>
+                </div>
+
+                <div class="section-bar">
+                    <span>SOFTWARE DISCOVERY DIRECTORY</span>
+                    <span id="portal-result-counter" style="font-weight: normal; font-size: 10px; color: #555555;">Showing 21 of 21 applications</span>
+                </div>
+
+                <!-- CATEGORY 1: CAMERA & PHOTOGRAPHY -->
+                <div class="category-section" data-sec-category="camera">
+                    <div style="font-weight: bold; color: #24578A; margin: 10px 0 6px; font-size: 11px; border-bottom: 1px dashed #B0C4DE;">
+                        Camera &amp; Photography (9)
+                    </div>
+                    <div class="entry-list">
+                        <!-- WTFC -->
+                        <div class="entry-row" data-search="wtfc camera raw dng manual com.s2.camera">
+                            <div class="entry-left">
+                                <img src="../../wtfc_icon.svg" alt="WTFC"/>
+                                <div>
+                                    <div class="entry-name"><a href="https://play.google.com/store/apps/details?id=com.s2.camera" target="_blank" rel="noopener noreferrer">WTFC: RAW &amp; Manual Camera</a> <span class="featured-badge" style="background:#0066cc;">FREE / PRO</span></div>
+                                    <div class="entry-desc">Free unlimited RAW DNG capture, manual controls &amp; zebra monitoring.</div>
+                                </div>
+                            </div>
+                            <a href="https://play.google.com/store/apps/details?id=com.s2.camera" target="_blank" rel="noopener noreferrer" class="portal-btn">GOOGLE PLAY ↗</a>
+                        </div>
+
+                        <!-- Manual 2 -->
+                        <div class="entry-row" data-search="manual 2 pro manual camera exposure com.ssolstice.camera.manual">
+                            <div class="entry-left">
+                                <img src="../../icon_manual.webp" alt="Manual 2"/>
+                                <div>
+                                    <div class="entry-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.camera.manual" target="_blank" rel="noopener noreferrer">Manual 2 - Pro Manual Camera</a> <span class="featured-badge" style="background:#0066cc;">FREE / PRO</span></div>
+                                    <div class="entry-desc">Pure manual exposure control camera for photography enthusiasts.</div>
+                                </div>
+                            </div>
+                            <a href="https://play.google.com/store/apps/details?id=com.ssolstice.camera.manual" target="_blank" rel="noopener noreferrer" class="portal-btn">GOOGLE PLAY ↗</a>
+                        </div>
+
+                        <!-- DualView -->
+                        <div class="entry-row" data-search="dual camera pip dualview com.ssolstice.dualcamera">
+                            <div class="entry-left">
+                                <img src="../../logo_dualview.webp" alt="DualView"/>
+                                <div>
+                                    <div class="entry-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.dualcamera" target="_blank" rel="noopener noreferrer">Dual Camera &amp; PiP - DualView</a> <span class="featured-badge" style="background:#008800;">FREE</span></div>
+                                    <div class="entry-desc">Dual camera picture-in-picture recording for simultaneous front and rear video.</div>
+                                </div>
+                            </div>
+                            <a href="https://play.google.com/store/apps/details?id=com.ssolstice.dualcamera" target="_blank" rel="noopener noreferrer" class="portal-btn">GOOGLE PLAY ↗</a>
+                        </div>
+
+                        <!-- AuraRAW -->
+                        <div class="entry-row" data-search="auraraw pro manual camera raw zebra com.s2olstice.auraraw.camera">
+                            <div class="entry-left">
+                                <img src="../../icon_auraraw.webp" alt="AuraRAW"/>
+                                <div>
+                                    <div class="entry-name"><a href="https://play.google.com/store/apps/details?id=com.s2olstice.auraraw.camera" target="_blank" rel="noopener noreferrer">AuraRAW – Pro Manual Camera</a> <span class="featured-badge" style="background:#0066cc;">FREE / PRO</span></div>
+                                    <div class="entry-desc">Pro RAW camera &amp; exposure monitor with focus peaking &amp; zebra striping.</div>
+                                </div>
+                            </div>
+                            <a href="https://play.google.com/store/apps/details?id=com.s2olstice.auraraw.camera" target="_blank" rel="noopener noreferrer" class="portal-btn">GOOGLE PLAY ↗</a>
+                        </div>
+
+                        <!-- AuraPro -->
+                        <div class="entry-row" data-search="aurapro manual camera pro exposure com.s2olstice.aurapro">
+                            <div class="entry-left">
+                                <img src="../../icon_auraraw.webp" alt="AuraPro"/>
+                                <div>
+                                    <div class="entry-name"><a href="https://play.google.com/store/apps/details?id=com.s2olstice.aurapro" target="_blank" rel="noopener noreferrer">AuraPro – Manual Camera</a> <span class="featured-badge" style="background:#cc0000;">₫258,000</span></div>
+                                    <div class="entry-desc">Professional manual camera offering uncompressed exposure monitoring.</div>
+                                </div>
+                            </div>
+                            <a href="https://play.google.com/store/apps/details?id=com.s2olstice.aurapro" target="_blank" rel="noopener noreferrer" class="portal-btn">GOOGLE PLAY ↗</a>
+                        </div>
+
+                        <!-- Photino -->
+                        <div class="entry-row" data-search="photino camegram vintage film camera com.s2.camegram">
+                            <div class="entry-left">
+                                <img src="https://play-lh.googleusercontent.com/ughQ4XrBwBd1vawIxzGjh7XIMGISmkwKZlJ-5NVNmgPVXdhRYe1mSuKSiFVoV3tFcc2Oh7qDXt1YfLxIu2IU=w480-h960-rw" alt="Photino"/>
+                                <div>
+                                    <div class="entry-name"><a href="https://play.google.com/store/apps/details?id=com.s2.camegram" target="_blank" rel="noopener noreferrer">Photino - Vintage Film Camera</a> <span class="featured-badge" style="background:#008800;">FREE</span></div>
+                                    <div class="entry-desc">Creative camera filter app for artistic photo effects.</div>
+                                </div>
+                            </div>
+                            <a href="https://play.google.com/store/apps/details?id=com.s2.camegram" target="_blank" rel="noopener noreferrer" class="portal-btn">GOOGLE PLAY ↗</a>
+                        </div>
+
+                        <!-- Darkmagic -->
+                        <div class="entry-row" data-search="darkmagic camera pro manual darkroom com.ssolstice.darkmagic.camera">
+                            <div class="entry-left">
+                                <img src="https://play-lh.googleusercontent.com/O2VoL8LTn96fQYp2Axtyvgafsg3d3Tw11EQZ7n8L_PCjBve05swCRKsz-zEOXbJlC9_hDI4X8ODD5lsN9MSqXNg=w480-h960-rw" alt="Darkmagic"/>
+                                <div>
+                                    <div class="entry-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.darkmagic.camera" target="_blank" rel="noopener noreferrer">Darkmagic Camera: Pro Manual</a> <span class="featured-badge" style="background:#008800;">FREE</span></div>
+                                    <div class="entry-desc">Darkroom photography &amp; creative mood camera.</div>
+                                </div>
+                            </div>
+                            <a href="https://play.google.com/store/apps/details?id=com.ssolstice.darkmagic.camera" target="_blank" rel="noopener noreferrer" class="portal-btn">GOOGLE PLAY ↗</a>
+                        </div>
+
+                        <!-- Framia -->
+                        <div class="entry-row" data-search="framia camera composition photography frame com.ssolstice.photography">
+                            <div class="entry-left">
+                                <img src="https://play-lh.googleusercontent.com/lrddUAf3yumk9jn92U0v6Ia6ZSAqADGt3pVn46QfyRtEKHTORKu7l68B29Bif1uwmzXm7VASJI5HtGlaZpuSeA=w480-h960-rw" alt="Framia"/>
+                                <div>
+                                    <div class="entry-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.photography" target="_blank" rel="noopener noreferrer">Framia: Camera Composition</a> <span class="featured-badge" style="background:#008800;">FREE</span></div>
+                                    <div class="entry-desc">Photo framing &amp; aspect ratio composition utility.</div>
+                                </div>
+                            </div>
+                            <a href="https://play.google.com/store/apps/details?id=com.ssolstice.photography" target="_blank" rel="noopener noreferrer" class="portal-btn">GOOGLE PLAY ↗</a>
+                        </div>
+
+                        <!-- LAPhoto -->
+                        <div class="entry-row" data-search="laphoto photo editor com.ssolstice.photoeditor">
+                            <div class="entry-left">
+                                <img src="../../icon_la_photo.webp" alt="LAPhoto"/>
+                                <div>
+                                    <div class="entry-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.photoeditor" target="_blank" rel="noopener noreferrer">LAPhoto - Photo Editor</a> <span class="featured-badge" style="background:#008800;">FREE</span></div>
+                                    <div class="entry-desc">Versatile mobile photo editor for quick cropping &amp; color exports.</div>
+                                </div>
+                            </div>
+                            <a href="https://play.google.com/store/apps/details?id=com.ssolstice.photoeditor" target="_blank" rel="noopener noreferrer" class="portal-btn">GOOGLE PLAY ↗</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CATEGORY 2: FILM & RETRO -->
+                <div class="category-section" data-sec-category="film">
+                    <div style="font-weight: bold; color: #24578A; margin: 10px 0 6px; font-size: 11px; border-bottom: 1px dashed #B0C4DE;">
+                        Film &amp; Retro Simulators (6)
+                    </div>
+                    <div class="entry-list">
+                        <!-- FILROLL -->
+                        <div class="entry-row" data-search="filroll vintage film camera com.ssolstice.camera">
+                            <div class="entry-left">
+                                <img src="../../icon_filroll.webp" alt="FILROLL"/>
+                                <div>
+                                    <div class="entry-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.camera" target="_blank" rel="noopener noreferrer">FILROLL: Vintage Film Camera</a> <span class="featured-badge" style="background:#008800;">FREE</span></div>
+                                    <div class="entry-desc">Vintage film simulation camera featuring classic 35mm film stocks.</div>
+                                </div>
+                            </div>
+                            <a href="https://play.google.com/store/apps/details?id=com.ssolstice.camera" target="_blank" rel="noopener noreferrer" class="portal-btn">GOOGLE PLAY ↗</a>
+                        </div>
+
+                        <!-- PixelPocket -->
+                        <div class="entry-row" data-search="pixelpocket pixel camera retro dithering com.s2.pixelpocket">
+                            <div class="entry-left">
+                                <img src="https://play-lh.googleusercontent.com/pcsb/AEecphZpb1jsnUQWWo66vWP_IFroWSorvJAUGXNcYCVX3TsFcW6-LO7u5CSZHCniAkOxCZ0kUcDQQAkhKNhhkCcV4DwQmlenGg=w480-h960-rw" alt="PixelPocket"/>
+                                <div>
+                                    <div class="entry-name"><a href="https://play.google.com/store/apps/details?id=com.s2.pixelpocket" target="_blank" rel="noopener noreferrer">PixelPocket: Pixel Camera</a> <span class="featured-badge" style="background:#008800;">FREE</span></div>
+                                    <div class="entry-desc">2-bit pixel camera with retro dithering patterns.</div>
+                                </div>
+                            </div>
+                            <a href="https://play.google.com/store/apps/details?id=com.s2.pixelpocket" target="_blank" rel="noopener noreferrer" class="portal-btn">GOOGLE PLAY ↗</a>
+                        </div>
+
+                        <!-- Instant.now -->
+                        <div class="entry-row" data-search="instant now camera instant simulator com.s2.instant.camera">
+                            <div class="entry-left">
+                                <img src="https://play-lh.googleusercontent.com/LMtMsKwEKr9iBM3VcQV3z9u32646WOKs1owc0IBrcNEckVLWybFpX0Hg2VEviJ2FV1gB4LVxWEFwZvj1Z3GYWb8=w480-h960-rw" alt="Instant.now"/>
+                                <div>
+                                    <div class="entry-name"><a href="https://play.google.com/store/apps/details?id=com.s2.instant.camera" target="_blank" rel="noopener noreferrer">Instant.now: Instant Camera</a> <span class="featured-badge" style="background:#008800;">FREE</span></div>
+                                    <div class="entry-desc">Instant camera emulator featuring chemical photo development.</div>
+                                </div>
+                            </div>
+                            <a href="https://play.google.com/store/apps/details?id=com.s2.instant.camera" target="_blank" rel="noopener noreferrer" class="portal-btn">GOOGLE PLAY ↗</a>
+                        </div>
+
+                        <!-- OldSoul -->
+                        <div class="entry-row" data-search="oldsoul film camera analog com.ssolstice.camera.oldsoul">
+                            <div class="entry-left">
+                                <img src="../../icon_oldsoul.webp" alt="OldSoul"/>
+                                <div>
+                                    <div class="entry-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.camera.oldsoul" target="_blank" rel="noopener noreferrer">OldSoul – Film Camera</a> <span class="featured-badge" style="background:#008800;">FREE</span></div>
+                                    <div class="entry-desc">Analog film camera with vintage lens flare &amp; retro tones.</div>
+                                </div>
+                            </div>
+                            <a href="https://play.google.com/store/apps/details?id=com.ssolstice.camera.oldsoul" target="_blank" rel="noopener noreferrer" class="portal-btn">GOOGLE PLAY ↗</a>
+                        </div>
+
+                        <!-- Filmory -->
+                        <div class="entry-row" data-search="filmory pro film camera vintage editor com.ssolstice.vintage.camera.editor">
+                            <div class="entry-left">
+                                <img src="../../logo_filmory.webp" alt="Filmory"/>
+                                <div>
+                                    <div class="entry-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.vintage.camera.editor" target="_blank" rel="noopener noreferrer">Filmory – Pro Film Camera</a> <span class="featured-badge" style="background:#008800;">FREE</span></div>
+                                    <div class="entry-desc">Vintage camera photo editor with classic film emulation filters.</div>
+                                </div>
+                            </div>
+                            <a href="https://play.google.com/store/apps/details?id=com.ssolstice.vintage.camera.editor" target="_blank" rel="noopener noreferrer" class="portal-btn">GOOGLE PLAY ↗</a>
+                        </div>
+
+                        <!-- INKDOT -->
+                        <div class="entry-row" data-search="inkdot halftone risograph cmyk com.s2.inkdot">
+                            <div class="entry-left">
+                                <img src="https://play-lh.googleusercontent.com/pcsb/AEecphY_T9WV6NFwZe4Uu3N1hhI79EJqi1zzIoLvznE7ieda7M-awUAZN-dDM78qB1bjjTyZbykhg9VIuWEY4NjaoK9SrkWYlfDw=w480-h960-rw" alt="INKDOT"/>
+                                <div>
+                                    <div class="entry-name"><a href="https://play.google.com/store/apps/details?id=com.s2.inkdot" target="_blank" rel="noopener noreferrer">INKDOT: Halftone &amp; Risograph</a> <span class="featured-badge" style="background:#008800;">FREE</span></div>
+                                    <div class="entry-desc">Halftone photography &amp; CMYK risograph print emulator.</div>
+                                </div>
+                            </div>
+                            <a href="https://play.google.com/store/apps/details?id=com.s2.inkdot" target="_blank" rel="noopener noreferrer" class="portal-btn">GOOGLE PLAY ↗</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CATEGORY 3: FIELD & SURVEY -->
+                <div class="category-section" data-sec-category="field">
+                    <div style="font-weight: bold; color: #24578A; margin: 10px 0 6px; font-size: 11px; border-bottom: 1px dashed #B0C4DE;">
+                        Field &amp; Survey (1)
+                    </div>
+                    <div class="entry-list">
+                        <!-- EverLog -->
+                        <div class="entry-row" data-search="everlog event timeline log time com.ssolstice.time">
+                            <div class="entry-left">
+                                <img src="../../logo_everlog.webp" alt="EverLog"/>
+                                <div>
+                                    <div class="entry-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.time" target="_blank" rel="noopener noreferrer">EverLog – Event Timeline Log</a> <span class="featured-badge" style="background:#008800;">FREE</span></div>
+                                    <div class="entry-desc">Event timeline tracker and personal milestone logging utility.</div>
+                                </div>
+                            </div>
+                            <a href="https://play.google.com/store/apps/details?id=com.ssolstice.time" target="_blank" rel="noopener noreferrer" class="portal-btn">GOOGLE PLAY ↗</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CATEGORY 4: READING & MEDIA -->
+                <div class="category-section" data-sec-category="reading">
+                    <div style="font-weight: bold; color: #24578A; margin: 10px 0 6px; font-size: 11px; border-bottom: 1px dashed #B0C4DE;">
+                        Reading &amp; Media (2)
+                    </div>
+                    <div class="entry-list">
+                        <!-- Paperbook -->
+                        <div class="entry-row" data-search="paperbook reader pdf epub com.s2.reader">
+                            <div class="entry-left">
+                                <img src="https://play-lh.googleusercontent.com/pcsb/AEecphaJfpYp8FTKy8NxJ9UsioDPN_FcuWEaeJUmSn00rJKI-vygNweAJoCOf9mA7SALQa-P_1uMUoG7EzvSMSNBpV_bQQYc4A=w480-h960-rw" alt="Paperbook"/>
+                                <div>
+                                    <div class="entry-name"><a href="https://play.google.com/store/apps/details?id=com.s2.reader" target="_blank" rel="noopener noreferrer">Paperbook: PDF &amp; EPUB Reader</a> <span class="featured-badge" style="background:#008800;">FREE</span></div>
+                                    <div class="entry-desc">Minimalist PDF &amp; EPUB document reader for clean reading.</div>
+                                </div>
+                            </div>
+                            <a href="https://play.google.com/store/apps/details?id=com.s2.reader" target="_blank" rel="noopener noreferrer" class="portal-btn">GOOGLE PLAY ↗</a>
+                        </div>
+
+                        <!-- IPTV+ Player -->
+                        <div class="entry-row" data-search="iptv player live tv media com.ssolstice.iptv">
+                            <div class="entry-left">
+                                <img src="../../logo_iptv.webp" alt="IPTV+ Player"/>
+                                <div>
+                                    <div class="entry-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.iptv" target="_blank" rel="noopener noreferrer">IPTV+ Player – Live TV</a> <span class="featured-badge" style="background:#008800;">FREE</span></div>
+                                    <div class="entry-desc">Streamlined live TV and playlist player for Android.</div>
+                                </div>
+                            </div>
+                            <a href="https://play.google.com/store/apps/details?id=com.ssolstice.iptv" target="_blank" rel="noopener noreferrer" class="portal-btn">GOOGLE PLAY ↗</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CATEGORY 5: UTILITIES & SECURITY -->
+                <div class="category-section" data-sec-category="utility">
+                    <div style="font-weight: bold; color: #24578A; margin: 10px 0 6px; font-size: 11px; border-bottom: 1px dashed #B0C4DE;">
+                        Utilities &amp; Security (3)
+                    </div>
+                    <div class="entry-list">
+                        <!-- Private Vault -->
+                        <div class="entry-row" data-search="private vault hide photos security encryption com.ssolstice.vault">
+                            <div class="entry-left">
+                                <img src="../../logo_private_vault.webp" alt="Private Vault"/>
+                                <div>
+                                    <div class="entry-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.vault" target="_blank" rel="noopener noreferrer">Private Vault – Hide Photos</a> <span class="featured-badge" style="background:#008800;">FREE</span></div>
+                                    <div class="entry-desc">Secure encrypted photo &amp; document vault with PIN lock.</div>
+                                </div>
+                            </div>
+                            <a href="https://play.google.com/store/apps/details?id=com.ssolstice.vault" target="_blank" rel="noopener noreferrer" class="portal-btn">GOOGLE PLAY ↗</a>
+                        </div>
+
+                        <!-- 10MB Browser -->
+                        <div class="entry-row" data-search="10mb browser fast clean light com.ssolstice.browser">
+                            <div class="entry-left">
+                                <img src="../../browser.webp" alt="10MB Browser"/>
+                                <div>
+                                    <div class="entry-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.browser" target="_blank" rel="noopener noreferrer">10MB Browser – Fast &amp; Clean</a> <span class="featured-badge" style="background:#008800;">FREE</span></div>
+                                    <div class="entry-desc">Lightweight ultra-fast Android web browser.</div>
+                                </div>
+                            </div>
+                            <a href="https://play.google.com/store/apps/details?id=com.ssolstice.browser" target="_blank" rel="noopener noreferrer" class="portal-btn">GOOGLE PLAY ↗</a>
+                        </div>
+
+                        <!-- Fake GPS -->
+                        <div class="entry-row" data-search="fake gps location mock gps.webp">
+                            <div class="entry-left">
+                                <img src="../../gps.webp" alt="Fake GPS"/>
+                                <div>
+                                    <div class="entry-name"><a href="https://play.google.com/store/apps/dev?id=4762229976399806756" target="_blank" rel="noopener noreferrer">Fake GPS Location</a> <span class="featured-badge" style="background:#008800;">FREE</span></div>
+                                    <div class="entry-desc">Location testing and GPS coordinate simulation tool.</div>
+                                </div>
+                            </div>
+                            <a href="https://play.google.com/store/apps/dev?id=4762229976399806756" target="_blank" rel="noopener noreferrer" class="portal-btn">GOOGLE PLAY ↗</a>
+                        </div>
+                    </div>
+                </div>
+            </main>
+
+            <!-- RIGHT COLUMN -->
+            <aside class="portal-right-col">
+                <div class="portal-module">
+                    <div class="module-header">Editor's Picks</div>
+                    <div class="module-body">
+                        <ul class="cat-nav-list" style="padding-left: 0;">
+                            <li style="margin-bottom: 8px;"><a href="https://play.google.com/store/apps/details?id=com.s2.camera" target="_blank" rel="noopener noreferrer"><strong>WTFC Camera</strong></a><br/><span style="color:#666; font-size:9px;">RAW DNG &amp; Manual Optics</span></li>
+                            <li style="margin-bottom: 8px;"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.camera" target="_blank" rel="noopener noreferrer"><strong>FILROLL</strong></a><br/><span style="color:#666; font-size:9px;">Vintage 35mm Film Stocks</span></li>
+                            <li style="margin-bottom: 8px;"><a href="https://play.google.com/store/apps/details?id=com.s2.pixelpocket" target="_blank" rel="noopener noreferrer"><strong>PixelPocket</strong></a><br/><span style="color:#666; font-size:9px;">2-Bit Pixel Dithering</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="portal-module">
+                    <div class="module-header">Studio Information</div>
+                    <div class="module-body" style="font-size: 10px; color: #444444;">
+                        <strong>Developer:</strong> S²olstice Studio<br/>
+                        <strong>Portfolio:</strong> 21 Applications<br/>
+                        <strong>Platform:</strong> Google Play Store<br/>
+                        <strong>Contact:</strong> <a href="mailto:ssolstice216@gmail.com">Email Support</a>
+                    </div>
+                </div>
+
+                <div class="portal-module">
+                    <div class="module-header">Support Portal</div>
+                    <div class="module-body">
+                        <ul class="cat-nav-list">
+                            <li><a href="../../help.html">Help Center &amp; Guides</a></li>
+                            <li><a href="../../terms.html">Terms of Service</a></li>
+                            <li><a href="../../privacy.html">Privacy Policy</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </aside>
+        </div>
+
+        <!-- FULL-WIDTH FOOTER -->
+        <footer class="portal-footer">
+            <div>
+                © 2026 S²olstice Studio. All Rights Reserved. Hosted on GitHub Pages.
+            </div>
+            <nav>
+                <a href="../../about.html">About Studio</a> |
+                <a href="../../help.html">Help Center</a> |
+                <a href="../../terms.html">Terms of Service</a> |
+                <a href="../../privacy.html">Privacy Policy</a> |
+                <a href="../neo-web-1/index.html">Neo-Web 1.0 Prototype</a> |
+                <a href="../neo-geocities/index.html">Neo-GeoCities Prototype</a>
+            </nav>
+        </footer>
+    </div>
+
+</body>
+</html>

@@ -1,7 +1,7 @@
-/* SSOLSTICE PRODUCTION DESIGN SYSTEM — MULTI-SKIN ARCHITECTURE */
+/* SSOLSTICE PRODUCTION DESIGN SYSTEM — MULTI-STYLE ARCHITECTURE */
 
 /* --------------------------------------------------------------------------
-   GLOBAL SKIN REGISTRY & TOKENS (9 SKIN DEFINITIONS)
+   GLOBAL SKIN REGISTRY & TOKENS (9 DISTINCT DESIGN LANGUAGES)
    -------------------------------------------------------------------------- */
 
 /* Skin 00: Classic Software Portal (Default) [classic-portal] */
@@ -22,6 +22,7 @@ html, html[data-skin="classic-portal"] {
   --portal-tr-hover: #f0f6ff;
   --font-main: Tahoma, Verdana, Arial, sans-serif;
   --font-mono: Consolas, "Courier New", monospace;
+  --portal-radius: 0px;
   --max-width: 1040px;
 }
 
@@ -41,9 +42,13 @@ html[data-skin="web-15"] {
   --portal-muted: #475569;
   --portal-tr-even: #f8fafc;
   --portal-tr-hover: #e0f2fe;
+  --font-main: Verdana, Geneva, sans-serif;
+  --portal-radius: 4px;
 }
+html[data-skin="web-15"] .portal-container { border-radius: 6px; }
+html[data-skin="web-15"] .btn-dl { border-radius: 4px; }
 
-/* Skin 02: Frutiger Metro [frutiger-metro] (Vector Colors 2005–2010) */
+/* Skin 02: Frutiger Metro [frutiger-metro] (Vector Colors & Glass 2005–2010) */
 html[data-skin="frutiger-metro"] {
   --portal-bg: #f0fdf4;
   --portal-surface: #ffffff;
@@ -59,7 +64,12 @@ html[data-skin="frutiger-metro"] {
   --portal-muted: #334155;
   --portal-tr-even: #f0fdf4;
   --portal-tr-hover: #dbeafe;
+  --font-main: system-ui, -apple-system, sans-serif;
+  --portal-radius: 12px;
 }
+html[data-skin="frutiger-metro"] .portal-container { border-radius: 16px; box-shadow: 0 10px 30px rgba(2,132,199,0.12); }
+html[data-skin="frutiger-metro"] .btn-dl { border-radius: 20px; background: linear-gradient(180deg, #38bdf8 0%, #0284c7 100%); color: #fff; border: none; }
+html[data-skin="frutiger-metro"] .cat-tab-btn { border-radius: 12px; }
 
 /* Skin 03: Frutiger Corporate [frutiger-corporate] (Enterprise Tech 2003–2010) */
 html[data-skin="frutiger-corporate"] {
@@ -77,7 +87,10 @@ html[data-skin="frutiger-corporate"] {
   --portal-muted: #4b5563;
   --portal-tr-even: #f9fafb;
   --portal-tr-hover: #e0f2fe;
+  --font-main: Arial, Helvetica, sans-serif;
+  --portal-radius: 2px;
 }
+html[data-skin="frutiger-corporate"] .portal-brand { text-transform: uppercase; letter-spacing: 1px; }
 
 /* Skin 04: Y2K Futurism [y2k-futurism] (Metallic Silver & Cyan 1998–2004) */
 html[data-skin="y2k-futurism"] {
@@ -95,7 +108,12 @@ html[data-skin="y2k-futurism"] {
   --portal-muted: #94a3b8;
   --portal-tr-even: #161b26;
   --portal-tr-hover: #1e293b;
+  --font-main: Consolas, "SFMono-Regular", monospace;
+  --portal-radius: 6px;
 }
+html[data-skin="y2k-futurism"] .portal-container { border: 1px solid #00f0ff; box-shadow: 0 0 15px rgba(0,240,255,0.15); }
+html[data-skin="y2k-futurism"] .btn-dl { background: rgba(0,240,255,0.1); color: #00f0ff; border-color: #00f0ff; }
+html[data-skin="y2k-futurism"] .btn-dl:hover { background: #00f0ff; color: #000; }
 
 /* Skin 05: Neo-GeoCities [neo-geocities] (Handcrafted Personal Web 1996–2003) */
 html[data-skin="neo-geocities"] {
@@ -113,7 +131,11 @@ html[data-skin="neo-geocities"] {
   --portal-muted: #c084fc;
   --portal-tr-even: #2b1b54;
   --portal-tr-hover: #3b256e;
+  --font-main: Georgia, "Times New Roman", serif;
+  --portal-radius: 0px;
 }
+html[data-skin="neo-geocities"] .portal-container { border: 2px dashed #c084fc; }
+html[data-skin="neo-geocities"] .sidebar-box { border: 2px dashed #c084fc; }
 
 /* Skin 06: Neo-Web 1.0 [neo-web-10] (Minimal Academic / IndieWeb) */
 html[data-skin="neo-web-10"] {
@@ -131,7 +153,11 @@ html[data-skin="neo-web-10"] {
   --portal-muted: #666666;
   --portal-tr-even: #f7f7f7;
   --portal-tr-hover: #e8e8e8;
+  --font-main: "Times New Roman", Times, serif;
+  --portal-radius: 0px;
 }
+html[data-skin="neo-web-10"] .portal-container { box-shadow: none; border: 1px solid #111; }
+html[data-skin="neo-web-10"] .btn-dl { background: #fff; color: #000; border: 1px solid #000; box-shadow: none; }
 
 /* Skin 07: Japanese Tech Retro [japanese-tech-retro] (Sony/Canon Tech 1998–2008) */
 html[data-skin="japanese-tech-retro"] {
@@ -149,7 +175,10 @@ html[data-skin="japanese-tech-retro"] {
   --portal-muted: #666666;
   --portal-tr-even: #f9f9f5;
   --portal-tr-hover: #eaf0fa;
+  --font-main: "Hiragino Kaku Gothic Pro", Meiryo, Arial, sans-serif;
+  --portal-radius: 0px;
 }
+html[data-skin="japanese-tech-retro"] .section-title-bar { border-left: 4px solid #cc0000; padding-left: 6px; }
 
 /* Skin 08: Digital Industrial [digital-industrial] (Pro Optics & Equipment) */
 html[data-skin="digital-industrial"] {
@@ -167,7 +196,12 @@ html[data-skin="digital-industrial"] {
   --portal-muted: #8892b0;
   --portal-tr-even: #20242f;
   --portal-tr-hover: #2e3440;
+  --font-main: Consolas, monospace;
+  --portal-radius: 4px;
 }
+html[data-skin="digital-industrial"] .portal-brand span { color: #f5c518; }
+html[data-skin="digital-industrial"] .btn-dl { background: #252a36; color: #f5c518; border-color: #3b4252; }
+html[data-skin="digital-industrial"] .btn-dl:hover { background: #f5c518; color: #000; }
 
 /* --------------------------------------------------------------------------
    CORE LAYOUT & RESET
@@ -281,7 +315,7 @@ img {
   font-size: 11px;
   padding: 4px 8px;
   border: 1px solid var(--portal-border);
-  border-radius: 2px;
+  border-radius: var(--portal-radius);
   width: 220px;
   background-color: var(--portal-surface);
   color: var(--portal-text);
@@ -302,6 +336,7 @@ img {
   font-weight: bold;
   cursor: pointer;
   color: var(--portal-text);
+  border-radius: var(--portal-radius);
 }
 
 .cat-tab-btn:hover, .cat-tab-btn.active {
@@ -344,6 +379,7 @@ img {
   border: 1px solid var(--portal-border);
   background-color: var(--portal-surface);
   margin-bottom: 12px;
+  border-radius: var(--portal-radius);
 }
 
 .sidebar-box-head {
@@ -389,6 +425,7 @@ img {
   margin-bottom: 14px;
   font-size: 11px;
   color: var(--portal-text);
+  border-radius: var(--portal-radius);
 }
 
 .section-title-bar {
