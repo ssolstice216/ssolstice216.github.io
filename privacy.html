@@ -8,7 +8,21 @@
     <title>Privacy Policy — S²olstice Studio</title>
     <link rel="icon" type="image/webp" href="icon_filroll.webp"/>
     <link rel="stylesheet" href="assets/css/portal.css"/>
-    <script src="assets/js/skin-engine.js"></script>
+
+    <!-- CORE ARCHITECTURE MODULES -->
+    <script src="assets/js/core/data-validator.js"></script>
+    <script src="assets/js/core/app-repository.js"></script>
+    <script src="assets/js/core/category-service.js"></script>
+    <script src="assets/js/core/search-engine.js"></script>
+    <script src="assets/js/core/filter-engine.js"></script>
+    <script src="assets/js/core/sort-engine.js"></script>
+    <script src="assets/js/core/style-registry.js"></script>
+    <script src="assets/js/core/preferences.js"></script>
+    <script src="assets/js/core/app-store.js"></script>
+    <script src="assets/js/core/selectors.js"></script>
+
+    <!-- INFORMATION PAGE MULTI-STYLE ENGINE -->
+    <script src="assets/js/information/info-engine.js"></script>
 
     <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-BVWXG7SHHD"></script>
@@ -236,19 +250,19 @@
                 <a href="privacy.html">Privacy Policy</a>
             </nav>
             <div class="skin-switcher-bar">
-                <span>Website Skin:</span>
-                <select id="global-skin-select" class="skin-select" onchange="changeWebsiteSkin(this.value)">
+                <span>Website Style:</span>
+                <select id="global-skin-select" class="skin-select" onchange="changeWebsiteStyle(this.value)">
                     <option value="classic-portal">Classic Software Portal (Default)</option>
-                    <option value="web-15">Web 1.5 (2002–2006)</option>
-                    <option value="frutiger-metro">Frutiger Metro (2005–2010)</option>
-                    <option value="frutiger-corporate">Frutiger Corporate (2003–2010)</option>
-                    <option value="y2k-futurism">Y2K Futurism (1998–2004)</option>
-                    <option value="neo-geocities">Neo-GeoCities (1996–2003)</option>
-                    <option value="neo-web-10">Neo-Web 1.0 (Academic Minimal)</option>
-                    <option value="japanese-tech-retro">Japanese Tech Retro (1998–2008)</option>
-                    <option value="digital-industrial">Digital Industrial (Pro Optics)</option>
+                    <option value="web-15">Web 1.5 Internet Portal</option>
+                    <option value="frutiger-metro">Frutiger Metro Vector</option>
+                    <option value="frutiger-corporate">Frutiger Corporate Ecosystem</option>
+                    <option value="y2k-futurism">Y2K Futurism Digital Terminal</option>
+                    <option value="neo-geocities">Neo-GeoCities Personal Log</option>
+                    <option value="neo-web-10">Neo-Web 1.0 Minimal Document</option>
+                    <option value="japanese-tech">Japanese Tech Retro Catalogue</option>
+                    <option value="digital-industrial">Digital Industrial Workspace</option>
                 </select>
-                <button class="btn-dl" onclick="resetWebsiteSkin()">Reset</button>
+                <button class="btn-dl" onclick="resetWebsiteStyle()">Reset Style</button>
             </div>
         </footer>
     </div>
