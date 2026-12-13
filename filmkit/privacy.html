@@ -31,20 +31,20 @@
 
     <style>
         .fk-info-container {
-            max-width: 800px;
+            max-width: 840px;
             margin: 0 auto;
             padding: 32px 24px;
             background-color: transparent;
             border: none;
             box-shadow: none;
             font-family: var(--filmkit-font-family) !important;
-            font-size: 16px;
+            font-size: 15px;
             line-height: 1.7;
         }
 
         @media (max-width: 640px) {
             .fk-info-container {
-                font-size: 15px;
+                font-size: 14px;
                 padding: 20px 16px;
             }
         }
@@ -83,16 +83,16 @@
 
         .fk-info-h1 {
             font-family: var(--filmkit-font-family);
-            font-size: 40px;
+            font-size: 38px;
             font-weight: 600;
             color: var(--portal-text);
             letter-spacing: -0.035em;
-            margin-bottom: 8px;
+            margin-bottom: 6px;
         }
 
         @media (max-width: 640px) {
             .fk-info-h1 {
-                font-size: 30px;
+                font-size: 28px;
             }
         }
 
@@ -105,7 +105,7 @@
 
         .fk-info-h2 {
             font-family: var(--filmkit-font-family);
-            font-size: 18px;
+            font-size: 17px;
             font-weight: 600;
             color: var(--portal-header-blue);
             letter-spacing: -0.02em;
@@ -113,6 +113,14 @@
             margin-bottom: 10px;
             border-bottom: 1px dashed var(--portal-border);
             padding-bottom: 4px;
+        }
+
+        .fk-info-h3 {
+            font-size: 14px;
+            font-weight: bold;
+            color: var(--portal-text);
+            margin-top: 12px;
+            margin-bottom: 4px;
         }
 
         .fk-minimal-footer {
@@ -147,35 +155,118 @@
 
         <main>
             <h1 class="fk-info-h1" data-i18n="privacyPage.title">Privacy Policy</h1>
-            <div class="fk-info-date" data-i18n="privacyPage.date">Last Updated: March 2026</div>
+            <div class="fk-info-date" data-i18n="privacyPage.date">Effective Date: March 2026</div>
 
             <p data-i18n="privacyPage.intro">
-                S²olstice Studio respects your privacy. FILMKIT is designed as an on-device analog photography application for Android. We prioritize user data protection, local processing, and transparent hardware permissions.
+                This Privacy Policy explains how FILMKIT, developed by SSOLSTICE, accesses, processes, stores, and handles information.
             </p>
 
-            <h2 class="fk-info-h2" data-i18n="privacyPage.sec1Title">1. Device Permissions &amp; Data Usage</h2>
+            <h2 class="fk-info-h2" data-i18n="privacyPage.sec1Title">1. Your privacy</h2>
             <p data-i18n="privacyPage.sec1Body">
-                FILMKIT requests hardware permissions solely to deliver camera functionality:
+                FILMKIT is designed around on-device photography and image processing. You can capture photographs, record videos, apply film simulations, and edit images without creating a FILMKIT account.
+            </p>
+
+            <h2 class="fk-info-h2" data-i18n="privacyPage.sec2Title">2. Photos, videos and audio</h2>
+            <p data-i18n="privacyPage.sec2Body">
+                FILMKIT accesses your device's camera to provide its photography and video recording features. Microphone access is used to record audio when recording videos with sound. Photo processing, film simulation, video processing, and Darkroom editing are performed locally on your device. FILMKIT does not require cloud-based image processing. When you import photographs or other supported files, FILMKIT accesses the selected content to provide the requested editing or creative functionality.
+            </p>
+
+            <h2 class="fk-info-h2" data-i18n="privacyPage.sec3Title">3. Local application data</h2>
+            <p data-i18n="privacyPage.sec3Body">
+                FILMKIT may store information locally on your device, including:
             </p>
             <ul style="padding-left: 20px; margin: 8px 0 16px;">
-                <li data-i18n="privacyPage.permCam"><strong>Camera Permission:</strong> Required to access your Android device camera sensor for real-time optical viewfinder display and RAW/JPEG capture.</li>
-                <li data-i18n="privacyPage.permStore"><strong>Storage / Media Access:</strong> Required to save your captured analog photographs directly to your device's local photo gallery.</li>
-                <li data-i18n="privacyPage.permMic"><strong>Microphone Permission (Optional):</strong> Requested only if recording video clips with accompanying audio.</li>
+                <li>Photographs and videos.</li>
+                <li>Original photographs and editing source images.</li>
+                <li>Shooting information and photographic metadata.</li>
+                <li>Film Rolls and archive information.</li>
+                <li>Recipes and creative configurations.</li>
+                <li>Custom Films and imported LUTs.</li>
+                <li>Favorite and recently used gear.</li>
+                <li>Application settings and preferences.</li>
+                <li>Purchase entitlement information.</li>
+                <li>Local diagnostic information.</li>
             </ul>
-
-            <h2 class="fk-info-h2" data-i18n="privacyPage.sec2Title">2. 100% Local On-Device Processing</h2>
-            <p data-i18n="privacyPage.sec2Body">
-                All photograph processing, film stock emulation, optical color filtering, and chemical chemistry modeling occur 100% locally on your Android device. Your photos are never uploaded to external servers, cloud storage, or third-party networks without your explicit instruction.
-            </p>
-
-            <h2 class="fk-info-h2" data-i18n="privacyPage.sec3Title">3. Analytics &amp; Third-Party Services</h2>
-            <p data-i18n="privacyPage.sec3Body">
-                FILMKIT does not use invasive tracking or sell personal user data. Standard anonymous Google Play developer statistics (such as crash reports and install telemetry) may be processed by Google Play Services to improve stability and performance.
-            </p>
-
-            <h2 class="fk-info-h2" data-i18n="privacyPage.sec4Title">4. Privacy Support &amp; Inquiries</h2>
             <p>
-                <span data-i18n="privacyPage.sec4Body">If you have questions regarding privacy disclosures or data handling, please contact our support team at:</span> <a href="mailto:ssolstice216@gmail.com">ssolstice216@gmail.com</a>.
+                Some information is stored in private application storage, while exported media may be saved to shared device storage.
+            </p>
+
+            <h2 class="fk-info-h2" data-i18n="privacyPage.sec4Title">4. Device permissions</h2>
+            <p>FILMKIT uses device permissions to provide its features:</p>
+
+            <div class="fk-info-h3">Camera</div>
+            <p>Required to display the camera viewfinder and capture photographs or videos.</p>
+
+            <div class="fk-info-h3">Microphone</div>
+            <p>Used when recording videos with audio.</p>
+
+            <div class="fk-info-h3">Media and storage access</div>
+            <p>Used where applicable to import, save, access, and manage supported media files. Permission requirements may vary depending on your Android version.</p>
+
+            <div class="fk-info-h3">Internet access</div>
+            <p>Used for supported online services, including purchases, application updates, remote configuration, and optional analytics and diagnostics.</p>
+
+            <p style="margin-top: 8px;">
+                You can manage runtime permissions through Android system settings. Disabling certain permissions may limit related functionality.
+            </p>
+
+            <h2 class="fk-info-h2" data-i18n="privacyPage.sec5Title">5. Optional usage analytics</h2>
+            <p data-i18n="privacyPage.sec5Body">
+                FILMKIT uses Firebase Analytics to help understand application usage and improve the product. Usage analytics are disabled by default and can be enabled or disabled through the application's privacy settings. When enabled, analytics may include information about application interactions, feature usage, capture operations, and supported technical information.
+            </p>
+
+            <h2 class="fk-info-h2" data-i18n="privacyPage.sec6Title">6. Crash diagnostics and performance information</h2>
+            <p data-i18n="privacyPage.sec6Body">
+                FILMKIT provides optional diagnostic features to help identify crashes, technical problems, and performance issues. Diagnostic information may include application version, device model, Android version, camera and recording states, rendering information, error categories, and technical performance measurements. Crash diagnostics are disabled by default. You can manage available diagnostic and performance-sharing preferences through the application's privacy settings.
+            </p>
+
+            <h2 class="fk-info-h2" data-i18n="privacyPage.sec7Title">7. Third-party services</h2>
+            <p data-i18n="privacyPage.sec7Body">
+                FILMKIT integrates selected third-party services to support application functionality:
+            </p>
+            <ul style="padding-left: 20px; margin: 8px 0 16px;">
+                <li>Firebase Analytics</li>
+                <li>Firebase Crashlytics</li>
+                <li>Firebase Remote Config</li>
+                <li>Google Play Billing</li>
+                <li>Google Play In-App Updates</li>
+            </ul>
+            <p>
+                These services may process information according to their own applicable privacy policies and service terms:<br/>
+                • Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a><br/>
+                • Firebase Privacy and Security: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">https://firebase.google.com/support/privacy</a>
+            </p>
+
+            <h2 class="fk-info-h2" data-i18n="privacyPage.sec8Title">8. Diagnostic reports and customer support</h2>
+            <p data-i18n="privacyPage.sec8Body">
+                FILMKIT provides tools that allow you to export diagnostic information when requesting technical assistance. Sharing an exported diagnostic report is a user-initiated action. When contacting support, you may choose to provide additional information, such as screenshots, descriptions of technical problems, or diagnostic files. Please avoid including unnecessary personal or sensitive information in support requests.
+            </p>
+
+            <h2 class="fk-info-h2" data-i18n="privacyPage.sec9Title">9. Data retention and deletion</h2>
+            <p data-i18n="privacyPage.sec9Body">
+                Locally stored information is retained according to the application's storage and deletion mechanisms. You can delete supported content using available application controls. Clearing application data or uninstalling FILMKIT may permanently remove information stored in private application storage, including original images, creative configurations, and archive information. Exported media stored outside private application storage may remain on your device. Disabling analytics or diagnostics prevents applicable future collection but does not necessarily delete information previously transmitted to third-party services.
+            </p>
+
+            <h2 class="fk-info-h2" data-i18n="privacyPage.sec10Title">10. Data sharing and external applications</h2>
+            <p data-i18n="privacyPage.sec10Body">
+                When you choose to share or export content to another application or service, that content may be handled according to the receiving application's privacy policy. FILMKIT does not control how external applications process information that you choose to share with them.
+            </p>
+
+            <h2 class="fk-info-h2" data-i18n="privacyPage.sec11Title">11. Your privacy choices</h2>
+            <p data-i18n="privacyPage.sec11Body">
+                You can manage your privacy through Android permission settings, FILMKIT privacy preferences, available content deletion controls, local diagnostic data controls, and decisions about exporting or sharing content.
+            </p>
+
+            <h2 class="fk-info-h2" data-i18n="privacyPage.sec12Title">12. Changes to this Privacy Policy</h2>
+            <p data-i18n="privacyPage.sec12Body">
+                This Privacy Policy may be updated to reflect changes in application functionality, third-party services, or applicable requirements. The effective date will indicate when the current version became applicable.
+            </p>
+
+            <h2 class="fk-info-h2" data-i18n="privacyPage.sec13Title">13. Contact</h2>
+            <p>
+                <strong>Developer:</strong> SSOLSTICE<br/>
+                <strong>Website:</strong> <a href="https://ssolstice.dev/filmkit/">https://ssolstice.dev/filmkit/</a><br/>
+                <strong>Support Contact:</strong> <a href="mailto:filmkitsapp@gmail.com">filmkitsapp@gmail.com</a>
             </p>
         </main>
 
