@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>S²olstice Software Archive &amp; Portal (2000-2008)</title>
+    <style>
+        :root {
+            --bg: #ece9d8;
+            --surface: #ffffff;
+            --header-blue: #0046a6;
+            --link-blue: #0000cc;
+            --border: #7f9db9;
+            --gray-bar: #e0ded0;
+            --font-main: Tahoma, Verdana, Arial, sans-serif;
+        }
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            background-color: var(--bg);
+            color: #000000;
+            font-family: var(--font-main);
+            font-size: 11px;
+            line-height: 1.4;
+        }
+        a { color: var(--link-blue); text-decoration: underline; }
+        a:hover { color: #ff0000; }
+        .nav-lab-bar {
+            background: #222;
+            color: #fff;
+            padding: 6px 16px;
+            font-family: monospace;
+            font-size: 11px;
+            display: flex;
+            justify-content: space-between;
+        }
+        .nav-lab-bar a { color: #88ccff; }
+        .wrap { max-width: 1040px; margin: 10px auto; background: var(--surface); border: 1px solid var(--border); box-shadow: 2px 2px 8px rgba(0,0,0,0.15); }
+
+        /* HEADER */
+        .portal-header {
+            background: linear-gradient(to bottom, #0055cc 0%, #003399 100%);
+            color: #ffffff;
+            padding: 14px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .portal-logo { font-size: 22px; font-weight: bold; letter-spacing: -1px; text-shadow: 1px 1px 2px #000; }
+        .portal-logo span { color: #ffcc00; }
+        .search-box-bar {
+            background: var(--gray-bar);
+            border-bottom: 1px solid var(--border);
+            padding: 6px 12px;
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            font-size: 11px;
+        }
+
+        /* LAYOUT GRID */
+        .portal-grid {
+            display: grid;
+            grid-template-columns: 220px 1fr;
+            border-top: 1px solid var(--border);
+        }
+        @media (max-width: 768px) { .portal-grid { grid-template-columns: 1fr; } }
+
+        /* SIDEBAR */
+        .sidebar {
+            background: #f4f3ee;
+            border-right: 1px solid var(--border);
+            padding: 12px;
+        }
+        .side-box {
+            border: 1px solid var(--border);
+            background: var(--surface);
+            margin-bottom: 12px;
+        }
+        .side-box-head {
+            background: linear-gradient(to bottom, #f0f0e0 0%, #e0ded0 100%);
+            font-weight: bold;
+            padding: 4px 8px;
+            border-bottom: 1px solid var(--border);
+            color: #333;
+        }
+        .side-box-body { padding: 8px; }
+        .cat-list { list-style: none; }
+        .cat-list li { margin-bottom: 4px; padding-left: 10px; position: relative; }
+        .cat-list li::before { content: "•"; position: absolute; left: 0; color: var(--header-blue); }
+
+        /* MAIN CONTENT TABLE */
+        .main-content { padding: 12px; }
+        .archive-table {
+            width: 100%;
+            border-collapse: collapse;
+            border: 1px solid var(--border);
+            margin-top: 10px;
+        }
+        .archive-table th {
+            background: linear-gradient(to bottom, #ffffff 0%, #e0ded0 100%);
+            border: 1px solid var(--border);
+            padding: 6px 8px;
+            text-align: left;
+            font-weight: bold;
+        }
+        .archive-table td {
+            border: 1px solid #e5e5e5;
+            padding: 8px;
+            vertical-align: top;
+        }
+        .archive-table tr:nth-child(even) { background-color: #fcfbf7; }
+        .app-title-cell { display: flex; gap: 8px; align-items: center; }
+        .app-title-cell img { width: 32px; height: 32px; border: 1px solid #ccc; border-radius: 4px; }
+        .tag-free { background: #008800; color: #fff; padding: 1px 4px; font-size: 9px; font-weight: bold; border-radius: 2px; }
+        .tag-pro { background: #cc0000; color: #fff; padding: 1px 4px; font-size: 9px; font-weight: bold; border-radius: 2px; }
+
+        .btn-dl {
+            background: linear-gradient(to bottom, #fff 0%, #ece9d8 100%);
+            border: 1px solid #7f9db9;
+            padding: 3px 8px;
+            font-size: 10px;
+            font-weight: bold;
+            color: #000;
+            display: inline-block;
+            box-shadow: 1px 1px 0 #fff inset;
+        }
+        .btn-dl:hover { background: #0046a6; color: #fff; text-decoration: none; }
+
+        footer.portal-foot {
+            background: var(--gray-bar);
+            border-top: 1px solid var(--border);
+            padding: 12px;
+            text-align: center;
+            font-size: 10px;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+    <div class="nav-lab-bar">
+        <span>CONCEPT B: Classic Software Portal (2000–2008)</span>
+        <a href="../index.html">← Return to Design Lab</a>
+    </div>
+
+    <div class="wrap">
+        <header class="portal-header">
+            <div class="portal-logo">S²olstice <span>Software Portal</span></div>
+            <div style="font-size: 11px;">Independent Mobile Software Directory</div>
+        </header>
+
+        <div class="search-box-bar">
+            <strong>Categories:</strong>
+            <a href="#camera">Camera &amp; Video (13)</a> |
+            <a href="#field">Field &amp; Survey (4)</a> |
+            <a href="#utility">Security &amp; Web (5)</a>
+        </div>
+
+        <div class="portal-grid">
+            <!-- SIDEBAR -->
+            <aside class="sidebar">
+                <div class="side-box">
+                    <div class="side-box-head">Software Categories</div>
+                    <div class="side-box-body">
+                        <ul class="cat-list">
+                            <li><a href="#camera">Photography Tools</a></li>
+                            <li><a href="#camera">Film Simulators</a></li>
+                            <li><a href="#field">GPS &amp; Inspection</a></li>
+                            <li><a href="#utility">Vault &amp; Encryption</a></li>
+                            <li><a href="#utility">Web Browsers</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="side-box">
+                    <div class="side-box-head">Featured Highlight</div>
+                    <div class="side-box-body" style="text-align: center;">
+                        <img src="../../wtfc_icon.svg" alt="WTFC" style="width: 48px; height: 48px; margin-bottom: 6px;"/>
+                        <div style="font-weight: bold;"><a href="../../wtfc">WTFC Camera v1.0</a></div>
+                        <p style="font-size: 10px; color: #666; margin: 4px 0;">RAW DNG, Manual Exposure &amp; Cinema Video</p>
+                        <a href="../../wtfc" class="btn-dl">DOWNLOAD NOW</a>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- MAIN CONTENT -->
+            <main class="main-content">
+                <div style="background: #ffffcc; border: 1px solid #e6e600; padding: 8px; margin-bottom: 12px; font-size: 11px;">
+                    <strong>Notice:</strong> All applications hosted on S²olstice Software Portal are verified 100% clean, virus-free, and available directly on Google Play.
+                </div>
+
+                <h2 style="font-size: 14px; border-bottom: 2px solid var(--header-blue); padding-bottom: 4px; margin-bottom: 8px;" id="camera">
+                    Category: Camera &amp; Digital Optics
+                </h2>
+
+                <table class="archive-table">
+                    <thead>
+                        <tr>
+                            <th style="width: 35%;">Software Name</th>
+                            <th>Description</th>
+                            <th style="width: 15%;">License</th>
+                            <th style="width: 15%;">Link</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <div class="app-title-cell">
+                                    <img src="../../wtfc_icon.svg" alt="WTFC"/>
+                                    <div>
+                                        <strong><a href="../../wtfc">WTFC Camera</a></strong><br/>
+                                        <small style="color: #666;">com.s2.camera</small>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>RAW DNG capture, manual camera controls, HDR video, zebra striping &amp; LUT color library.</td>
+                            <td><span class="tag-free">FREE / PRO</span></td>
+                            <td><a href="../../wtfc" class="btn-dl">DETAILS ↗</a></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="app-title-cell">
+                                    <img src="https://play-lh.googleusercontent.com/pcsb/AEecphZpb1jsnUQWWo66vWP_IFroWSorvJAUGXNcYCVX3TsFcW6-LO7u5CSZHCniAkOxCZ0kUcDQQAkhKNhhkCcV4DwQmlenGg=w480-h960-rw" alt="PixelPocket"/>
+                                    <div>
+                                        <strong><a href="https://play.google.com/store/apps/details?id=com.s2.pixelpocket" target="_blank">PixelPocket</a></strong><br/>
+                                        <small style="color: #666;">com.s2.pixelpocket</small>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>Retro pixel-art camera with vibrant color block patterns and 8-bit digital simulation.</td>
+                            <td><span class="tag-free">FREE</span></td>
+                            <td><a href="https://play.google.com/store/apps/details?id=com.s2.pixelpocket" target="_blank" class="btn-dl">GET APP ↗</a></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="app-title-cell">
+                                    <img src="../../icon_filroll.webp" alt="FILROLL"/>
+                                    <div>
+                                        <strong><a href="https://play.google.com/store/apps/details?id=com.ssolstice.camera" target="_blank">FILROLL</a></strong><br/>
+                                        <small style="color: #666;">com.ssolstice.camera</small>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>Vintage film simulation camera featuring classic 35mm film stocks and grain profiles.</td>
+                            <td><span class="tag-free">FREE</span></td>
+                            <td><a href="https://play.google.com/store/apps/details?id=com.ssolstice.camera" target="_blank" class="btn-dl">GET APP ↗</a></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="app-title-cell">
+                                    <img src="../../icon_manual.webp" alt="Manual 2"/>
+                                    <div>
+                                        <strong><a href="../../manual2.html">Manual 2</a></strong><br/>
+                                        <small style="color: #666;">com.ssolstice.camera.manual</small>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>Pure manual exposure control camera for Android photography enthusiasts.</td>
+                            <td><span class="tag-pro">PRO</span></td>
+                            <td><a href="../../manual2.html" class="btn-dl">GUIDE ↗</a></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="app-title-cell">
+                                    <img src="https://play-lh.googleusercontent.com/LMtMsKwEKr9iBM3VcQV3z9u32646WOKs1owc0IBrcNEckVLWybFpX0Hg2VEviJ2FV1gB4LVxWEFwZvj1Z3GYWb8=w480-h960-rw" alt="Instant.now"/>
+                                    <div>
+                                        <strong><a href="../../instant-now.html">Instant.now</a></strong><br/>
+                                        <small style="color: #666;">com.s2.instant.camera</small>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>Instant camera emulator with chemical photo development simulation.</td>
+                            <td><span class="tag-free">FREE</span></td>
+                            <td><a href="../../instant-now.html" class="btn-dl">DEMO ↗</a></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="app-title-cell">
+                                    <img src="https://play-lh.googleusercontent.com/pcsb/AEecphY_T9WV6NFwZe4Uu3N1hhI79EJqi1zzIoLvznE7ieda7M-awUAZN-dDM78qB1bjjTyZbykhg9VIuWEY4NjaoK9SrkWYlfDw=w480-h960-rw" alt="INKDOT"/>
+                                    <div>
+                                        <strong><a href="https://play.google.com/store/apps/details?id=com.s2.inkdot" target="_blank">INKDOT</a></strong><br/>
+                                        <small style="color: #666;">com.s2.inkdot</small>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>Halftone photography &amp; CMYK risograph print effect camera emulator.</td>
+                            <td><span class="tag-free">FREE</span></td>
+                            <td><a href="https://play.google.com/store/apps/details?id=com.s2.inkdot" target="_blank" class="btn-dl">GET APP ↗</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2 style="font-size: 14px; border-bottom: 2px solid var(--header-blue); padding-bottom: 4px; margin-top: 24px; margin-bottom: 8px;" id="field">
+                    Category: Field Survey &amp; Productivity
+                </h2>
+
+                <table class="archive-table">
+                    <thead>
+                        <tr>
+                            <th style="width: 35%;">Software Name</th>
+                            <th>Description</th>
+                            <th style="width: 15%;">License</th>
+                            <th style="width: 15%;">Link</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <div class="app-title-cell">
+                                    <img src="../../fiedly_app_logo.png" alt="Fieldly"/>
+                                    <div>
+                                        <strong><a href="../../fieldly.html">Fieldly GPS Camera</a></strong><br/>
+                                        <small style="color: #666;">com.ssolstice.surveycam</small>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>Certified geotagging inspection camera with PDF report and KML export.</td>
+                            <td><span class="tag-pro">ENTERPRISE</span></td>
+                            <td><a href="../../fieldly.html" class="btn-dl">PAGE ↗</a></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="app-title-cell">
+                                    <img src="https://play-lh.googleusercontent.com/pcsb/AEecphaJfpYp8FTKy8NxJ9UsioDPN_FcuWEaeJUmSn00rJKI-vygNweAJoCOf9mA7SALQa-P_1uMUoG7EzvSMSNBpV_bQQYc4A=w480-h960-rw" alt="Paperbook"/>
+                                    <div>
+                                        <strong><a href="https://play.google.com/store/apps/details?id=com.s2.reader" target="_blank">Paperbook Reader</a></strong><br/>
+                                        <small style="color: #666;">com.s2.reader</small>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>Minimalist PDF &amp; EPUB reader for clean, distraction-free reading.</td>
+                            <td><span class="tag-free">FREE</span></td>
+                            <td><a href="https://play.google.com/store/apps/details?id=com.s2.reader" target="_blank" class="btn-dl">GET APP ↗</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </main>
+        </div>
+
+        <footer class="portal-foot">
+            © 2026 S²olstice Software Archive. Hosted on GitHub Pages. All trademarks belong to S²olstice Studio.<br/>
+            <a href="../../privacy.html">Privacy Policy</a> | <a href="../../terms.html">Terms of Service</a> | <a href="../../help.html">Support Portal</a>
+        </footer>
+    </div>
+</body>
+</html>

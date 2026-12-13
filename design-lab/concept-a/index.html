@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>S²OLSTICE — Japanese Digital Studio Concept (1999-2006)</title>
+    <style>
+        :root {
+            --bg: #f4f4f0;
+            --surface: #ffffff;
+            --ink: #111111;
+            --muted: #666666;
+            --cobalt: #003399;
+            --red: #cc0000;
+            --border: #cccccc;
+            --line: #e5e5e0;
+            --font-sans: "Hiragino Kaku Gothic Pro", "Meiryo", Arial, Helvetica, sans-serif;
+            --font-serif: "Hiragino Mincho Pro", "Georgia", serif;
+            --font-mono: "Consolas", "Courier New", monospace;
+        }
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            background-color: var(--bg);
+            color: var(--ink);
+            font-family: var(--font-sans);
+            font-size: 13px;
+            line-height: 1.5;
+            -webkit-text-size-adjust: 100%;
+        }
+        a { color: var(--cobalt); text-decoration: none; }
+        a:hover { text-decoration: underline; color: var(--red); }
+        .nav-lab-bar {
+            background: #222;
+            color: #fff;
+            padding: 6px 16px;
+            font-family: var(--font-mono);
+            font-size: 11px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .nav-lab-bar a { color: #88ccff; }
+        .wrap { max-width: 1080px; margin: 0 auto; padding: 0 16px; }
+
+        /* MASTHEAD */
+        header.masthead {
+            background: var(--surface);
+            border-bottom: 2px solid var(--ink);
+            padding: 20px 0 12px;
+        }
+        .masthead-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            margin-bottom: 12px;
+        }
+        .brand-title {
+            font-family: var(--font-serif);
+            font-size: 28px;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            color: var(--ink);
+        }
+        .brand-title span { color: var(--red); font-size: 14px; vertical-align: super; }
+        .sub-tag { font-size: 11px; color: var(--muted); font-family: var(--font-mono); }
+
+        /* CATEGORY TABS */
+        nav.cat-tabs {
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+            background: #fafaf7;
+            display: flex;
+            gap: 1px;
+            background: var(--border);
+        }
+        nav.cat-tabs a {
+            background: var(--surface);
+            padding: 8px 16px;
+            font-size: 12px;
+            font-weight: bold;
+            color: var(--ink);
+            flex: 1;
+            text-align: center;
+        }
+        nav.cat-tabs a:hover, nav.cat-tabs a.active {
+            background: var(--cobalt);
+            color: #ffffff;
+            text-decoration: none;
+        }
+
+        /* HERO CATALOGUE BANNER */
+        .hero-banner {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            margin: 20px 0;
+            padding: 24px;
+            display: grid;
+            grid-template-columns: 1fr 300px;
+            gap: 24px;
+        }
+        .hero-content h1 { font-family: var(--font-serif); font-size: 24px; color: var(--cobalt); margin-bottom: 8px; }
+        .hero-content p { color: #444; font-size: 13px; margin-bottom: 16px; }
+        .spec-box {
+            background: #f9f9f5;
+            border: 1px solid var(--border);
+            padding: 12px;
+            font-family: var(--font-mono);
+            font-size: 11px;
+        }
+        .spec-box dt { font-weight: bold; color: var(--red); }
+        .spec-box dd { margin-bottom: 6px; color: #333; }
+
+        /* CATALOGUE GRID */
+        .section-header {
+            font-size: 14px;
+            font-weight: bold;
+            color: var(--ink);
+            border-left: 4px solid var(--cobalt);
+            padding-left: 8px;
+            margin: 24px 0 12px;
+            display: flex;
+            justify-content: space-between;
+        }
+        .grid-matrix {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+        }
+        @media (max-width: 768px) {
+            .hero-banner { grid-template-columns: 1fr; }
+            .grid-matrix { grid-template-columns: 1fr; }
+        }
+        .app-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 14px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .app-card:hover { border-color: var(--cobalt); }
+        .app-card-top { display: flex; gap: 12px; margin-bottom: 10px; }
+        .app-card img { width: 48px; height: 48px; border: 1px solid #ddd; object-fit: cover; }
+        .app-title { font-weight: bold; font-size: 14px; color: var(--cobalt); }
+        .app-meta { font-family: var(--font-mono); font-size: 10px; color: var(--muted); }
+        .app-desc { font-size: 12px; color: #444; margin-bottom: 12px; flex: 1; }
+        .btn-link {
+            display: inline-block;
+            background: #f0f0ec;
+            border: 1px solid var(--border);
+            color: var(--ink);
+            padding: 4px 10px;
+            font-size: 11px;
+            font-weight: bold;
+            text-align: center;
+        }
+        .btn-link:hover { background: var(--cobalt); color: #fff; text-decoration: none; }
+
+        footer.studio-footer {
+            border-top: 2px solid var(--ink);
+            background: var(--surface);
+            padding: 24px 0;
+            margin-top: 40px;
+            font-size: 11px;
+            color: var(--muted);
+        }
+    </style>
+</head>
+<body>
+    <div class="nav-lab-bar">
+        <span>CONCEPT A: Japanese Digital Studio (1999–2006)</span>
+        <a href="../index.html">← Return to Design Lab</a>
+    </div>
+
+    <header class="masthead">
+        <div class="wrap">
+            <div class="masthead-top">
+                <div class="brand-title">S²OLSTICE <span>DIGITAL</span></div>
+                <div class="sub-tag">デジタル・ソフトウェア・スタジオ | HO CHI MINH CITY</div>
+            </div>
+        </div>
+    </header>
+
+    <div class="wrap">
+        <nav class="cat-tabs">
+            <a href="#camera" class="active">CAMERA &amp; OPTICS</a>
+            <a href="#field">FIELD &amp; SURVEY</a>
+            <a href="#utility">UTILITIES &amp; TOOLS</a>
+        </nav>
+
+        <section class="hero-banner">
+            <div class="hero-content">
+                <span style="background: var(--red); color: #fff; padding: 2px 6px; font-size: 10px; font-weight: bold;">FLAGSHIP RELEASE</span>
+                <h1>WTFC — RAW &amp; MANUAL CAMERA</h1>
+                <p>Professional manual control system for mobile photography. Unlimited RAW DNG capture, precision shutter angle, zebra exposure, and live LUT color science.</p>
+                <a class="btn-link" href="../../wtfc" style="background: var(--cobalt); color: #fff; border: none; padding: 8px 16px;">VIEW CAMERA SPECIFICATIONS ↗</a>
+            </div>
+            <div class="spec-box">
+                <dl>
+                    <dt>SYSTEM</dt><dd>Android Camera2 API</dd>
+                    <dt>OUTPUT</dt><dd>RAW DNG + Uncompressed JPEG</dd>
+                    <dt>CONTROL</dt><dd>ISO, Shutter, WB, Focus Peaking</dd>
+                    <dt>MONETIZATION</dt><dd>Free Core / Lifetime PRO</dd>
+                </dl>
+            </div>
+        </section>
+
+        <div class="section-header" id="camera">
+            <span>01 / CAMERA &amp; OPTICAL PRODUCTS</span>
+            <span style="font-family: var(--font-mono); font-weight: normal; font-size: 11px;">13 PRODUCTS AVAILABLE</span>
+        </div>
+
+        <div class="grid-matrix">
+            <div class="app-card">
+                <div>
+                    <div class="app-card-top">
+                        <img src="../../wtfc_icon.svg" alt="WTFC"/>
+                        <div>
+                            <div class="app-title">WTFC</div>
+                            <div class="app-meta">com.s2.camera</div>
+                        </div>
+                    </div>
+                    <div class="app-desc">RAW DNG capture, manual camera controls, video HDR, zebra, and LUT color library.</div>
+                </div>
+                <a class="btn-link" href="../../wtfc">SPECIFICATIONS ↗</a>
+            </div>
+
+            <div class="app-card">
+                <div>
+                    <div class="app-card-top">
+                        <img src="https://play-lh.googleusercontent.com/pcsb/AEecphZpb1jsnUQWWo66vWP_IFroWSorvJAUGXNcYCVX3TsFcW6-LO7u5CSZHCniAkOxCZ0kUcDQQAkhKNhhkCcV4DwQmlenGg=w480-h960-rw" alt="PixelPocket"/>
+                        <div>
+                            <div class="app-title">PixelPocket</div>
+                            <div class="app-meta">com.s2.pixelpocket</div>
+                        </div>
+                    </div>
+                    <div class="app-desc">Retro pixel-art camera with vibrant color block patterns and 8-bit digital simulation.</div>
+                </div>
+                <a class="btn-link" href="https://play.google.com/store/apps/details?id=com.s2.pixelpocket" target="_blank">GOOGLE PLAY ↗</a>
+            </div>
+
+            <div class="app-card">
+                <div>
+                    <div class="app-card-top">
+                        <img src="../../icon_filroll.webp" alt="FILROLL"/>
+                        <div>
+                            <div class="app-title">FILROLL</div>
+                            <div class="app-meta">com.ssolstice.camera</div>
+                        </div>
+                    </div>
+                    <div class="app-desc">Vintage film simulation camera featuring classic 35mm film stocks and grain profiles.</div>
+                </div>
+                <a class="btn-link" href="https://play.google.com/store/apps/details?id=com.ssolstice.camera" target="_blank">GOOGLE PLAY ↗</a>
+            </div>
+
+            <div class="app-card">
+                <div>
+                    <div class="app-card-top">
+                        <img src="../../icon_manual.webp" alt="Manual 2"/>
+                        <div>
+                            <div class="app-title">Manual 2</div>
+                            <div class="app-meta">com.ssolstice.camera.manual</div>
+                        </div>
+                    </div>
+                    <div class="app-desc">Pure manual exposure control camera for Android photography enthusiasts.</div>
+                </div>
+                <a class="btn-link" href="../../manual2.html">DOCUMENTATION ↗</a>
+            </div>
+
+            <div class="app-card">
+                <div>
+                    <div class="app-card-top">
+                        <img src="../../logo_dualview.webp" alt="DualView"/>
+                        <div>
+                            <div class="app-title">DualView</div>
+                            <div class="app-meta">com.ssolstice.dualcamera</div>
+                        </div>
+                    </div>
+                    <div class="app-desc">Dual camera PIP recording for simultaneous front and rear camera capture.</div>
+                </div>
+                <a class="btn-link" href="https://play.google.com/store/apps/details?id=com.ssolstice.dualcamera" target="_blank">GOOGLE PLAY ↗</a>
+            </div>
+
+            <div class="app-card">
+                <div>
+                    <div class="app-card-top">
+                        <img src="../../icon_auraraw.webp" alt="AuraRAW"/>
+                        <div>
+                            <div class="app-title">AuraRAW</div>
+                            <div class="app-meta">com.s2olstice.auraraw.camera</div>
+                        </div>
+                    </div>
+                    <div class="app-desc">Pro RAW camera &amp; exposure monitor with focus peaking and zebra striping.</div>
+                </div>
+                <a class="btn-link" href="../../auraraw.html">GUIDE BOOK ↗</a>
+            </div>
+
+            <div class="app-card">
+                <div>
+                    <div class="app-card-top">
+                        <img src="https://play-lh.googleusercontent.com/LMtMsKwEKr9iBM3VcQV3z9u32646WOKs1owc0IBrcNEckVLWybFpX0Hg2VEviJ2FV1gB4LVxWEFwZvj1Z3GYWb8=w480-h960-rw" alt="Instant.now"/>
+                        <div>
+                            <div class="app-title">Instant.now</div>
+                            <div class="app-meta">com.s2.instant.camera</div>
+                        </div>
+                    </div>
+                    <div class="app-desc">Instant camera emulator with chemical photo development simulation.</div>
+                </div>
+                <a class="btn-link" href="../../instant-now.html">DEMO PAGE ↗</a>
+            </div>
+
+            <div class="app-card">
+                <div>
+                    <div class="app-card-top">
+                        <img src="https://play-lh.googleusercontent.com/pcsb/AEecphY_T9WV6NFwZe4Uu3N1hhI79EJqi1zzIoLvznE7ieda7M-awUAZN-dDM78qB1bjjTyZbykhg9VIuWEY4NjaoK9SrkWYlfDw=w480-h960-rw" alt="INKDOT"/>
+                        <div>
+                            <div class="app-title">INKDOT</div>
+                            <div class="app-meta">com.s2.inkdot</div>
+                        </div>
+                    </div>
+                    <div class="app-desc">Halftone photography &amp; CMYK risograph print effect camera emulator.</div>
+                </div>
+                <a class="btn-link" href="https://play.google.com/store/apps/details?id=com.s2.inkdot" target="_blank">GOOGLE PLAY ↗</a>
+            </div>
+
+            <div class="app-card">
+                <div>
+                    <div class="app-card-top">
+                        <img src="../../icon_oldsoul.webp" alt="OldSoul"/>
+                        <div>
+                            <div class="app-title">OldSoul</div>
+                            <div class="app-meta">com.ssolstice.camera.oldsoul</div>
+                        </div>
+                    </div>
+                    <div class="app-desc">Analog film camera with vintage lens flare and light leak aesthetics.</div>
+                </div>
+                <a class="btn-link" href="https://play.google.com/store/apps/details?id=com.ssolstice.camera.oldsoul" target="_blank">GOOGLE PLAY ↗</a>
+            </div>
+        </div>
+
+        <div class="section-header" id="field">
+            <span>02 / FIELD SURVEY &amp; PRODUCTIVITY</span>
+            <span style="font-family: var(--font-mono); font-weight: normal; font-size: 11px;">4 PRODUCTS AVAILABLE</span>
+        </div>
+
+        <div class="grid-matrix">
+            <div class="app-card">
+                <div>
+                    <div class="app-card-top">
+                        <img src="../../fiedly_app_logo.png" alt="Fieldly"/>
+                        <div>
+                            <div class="app-title">Fieldly</div>
+                            <div class="app-meta">com.ssolstice.surveycam</div>
+                        </div>
+                    </div>
+                    <div class="app-desc">Certified geotagging inspection camera with PDF report and KML export.</div>
+                </div>
+                <a class="btn-link" href="../../fieldly.html">PRODUCT PAGE ↗</a>
+            </div>
+
+            <div class="app-card">
+                <div>
+                    <div class="app-card-top">
+                        <img src="https://play-lh.googleusercontent.com/pcsb/AEecphaJfpYp8FTKy8NxJ9UsioDPN_FcuWEaeJUmSn00rJKI-vygNweAJoCOf9mA7SALQa-P_1uMUoG7EzvSMSNBpV_bQQYc4A=w480-h960-rw" alt="Paperbook"/>
+                        <div>
+                            <div class="app-title">Paperbook</div>
+                            <div class="app-meta">com.s2.reader</div>
+                        </div>
+                    </div>
+                    <div class="app-desc">Minimalist PDF &amp; EPUB reader for clean, distraction-free reading.</div>
+                </div>
+                <a class="btn-link" href="https://play.google.com/store/apps/details?id=com.s2.reader" target="_blank">GOOGLE PLAY ↗</a>
+            </div>
+
+            <div class="app-card">
+                <div>
+                    <div class="app-card-top">
+                        <img src="../../logo_everlog.webp" alt="EverLog"/>
+                        <div>
+                            <div class="app-title">EverLog</div>
+                            <div class="app-meta">com.ssolstice.time</div>
+                        </div>
+                    </div>
+                    <div class="app-desc">Event timeline tracker and personal milestone logging utility.</div>
+                </div>
+                <a class="btn-link" href="https://play.google.com/store/apps/details?id=com.ssolstice.time" target="_blank">GOOGLE PLAY ↗</a>
+            </div>
+
+            <div class="app-card">
+                <div>
+                    <div class="app-card-top">
+                        <img src="../../note.webp" alt="noteIt"/>
+                        <div>
+                            <div class="app-title">noteIt</div>
+                            <div class="app-meta">com.ssolstice.noteit</div>
+                        </div>
+                    </div>
+                    <div class="app-desc">Distraction-free quick note-taking tool for mobile productivity.</div>
+                </div>
+                <a class="btn-link" href="../../noteit-privacy-policy.html">PRIVACY POLICY ↗</a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="studio-footer">
+        <div class="wrap" style="display: flex; justify-content: space-between;">
+            <div>© 2026 S²OLSTICE DIGITAL STUDIO. ALL RIGHTS RESERVED.</div>
+            <div>
+                <a href="../../about.html">ABOUT</a> |
+                <a href="../../help.html">HELP</a> |
+                <a href="../../privacy.html">PRIVACY</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

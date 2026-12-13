@@ -1,58 +1,25 @@
 <!DOCTYPE html>
-<html class="scroll-smooth" lang="en">
+<html lang="en">
 <head>
     <meta charset="utf-8"/>
     <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-    <meta name="description" content="Independent studio building professional Android camera apps, productivity tools, and creative utilities. Home of AuraRAW, Manual 2, and Fieldly."/>
+    <meta name="description" content="S²olstice Studio software portal & directory. Explore professional Android camera apps, productivity utilities, and digital tools."/>
     <meta name="keywords" content="Android Camera App, Manual Camera, Pro Photography, RAW Capture, GPS Camera, Field Documentation, S2olstice Studio"/>
-    <meta property="og:title" content="S²olstice – Creative Apps & Tools"/>
-    <meta property="og:description" content="Explore professional camera apps, productivity tools, and creative utilities."/>
+    <meta property="og:title" content="S²olstice Studio — Independent Software Developer"/>
+    <meta property="og:description" content="Explore professional camera apps, productivity utilities, and digital tools."/>
     <meta property="og:image" content="https://ssolstice.dev/preview.jpg"/>
     <meta property="og:url" content="https://ssolstice.dev/"/>
     <meta property="og:type" content="website"/>
     <meta property="og:site_name" content="S²olstice Studio"/>
     <meta name="twitter:card" content="summary_large_image"/>
-    <meta name="twitter:title" content="S²olstice – Creative Apps & Tools"/>
-    <meta name="twitter:description" content="Explore professional camera apps, productivity tools, and creative utilities."/>
+    <meta name="twitter:title" content="S²olstice Studio — Independent Software Developer"/>
+    <meta name="twitter:description" content="Explore professional camera apps, productivity utilities, and digital tools."/>
     <meta name="twitter:image" content="https://ssolstice.dev/preview.jpg"/>
     <link rel="canonical" href="https://ssolstice.dev/" />
-    <title>S²olstice</title>
-    <link rel="icon" type="image/webp" href="icon_filroll.webp">
-    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
-    <script id="tailwind-config">
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        "primary": "#d4af37",
-                        "bg-main": "#f8f9fa",
-                    },
-                    fontFamily: {
-                        "sans": ["Inter", "sans-serif"]
-                    },
-                },
-            },
-        }
-    </script>
-    <style>
-        body {
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-            background-color: #f8f9fa;
-            color: #18181b;
-        }
-        .glass-pill {
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.05), inset 0 1px 1px 0 rgba(255, 255, 255, 0.8);
-            transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-        }
-        .glass-pill:hover {
-            transform: rotate(0deg) translateY(-4px) scale(1.05) !important;
-            box-shadow: 0 14px 36px 0 rgba(31, 38, 135, 0.12), inset 0 1px 2px 0 rgba(255, 255, 255, 0.95);
-            z-index: 10;
-        }
-    </style>
+    <title>S²olstice Studio — Independent Software Developer</title>
+    <link rel="icon" type="image/webp" href="icon_filroll.webp"/>
+    <link rel="stylesheet" href="assets/css/portal.css"/>
+
     <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-BVWXG7SHHD"></script>
     <script>
@@ -60,6 +27,19 @@
         function gtag(){dataLayer.push(arguments);}
         gtag('js', new Date());
         gtag('config', 'G-BVWXG7SHHD');
+
+        // Play Store Outbound Click Event Tracking
+        document.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('a[href*="play.google.com"]').forEach(link => {
+                link.addEventListener('click', function () {
+                    gtag('event', 'click_play_store', {
+                        app_url: this.href,
+                        page: window.location.pathname
+                    });
+                });
+            });
+            updateCategoryCounts();
+        });
     </script>
     <script type="application/ld+json">
     {
@@ -72,7 +52,7 @@
         "https://www.linkedin.com/company/ssolstice/",
         "https://play.google.com/store/apps/dev?id=4762229976399806756"
       ],
-      "description": "Independent studio building professional Android camera apps and creative tools."
+      "description": "Independent software studio crafting professional Android camera tools, productivity utilities, and digital tools."
     }
     </script>
     <script type="application/ld+json">
@@ -89,187 +69,479 @@
     }
     </script>
 </head>
-<body class="bg-[#f8f9fa] text-slate-900 min-h-screen flex flex-col justify-between selection:bg-slate-200">
+<body>
 
-    <!-- Main Content -->
-    <main class="relative flex-1 flex flex-col items-center justify-center px-4 sm:px-6 py-12 md:py-20 text-center max-w-6xl mx-auto w-full overflow-hidden">
+    <div class="portal-container">
+        <!-- STUDIO MASTHEAD HEADER -->
+        <header class="portal-header">
+            <div>
+                <a href="index.html" class="portal-brand">S²olstice <span>Studio</span></a>
+                <div class="portal-tagline">INDEPENDENT SOFTWARE DEVELOPER</div>
+            </div>
+            <div style="font-size: 11px; text-align: right;">
+                <a href="https://play.google.com/store/apps/dev?id=4762229976399806756" target="_blank" rel="noopener noreferrer" style="color: #ffcc00; font-weight: bold;">Developer Profile ↗</a>
+            </div>
+        </header>
 
-        <!-- Glass Ambient Glow Blobs -->
-        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-gradient-to-tr from-amber-200/35 via-sky-200/35 to-pink-200/35 rounded-full blur-3xl -z-10 pointer-events-none"></div>
+        <!-- SEARCH & FILTER BAR -->
+        <div class="portal-filter-bar">
+            <div class="search-input-group">
+                <strong>Filter Directory:</strong>
+                <input type="text" id="portal-search" class="search-input" placeholder="Search application name or keyword..." onkeyup="filterDirectory()"/>
+            </div>
 
-        <!-- Status Tag -->
-        <div class="glass-pill inline-flex items-center gap-2 text-slate-600 text-xs md:text-sm font-medium mb-6 bg-white/60 px-4 py-1.5 rounded-full border border-white/80">
-            <span class="w-2 h-2 rounded-full bg-emerald-500 inline-block animate-pulse"></span>
-            Hello, we're S²olstice
+            <div class="cat-tabs-row">
+                <button class="cat-tab-btn active" id="count-all" onclick="setCategory('all', this)">All Software (21)</button>
+                <button class="cat-tab-btn" id="count-camera" onclick="setCategory('camera', this)">Camera &amp; Photography (9)</button>
+                <button class="cat-tab-btn" id="count-film" onclick="setCategory('film', this)">Film &amp; Retro (6)</button>
+                <button class="cat-tab-btn" id="count-field" onclick="setCategory('field', this)">Field &amp; Survey (1)</button>
+                <button class="cat-tab-btn" id="count-reading" onclick="setCategory('reading', this)">Reading &amp; Media (2)</button>
+                <button class="cat-tab-btn" id="count-utility" onclick="setCategory('utility', this)">Utilities &amp; Security (3)</button>
+            </div>
         </div>
 
-        <!-- Headline -->
-        <h1 class="text-3xl sm:text-6xl md:text-7xl font-extrabold tracking-tight text-slate-900 leading-[1.1] mb-6 max-w-4xl">
-            A studio of creators and engineers working on
-        </h1>
+        <!-- PORTAL GRID (SIDEBAR + MAIN DIRECTORY) -->
+        <div class="portal-grid">
+            <!-- SIDEBAR -->
+            <aside class="portal-sidebar">
+                <div class="sidebar-box">
+                    <div class="sidebar-box-head">Software Categories</div>
+                    <div class="sidebar-box-body">
+                        <ul class="cat-list">
+                            <li><a href="#" onclick="setCategory('camera'); return false;">Camera &amp; Manual Controls</a></li>
+                            <li><a href="#" onclick="setCategory('film'); return false;">Film &amp; Retro Simulators</a></li>
+                            <li><a href="#" onclick="setCategory('field'); return false;">Field &amp; Timeline Survey</a></li>
+                            <li><a href="#" onclick="setCategory('reading'); return false;">Reading &amp; Live Media</a></li>
+                            <li><a href="#" onclick="setCategory('utility'); return false;">Vault &amp; Security Tools</a></li>
+                        </ul>
+                    </div>
+                </div>
 
-        <!-- Sub-headline -->
-        <p class="text-slate-500 text-sm sm:text-lg md:text-xl max-w-2xl mx-auto leading-relaxed mb-12 font-normal">
-            Professional camera tools, productivity utilities, and creative Android apps — all built by the same small crew.
-        </p>
+                <div class="sidebar-box">
+                    <div class="sidebar-box-head">Featured Highlight</div>
+                    <div class="sidebar-box-body" style="text-align: center;">
+                        <a href="https://play.google.com/store/apps/details?id=com.s2.camera" target="_blank" rel="noopener noreferrer">
+                            <img src="wtfc_icon.svg" alt="WTFC" style="width: 44px; height: 44px; margin: 0 auto 6px; border-radius: 8px; border: 1px solid #ccc;"/>
+                        </a>
+                        <div style="font-weight: bold; font-size: 12px;">
+                            <a href="https://play.google.com/store/apps/details?id=com.s2.camera" target="_blank" rel="noopener noreferrer">WTFC: RAW &amp; Manual Camera</a>
+                        </div>
+                        <p style="font-size: 10px; color: #555; margin: 4px 0;">RAW DNG, Manual Exposure &amp; Cinema Video</p>
+                        <a href="https://play.google.com/store/apps/details?id=com.s2.camera" target="_blank" rel="noopener noreferrer" class="btn-dl">GOOGLE PLAY ↗</a>
+                    </div>
+                </div>
 
-        <!-- Colored Glass Pills Cluster (App Cloud) -->
-        <div class="flex flex-wrap justify-center items-center gap-3.5 sm:gap-4.5 max-w-5xl mx-auto py-2">
+                <div class="sidebar-box">
+                    <div class="sidebar-box-head">Studio Information</div>
+                    <div class="sidebar-box-body" style="font-size: 10px; color: #444;">
+                        <strong>Developer:</strong> S²olstice Studio<br/>
+                        <strong>Portfolio:</strong> 21 Android Applications<br/>
+                        <strong>Platform:</strong> Google Play Store
+                    </div>
+                </div>
 
-            <!-- WTFC -->
-            <a href="https://play.google.com/store/apps/details?id=com.s2.camera" target="_blank"
-               style="transform: rotate(-1.5deg);"
-               class="glass-pill bg-[#d9f99d]/65 hover:bg-[#d9f99d]/90 text-lime-950 px-6 py-2.5 sm:px-8 sm:py-3 rounded-full inline-flex items-center gap-2.5 font-bold text-sm sm:text-base border border-lime-300/60 hover:border-lime-400 whitespace-nowrap">
-                <img src="wtfc_icon.svg" alt="WTFC" class="w-5 h-5 sm:w-6 sm:h-6 rounded-md object-cover shadow-2xs shrink-0"/>
-                <span>WTFC</span>
-            </a>
+                <div class="sidebar-box">
+                    <div class="sidebar-box-head">Contact &amp; Support</div>
+                    <div class="sidebar-box-body" style="font-size: 10px; color: #444;">
+                        <strong>Email:</strong> <a href="mailto:ssolstice216@gmail.com">ssolstice216@gmail.com</a><br/>
+                        <strong>Help Center:</strong> <a href="help.html">Support Portal</a><br/>
+                        <strong>Privacy:</strong> <a href="privacy.html">Privacy Statement</a>
+                    </div>
+                </div>
 
-            <!-- FILROLL -->
-            <a href="https://play.google.com/store/apps/details?id=com.ssolstice.camera" target="_blank"
-               style="transform: rotate(-2.5deg);"
-               class="glass-pill bg-[#ffedd5]/65 hover:bg-[#ffedd5]/90 text-orange-950 px-6 py-2.5 sm:px-8 sm:py-3 rounded-full inline-flex items-center gap-2.5 font-bold text-sm sm:text-base border border-orange-300/60 hover:border-orange-400 whitespace-nowrap">
-                <img src="icon_filroll.webp" alt="FILROLL" class="w-5 h-5 sm:w-6 sm:h-6 rounded-md object-cover shadow-2xs shrink-0"/>
-                <span>FILROLL</span>
-            </a>
+                <div class="sidebar-box">
+                    <div class="sidebar-box-head">Studio Badges</div>
+                    <div class="sidebar-box-body">
+                        <div class="web-badge-container">
+                            <div class="web-badge badge-indie">INDIE STUDIO</div>
+                            <div class="web-badge badge-vietnam">MADE IN VN 🇻🇳</div>
+                            <div class="web-badge badge-android">ANDROID READY</div>
+                            <div class="web-badge badge-handmade">HANDMADE WEB</div>
+                        </div>
+                    </div>
+                </div>
+            </aside>
 
-            <!-- Manual 2 -->
-            <a href="https://play.google.com/store/apps/details?id=com.ssolstice.camera.manual" target="_blank"
-               style="transform: rotate(2deg);"
-               class="glass-pill bg-[#fef08a]/65 hover:bg-[#fef08a]/90 text-yellow-950 px-6 py-2.5 sm:px-8 sm:py-3 rounded-full inline-flex items-center gap-2.5 font-bold text-sm sm:text-base border border-yellow-300/60 hover:border-yellow-400 whitespace-nowrap">
-                <img src="icon_manual.webp" alt="Manual 2" class="w-5 h-5 sm:w-6 sm:h-6 rounded-md object-cover shadow-2xs shrink-0"/>
-                <span>Manual 2</span>
-            </a>
+            <!-- MAIN DIRECTORY CONTENT -->
+            <main class="portal-main">
+                <div class="notice-banner">
+                    Welcome to <strong>S²olstice Studio</strong> — an independent software studio crafting professional Android camera tools, productivity utilities, and digital tools.
+                </div>
 
-            <!-- Dual Camera & PiP - DualView -->
-            <a href="https://play.google.com/store/apps/details?id=com.ssolstice.dualcamera" target="_blank"
-               style="transform: rotate(-1.5deg);"
-               class="glass-pill bg-[#bae6fd]/65 hover:bg-[#bae6fd]/90 text-sky-950 px-6 py-2.5 sm:px-8 sm:py-3 rounded-full inline-flex items-center gap-2.5 font-bold text-sm sm:text-base border border-sky-300/60 hover:border-sky-400 whitespace-nowrap">
-                <img src="logo_dualview.webp" alt="DualView" class="w-5 h-5 sm:w-6 sm:h-6 rounded-md object-cover shadow-2xs shrink-0"/>
-                <span>DualView</span>
-            </a>
+                <div class="section-title-bar">
+                    <span>SOFTWARE DIRECTORY</span>
+                    <span id="result-count" style="font-weight: normal; font-size: 11px; color: #555;">Showing 21 of 21 applications</span>
+                </div>
 
-            <!-- AuraRAW -->
-            <a href="https://play.google.com/store/apps/details?id=com.s2olstice.auraraw.camera" target="_blank"
-               style="transform: rotate(3deg);"
-               class="glass-pill bg-[#fef3c7]/65 hover:bg-[#fef3c7]/90 text-amber-950 px-6 py-2.5 sm:px-8 sm:py-3 rounded-full inline-flex items-center gap-2.5 font-bold text-sm sm:text-base border border-amber-300/60 hover:border-amber-400 whitespace-nowrap">
-                <img src="icon_auraraw.webp" alt="AuraRAW" class="w-5 h-5 sm:w-6 sm:h-6 rounded-md object-cover shadow-2xs shrink-0"/>
-                <span>AuraRAW</span>
-            </a>
+                <table class="directory-table" id="directory-table">
+                    <thead>
+                        <tr>
+                            <th class="col-name">Software Name</th>
+                            <th class="col-desc">Description</th>
+                            <th class="col-pricing">Pricing</th>
+                            <th class="col-action">Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- 1. WTFC Camera -->
+                        <tr data-category="camera" data-search="wtfc camera raw dng manual com.s2.camera" onclick="onRowClick(event, 'https://play.google.com/store/apps/details?id=com.s2.camera')">
+                            <td>
+                                <div class="app-identity">
+                                    <a href="https://play.google.com/store/apps/details?id=com.s2.camera" target="_blank" rel="noopener noreferrer"><img src="wtfc_icon.svg" alt="WTFC"/></a>
+                                    <div class="app-name"><a href="https://play.google.com/store/apps/details?id=com.s2.camera" target="_blank" rel="noopener noreferrer">WTFC: RAW &amp; Manual Camera</a></div>
+                                </div>
+                            </td>
+                            <td>Free unlimited RAW DNG capture, manual camera controls, video HDR, zebra exposure monitoring &amp; LUT color library.</td>
+                            <td class="col-pricing"><span class="tag-badge tag-freepro">FREE / PRO</span></td>
+                            <td class="col-action"><a href="https://play.google.com/store/apps/details?id=com.s2.camera" target="_blank" rel="noopener noreferrer" class="btn-dl">GOOGLE PLAY ↗</a></td>
+                        </tr>
 
-            <!-- OldSoul -->
-            <a href="https://play.google.com/store/apps/details?id=com.ssolstice.camera.oldsoul" target="_blank"
-               style="transform: rotate(-2deg);"
-               class="glass-pill bg-[#e9d5ff]/65 hover:bg-[#e9d5ff]/90 text-purple-950 px-6 py-2.5 sm:px-8 sm:py-3 rounded-full inline-flex items-center gap-2.5 font-bold text-sm sm:text-base border border-purple-300/60 hover:border-purple-400 whitespace-nowrap">
-                <img src="icon_oldsoul.webp" alt="OldSoul" class="w-5 h-5 sm:w-6 sm:h-6 rounded-md object-cover shadow-2xs shrink-0"/>
-                <span>OldSoul</span>
-            </a>
+                        <!-- 2. FILROLL -->
+                        <tr data-category="film" data-search="filroll vintage film camera com.ssolstice.camera" onclick="onRowClick(event, 'https://play.google.com/store/apps/details?id=com.ssolstice.camera')">
+                            <td>
+                                <div class="app-identity">
+                                    <a href="https://play.google.com/store/apps/details?id=com.ssolstice.camera" target="_blank" rel="noopener noreferrer"><img src="icon_filroll.webp" alt="FILROLL"/></a>
+                                    <div class="app-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.camera" target="_blank" rel="noopener noreferrer">FILROLL: Vintage Film Camera</a></div>
+                                </div>
+                            </td>
+                            <td>Vintage film simulation camera featuring classic 35mm film stocks, grain profiles, and light leaks.</td>
+                            <td class="col-pricing"><span class="tag-badge tag-free">FREE</span></td>
+                            <td class="col-action"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.camera" target="_blank" rel="noopener noreferrer" class="btn-dl">GOOGLE PLAY ↗</a></td>
+                        </tr>
 
-            <!-- Instant.now -->
-            <a href="instant-now.html"
-               style="transform: rotate(2deg);"
-               class="glass-pill bg-[#ffedd5]/65 hover:bg-[#ffedd5]/90 text-orange-950 px-6 py-2.5 sm:px-8 sm:py-3 rounded-full inline-flex items-center gap-2.5 font-bold text-sm sm:text-base border border-orange-300/60 hover:border-orange-400 whitespace-nowrap">
-                <img src="https://play-lh.googleusercontent.com/LMtMsKwEKr9iBM3VcQV3z9u32646WOKs1owc0IBrcNEckVLWybFpX0Hg2VEviJ2FV1gB4LVxWEFwZvj1Z3GYWb8=w480-h960-rw" alt="Instant.now" class="w-5 h-5 sm:w-6 sm:h-6 rounded-md object-cover shadow-2xs shrink-0"/>
-                <span>Instant.now</span>
-            </a>
+                        <!-- 3. Manual 2 -->
+                        <tr data-category="camera" data-search="manual 2 pro manual camera exposure com.ssolstice.camera.manual" onclick="onRowClick(event, 'https://play.google.com/store/apps/details?id=com.ssolstice.camera.manual')">
+                            <td>
+                                <div class="app-identity">
+                                    <a href="https://play.google.com/store/apps/details?id=com.ssolstice.camera.manual" target="_blank" rel="noopener noreferrer"><img src="icon_manual.webp" alt="Manual 2"/></a>
+                                    <div class="app-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.camera.manual" target="_blank" rel="noopener noreferrer">Manual 2 - Pro Manual Camera</a></div>
+                                </div>
+                            </td>
+                            <td>Pure manual exposure control camera for Android photography enthusiasts and professionals.</td>
+                            <td class="col-pricing"><span class="tag-badge tag-freepro">FREE / PRO</span></td>
+                            <td class="col-action"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.camera.manual" target="_blank" rel="noopener noreferrer" class="btn-dl">GOOGLE PLAY ↗</a></td>
+                        </tr>
 
-            <!-- Photino -->
-            <a href="https://play.google.com/store/apps/details?id=com.s2.camegram" target="_blank"
-               style="transform: rotate(2.5deg);"
-               class="glass-pill bg-[#fbcfe8]/65 hover:bg-[#fbcfe8]/90 text-pink-950 px-6 py-2.5 sm:px-8 sm:py-3 rounded-full inline-flex items-center gap-2.5 font-bold text-sm sm:text-base border border-pink-300/60 hover:border-pink-400 whitespace-nowrap">
-                <img src="https://play-lh.googleusercontent.com/ughQ4XrBwBd1vawIxzGjh7XIMGISmkwKZlJ-5NVNmgPVXdhRYe1mSuKSiFVoV3tFcc2Oh7qDXt1YfLxIu2IU=w480-h960-rw" alt="Photino" class="w-5 h-5 sm:w-6 sm:h-6 rounded-md object-cover shadow-2xs shrink-0"/>
-                <span>Photino</span>
-            </a>
+                        <!-- 4. Dual Camera & PiP - DualView -->
+                        <tr data-category="camera" data-search="dual camera pip dualview com.ssolstice.dualcamera" onclick="onRowClick(event, 'https://play.google.com/store/apps/details?id=com.ssolstice.dualcamera')">
+                            <td>
+                                <div class="app-identity">
+                                    <a href="https://play.google.com/store/apps/details?id=com.ssolstice.dualcamera" target="_blank" rel="noopener noreferrer"><img src="logo_dualview.webp" alt="DualView"/></a>
+                                    <div class="app-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.dualcamera" target="_blank" rel="noopener noreferrer">Dual Camera &amp; PiP - DualView</a></div>
+                                </div>
+                            </td>
+                            <td>Dual camera picture-in-picture recording for simultaneous front and rear camera video capture.</td>
+                            <td class="col-pricing"><span class="tag-badge tag-free">FREE</span></td>
+                            <td class="col-action"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.dualcamera" target="_blank" rel="noopener noreferrer" class="btn-dl">GOOGLE PLAY ↗</a></td>
+                        </tr>
 
-            <!-- Darkmagic -->
-            <a href="https://play.google.com/store/apps/details?id=com.ssolstice.darkmagic.camera" target="_blank"
-               style="transform: rotate(-3deg);"
-               class="glass-pill bg-[#e9d5ff]/65 hover:bg-[#e9d5ff]/90 text-purple-950 px-6 py-2.5 sm:px-8 sm:py-3 rounded-full inline-flex items-center gap-2.5 font-bold text-sm sm:text-base border border-purple-300/60 hover:border-purple-400 whitespace-nowrap">
-                <img src="https://play-lh.googleusercontent.com/O2VoL8LTn96fQYp2Axtyvgafsg3d3Tw11EQZ7n8L_PCjBve05swCRKsz-zEOXbJlC9_hDI4X8ODD5lsN9MSqXNg=w480-h960-rw" alt="Darkmagic" class="w-5 h-5 sm:w-6 sm:h-6 rounded-md object-cover shadow-2xs shrink-0"/>
-                <span>Darkmagic</span>
-            </a>
+                        <!-- 5. PixelPocket -->
+                        <tr data-category="film" data-search="pixelpocket pixel camera retro dithering com.s2.pixelpocket" onclick="onRowClick(event, 'https://play.google.com/store/apps/details?id=com.s2.pixelpocket')">
+                            <td>
+                                <div class="app-identity">
+                                    <a href="https://play.google.com/store/apps/details?id=com.s2.pixelpocket" target="_blank" rel="noopener noreferrer"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphZpb1jsnUQWWo66vWP_IFroWSorvJAUGXNcYCVX3TsFcW6-LO7u5CSZHCniAkOxCZ0kUcDQQAkhKNhhkCcV4DwQmlenGg=w480-h960-rw" alt="PixelPocket"/></a>
+                                    <div class="app-name"><a href="https://play.google.com/store/apps/details?id=com.s2.pixelpocket" target="_blank" rel="noopener noreferrer">PixelPocket: Pixel Camera</a></div>
+                                </div>
+                            </td>
+                            <td>2-bit pixel camera with retro dithering patterns and 8-bit digital artwork simulation.</td>
+                            <td class="col-pricing"><span class="tag-badge tag-free">FREE</span></td>
+                            <td class="col-action"><a href="https://play.google.com/store/apps/details?id=com.s2.pixelpocket" target="_blank" rel="noopener noreferrer" class="btn-dl">GOOGLE PLAY ↗</a></td>
+                        </tr>
 
-            <!-- Framia -->
-            <a href="https://play.google.com/store/apps/details?id=com.ssolstice.photography" target="_blank"
-               style="transform: rotate(1.5deg);"
-               class="glass-pill bg-[#fef3c7]/65 hover:bg-[#fef3c7]/90 text-amber-950 px-6 py-2.5 sm:px-8 sm:py-3 rounded-full inline-flex items-center gap-2.5 font-bold text-sm sm:text-base border border-amber-300/60 hover:border-amber-400 whitespace-nowrap">
-                <img src="https://play-lh.googleusercontent.com/lrddUAf3yumk9jn92U0v6Ia6ZSAqADGt3pVn46QfyRtEKHTORKu7l68B29Bif1uwmzXm7VASJI5HtGlaZpuSeA=w480-h960-rw" alt="Framia" class="w-5 h-5 sm:w-6 sm:h-6 rounded-md object-cover shadow-2xs shrink-0"/>
-                <span>Framia</span>
-            </a>
+                        <!-- 6. Instant.now -->
+                        <tr data-category="film" data-search="instant now camera instant simulator com.s2.instant.camera" onclick="onRowClick(event, 'https://play.google.com/store/apps/details?id=com.s2.instant.camera')">
+                            <td>
+                                <div class="app-identity">
+                                    <a href="https://play.google.com/store/apps/details?id=com.s2.instant.camera" target="_blank" rel="noopener noreferrer"><img src="https://play-lh.googleusercontent.com/LMtMsKwEKr9iBM3VcQV3z9u32646WOKs1owc0IBrcNEckVLWybFpX0Hg2VEviJ2FV1gB4LVxWEFwZvj1Z3GYWb8=w480-h960-rw" alt="Instant.now"/></a>
+                                    <div class="app-name"><a href="https://play.google.com/store/apps/details?id=com.s2.instant.camera" target="_blank" rel="noopener noreferrer">Instant.now: Instant Camera</a></div>
+                                </div>
+                            </td>
+                            <td>Instant camera emulator featuring chemical photo development simulation and retro acoustics.</td>
+                            <td class="col-pricing"><span class="tag-badge tag-free">FREE</span></td>
+                            <td class="col-action"><a href="https://play.google.com/store/apps/details?id=com.s2.instant.camera" target="_blank" rel="noopener noreferrer" class="btn-dl">GOOGLE PLAY ↗</a></td>
+                        </tr>
 
-            <!-- IPTV+ Player -->
-            <a href="https://play.google.com/store/apps/details?id=com.ssolstice.iptv" target="_blank"
-               style="transform: rotate(-2deg);"
-               class="glass-pill bg-[#c7d2fe]/65 hover:bg-[#c7d2fe]/90 text-indigo-950 px-6 py-2.5 sm:px-8 sm:py-3 rounded-full inline-flex items-center gap-2.5 font-bold text-sm sm:text-base border border-indigo-300/60 hover:border-indigo-400 whitespace-nowrap">
-                <img src="logo_iptv.webp" alt="IPTV+ Player" class="w-5 h-5 sm:w-6 sm:h-6 rounded-md object-cover shadow-2xs shrink-0"/>
-                <span>IPTV+ Player</span>
-            </a>
+                        <!-- 7. AuraRAW -->
+                        <tr data-category="camera" data-search="auraraw pro manual camera raw zebra com.s2olstice.auraraw.camera" onclick="onRowClick(event, 'https://play.google.com/store/apps/details?id=com.s2olstice.auraraw.camera')">
+                            <td>
+                                <div class="app-identity">
+                                    <a href="https://play.google.com/store/apps/details?id=com.s2olstice.auraraw.camera" target="_blank" rel="noopener noreferrer"><img src="icon_auraraw.webp" alt="AuraRAW"/></a>
+                                    <div class="app-name"><a href="https://play.google.com/store/apps/details?id=com.s2olstice.auraraw.camera" target="_blank" rel="noopener noreferrer">AuraRAW – Pro Manual Camera</a></div>
+                                </div>
+                            </td>
+                            <td>Pro RAW camera &amp; exposure monitor with focus peaking, zebra striping, and hardware controls.</td>
+                            <td class="col-pricing"><span class="tag-badge tag-freepro">FREE / PRO</span></td>
+                            <td class="col-action"><a href="https://play.google.com/store/apps/details?id=com.s2olstice.auraraw.camera" target="_blank" rel="noopener noreferrer" class="btn-dl">GOOGLE PLAY ↗</a></td>
+                        </tr>
 
-            <!-- Snapic -->
-            <a href="https://play.google.com/store/apps/details?id=com.ssolstice.lingosnap" target="_blank"
-               style="transform: rotate(3deg);"
-               class="glass-pill bg-[#fbcfe8]/65 hover:bg-[#fbcfe8]/90 text-pink-950 px-6 py-2.5 sm:px-8 sm:py-3 rounded-full inline-flex items-center gap-2.5 font-bold text-sm sm:text-base border border-pink-300/60 hover:border-pink-400 whitespace-nowrap">
-                <img src="snapic.webp" alt="Snapic" class="w-5 h-5 sm:w-6 sm:h-6 rounded-md object-cover shadow-2xs shrink-0"/>
-                <span>Snapic</span>
-            </a>
+                        <!-- 8. OldSoul -->
+                        <tr data-category="film" data-search="oldsoul film camera analog com.ssolstice.camera.oldsoul" onclick="onRowClick(event, 'https://play.google.com/store/apps/details?id=com.ssolstice.camera.oldsoul')">
+                            <td>
+                                <div class="app-identity">
+                                    <a href="https://play.google.com/store/apps/details?id=com.ssolstice.camera.oldsoul" target="_blank" rel="noopener noreferrer"><img src="icon_oldsoul.webp" alt="OldSoul"/></a>
+                                    <div class="app-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.camera.oldsoul" target="_blank" rel="noopener noreferrer">OldSoul – Film Camera</a></div>
+                                </div>
+                            </td>
+                            <td>Analog film camera with vintage lens flare, light leaks, and retro color tones.</td>
+                            <td class="col-pricing"><span class="tag-badge tag-free">FREE</span></td>
+                            <td class="col-action"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.camera.oldsoul" target="_blank" rel="noopener noreferrer" class="btn-dl">GOOGLE PLAY ↗</a></td>
+                        </tr>
 
-            <!-- EverLog -->
-            <a href="https://play.google.com/store/apps/details?id=com.ssolstice.time" target="_blank"
-               style="transform: rotate(-1.5deg);"
-               class="glass-pill bg-[#99f6e4]/65 hover:bg-[#99f6e4]/90 text-teal-950 px-6 py-2.5 sm:px-8 sm:py-3 rounded-full inline-flex items-center gap-2.5 font-bold text-sm sm:text-base border border-teal-300/60 hover:border-teal-400 whitespace-nowrap">
-                <img src="logo_everlog.webp" alt="EverLog" class="w-5 h-5 sm:w-6 sm:h-6 rounded-md object-cover shadow-2xs shrink-0"/>
-                <span>EverLog</span>
-            </a>
+                        <!-- 9. Filmory -->
+                        <tr data-category="film" data-search="filmory pro film camera vintage editor com.ssolstice.vintage.camera.editor" onclick="onRowClick(event, 'https://play.google.com/store/apps/details?id=com.ssolstice.vintage.camera.editor')">
+                            <td>
+                                <div class="app-identity">
+                                    <a href="https://play.google.com/store/apps/details?id=com.ssolstice.vintage.camera.editor" target="_blank" rel="noopener noreferrer"><img src="logo_filmory.webp" alt="Filmory"/></a>
+                                    <div class="app-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.vintage.camera.editor" target="_blank" rel="noopener noreferrer">Filmory – Pro Film Camera</a></div>
+                                </div>
+                            </td>
+                            <td>Vintage camera photo editor with classic film emulation filters.</td>
+                            <td class="col-pricing"><span class="tag-badge tag-free">FREE</span></td>
+                            <td class="col-action"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.vintage.camera.editor" target="_blank" rel="noopener noreferrer" class="btn-dl">GOOGLE PLAY ↗</a></td>
+                        </tr>
 
-            <!-- Fieldly -->
-            <a href="https://play.google.com/store/apps/details?id=com.ssolstice.surveycam" target="_blank"
-               style="transform: rotate(2.5deg);"
-               class="glass-pill bg-[#d9f99d]/65 hover:bg-[#d9f99d]/90 text-lime-950 px-6 py-2.5 sm:px-8 sm:py-3 rounded-full inline-flex items-center gap-2.5 font-bold text-sm sm:text-base border border-lime-300/60 hover:border-lime-400 whitespace-nowrap">
-                <img src="fiedly_app_logo.png" alt="Fieldly" class="w-5 h-5 sm:w-6 sm:h-6 rounded-md object-cover shadow-2xs shrink-0"/>
-                <span>Fieldly</span>
-            </a>
+                        <!-- 10. INKDOT -->
+                        <tr data-category="film" data-search="inkdot halftone risograph cmyk com.s2.inkdot" onclick="onRowClick(event, 'https://play.google.com/store/apps/details?id=com.s2.inkdot')">
+                            <td>
+                                <div class="app-identity">
+                                    <a href="https://play.google.com/store/apps/details?id=com.s2.inkdot" target="_blank" rel="noopener noreferrer"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphY_T9WV6NFwZe4Uu3N1hhI79EJqi1zzIoLvznE7ieda7M-awUAZN-dDM78qB1bjjTyZbykhg9VIuWEY4NjaoK9SrkWYlfDw=w480-h960-rw" alt="INKDOT"/></a>
+                                    <div class="app-name"><a href="https://play.google.com/store/apps/details?id=com.s2.inkdot" target="_blank" rel="noopener noreferrer">INKDOT: Halftone &amp; Risograph</a></div>
+                                </div>
+                            </td>
+                            <td>Halftone photography &amp; CMYK risograph print effect camera emulator.</td>
+                            <td class="col-pricing"><span class="tag-badge tag-free">FREE</span></td>
+                            <td class="col-action"><a href="https://play.google.com/store/apps/details?id=com.s2.inkdot" target="_blank" rel="noopener noreferrer" class="btn-dl">GOOGLE PLAY ↗</a></td>
+                        </tr>
 
-            <!-- Private Vault -->
-            <a href="https://play.google.com/store/apps/details?id=com.ssolstice.vault" target="_blank"
-               style="transform: rotate(-2deg);"
-               class="glass-pill bg-[#fecdd3]/65 hover:bg-[#fecdd3]/90 text-rose-950 px-6 py-2.5 sm:px-8 sm:py-3 rounded-full inline-flex items-center gap-2.5 font-bold text-sm sm:text-base border border-rose-300/60 hover:border-rose-400 whitespace-nowrap">
-                <img src="logo_private_vault.webp" alt="Private Vault" class="w-5 h-5 sm:w-6 sm:h-6 rounded-md object-cover shadow-2xs shrink-0"/>
-                <span>Private Vault</span>
-            </a>
+                        <!-- 11. Photino -->
+                        <tr data-category="camera" data-search="photino camegram vintage film camera com.s2.camegram" onclick="onRowClick(event, 'https://play.google.com/store/apps/details?id=com.s2.camegram')">
+                            <td>
+                                <div class="app-identity">
+                                    <a href="https://play.google.com/store/apps/details?id=com.s2.camegram" target="_blank" rel="noopener noreferrer"><img src="https://play-lh.googleusercontent.com/ughQ4XrBwBd1vawIxzGjh7XIMGISmkwKZlJ-5NVNmgPVXdhRYe1mSuKSiFVoV3tFcc2Oh7qDXt1YfLxIu2IU=w480-h960-rw" alt="Photino"/></a>
+                                    <div class="app-name"><a href="https://play.google.com/store/apps/details?id=com.s2.camegram" target="_blank" rel="noopener noreferrer">Photino - Vintage Film Camera</a></div>
+                                </div>
+                            </td>
+                            <td>Creative camera filter app for artistic photo effects and retro film color presets.</td>
+                            <td class="col-pricing"><span class="tag-badge tag-free">FREE</span></td>
+                            <td class="col-action"><a href="https://play.google.com/store/apps/details?id=com.s2.camegram" target="_blank" rel="noopener noreferrer" class="btn-dl">GOOGLE PLAY ↗</a></td>
+                        </tr>
 
-            <!-- Filmory -->
-            <a href="https://play.google.com/store/apps/details?id=com.ssolstice.vintage.camera.editor" target="_blank"
-               style="transform: rotate(-3deg);"
-               class="glass-pill bg-[#a7f3d0]/65 hover:bg-[#a7f3d0]/90 text-emerald-950 px-6 py-2.5 sm:px-8 sm:py-3 rounded-full inline-flex items-center gap-2.5 font-bold text-sm sm:text-base border border-emerald-300/60 hover:border-emerald-400 whitespace-nowrap">
-                <img src="logo_filmory.webp" alt="Filmory" class="w-5 h-5 sm:w-6 sm:h-6 rounded-md object-cover shadow-2xs shrink-0"/>
-                <span>Filmory</span>
-            </a>
+                        <!-- 12. Darkmagic Camera -->
+                        <tr data-category="camera" data-search="darkmagic camera pro manual darkroom com.ssolstice.darkmagic.camera" onclick="onRowClick(event, 'https://play.google.com/store/apps/details?id=com.ssolstice.darkmagic.camera')">
+                            <td>
+                                <div class="app-identity">
+                                    <a href="https://play.google.com/store/apps/details?id=com.ssolstice.darkmagic.camera" target="_blank" rel="noopener noreferrer"><img src="https://play-lh.googleusercontent.com/O2VoL8LTn96fQYp2Axtyvgafsg3d3Tw11EQZ7n8L_PCjBve05swCRKsz-zEOXbJlC9_hDI4X8ODD5lsN9MSqXNg=w480-h960-rw" alt="Darkmagic"/></a>
+                                    <div class="app-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.darkmagic.camera" target="_blank" rel="noopener noreferrer">Darkmagic Camera: Pro Manual</a></div>
+                                </div>
+                            </td>
+                            <td>Darkroom photography &amp; creative mood camera for stylized Android shooting.</td>
+                            <td class="col-pricing"><span class="tag-badge tag-free">FREE</span></td>
+                            <td class="col-action"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.darkmagic.camera" target="_blank" rel="noopener noreferrer" class="btn-dl">GOOGLE PLAY ↗</a></td>
+                        </tr>
 
-            <!-- LAPhoto -->
-            <a href="https://play.google.com/store/apps/details?id=com.ssolstice.photoeditor" target="_blank"
-               style="transform: rotate(2deg);"
-               class="glass-pill bg-[#fed7aa]/65 hover:bg-[#fed7aa]/90 text-orange-950 px-6 py-2.5 sm:px-8 sm:py-3 rounded-full inline-flex items-center gap-2.5 font-bold text-sm sm:text-base border border-orange-300/60 hover:border-orange-400 whitespace-nowrap">
-                <img src="icon_la_photo.webp" alt="LAPhoto" class="w-5 h-5 sm:w-6 sm:h-6 rounded-md object-cover shadow-2xs shrink-0"/>
-                <span>LAPhoto</span>
-            </a>
+                        <!-- 13. Framia -->
+                        <tr data-category="camera" data-search="framia camera composition photography frame com.ssolstice.photography" onclick="onRowClick(event, 'https://play.google.com/store/apps/details?id=com.ssolstice.photography')">
+                            <td>
+                                <div class="app-identity">
+                                    <a href="https://play.google.com/store/apps/details?id=com.ssolstice.photography" target="_blank" rel="noopener noreferrer"><img src="https://play-lh.googleusercontent.com/lrddUAf3yumk9jn92U0v6Ia6ZSAqADGt3pVn46QfyRtEKHTORKu7l68B29Bif1uwmzXm7VASJI5HtGlaZpuSeA=w480-h960-rw" alt="Framia"/></a>
+                                    <div class="app-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.photography" target="_blank" rel="noopener noreferrer">Framia: Camera Composition</a></div>
+                                </div>
+                            </td>
+                            <td>Photo framing, aspect ratio composition, and exhibition matting utility.</td>
+                            <td class="col-pricing"><span class="tag-badge tag-free">FREE</span></td>
+                            <td class="col-action"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.photography" target="_blank" rel="noopener noreferrer" class="btn-dl">GOOGLE PLAY ↗</a></td>
+                        </tr>
 
-            <!-- 10MB Browser -->
-            <a href="https://play.google.com/store/apps/details?id=com.ssolstice.browser" target="_blank"
-               style="transform: rotate(-1.8deg);"
-               class="glass-pill bg-[#fef3c7]/65 hover:bg-[#fef3c7]/90 text-amber-950 px-6 py-2.5 sm:px-8 sm:py-3 rounded-full inline-flex items-center gap-2.5 font-bold text-sm sm:text-base border border-amber-300/60 hover:border-amber-400 whitespace-nowrap">
-                <img src="browser.webp" alt="10MB Browser" class="w-5 h-5 sm:w-6 sm:h-6 rounded-md object-cover shadow-2xs shrink-0"/>
-                <span>10MB Browser</span>
-            </a>
+                        <!-- 14. AuraPro -->
+                        <tr data-category="camera" data-search="aurapro manual camera pro exposure com.s2olstice.aurapro" onclick="onRowClick(event, 'https://play.google.com/store/apps/details?id=com.s2olstice.aurapro')">
+                            <td>
+                                <div class="app-identity">
+                                    <a href="https://play.google.com/store/apps/details?id=com.s2olstice.aurapro" target="_blank" rel="noopener noreferrer"><img src="icon_auraraw.webp" alt="AuraPro"/></a>
+                                    <div class="app-name"><a href="https://play.google.com/store/apps/details?id=com.s2olstice.aurapro" target="_blank" rel="noopener noreferrer">AuraPro – Manual Camera</a></div>
+                                </div>
+                            </td>
+                            <td>Professional manual camera offering uncompressed exposure monitoring, histogram, and fine controls.</td>
+                            <td class="col-pricing"><span class="tag-badge tag-paid">₫258,000</span></td>
+                            <td class="col-action"><a href="https://play.google.com/store/apps/details?id=com.s2olstice.aurapro" target="_blank" rel="noopener noreferrer" class="btn-dl">GOOGLE PLAY ↗</a></td>
+                        </tr>
 
+                        <!-- 15. LAPhoto -->
+                        <tr data-category="camera" data-search="laphoto photo editor com.ssolstice.photoeditor" onclick="onRowClick(event, 'https://play.google.com/store/apps/details?id=com.ssolstice.photoeditor')">
+                            <td>
+                                <div class="app-identity">
+                                    <a href="https://play.google.com/store/apps/details?id=com.ssolstice.photoeditor" target="_blank" rel="noopener noreferrer"><img src="icon_la_photo.webp" alt="LAPhoto"/></a>
+                                    <div class="app-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.photoeditor" target="_blank" rel="noopener noreferrer">LAPhoto - Photo Editor</a></div>
+                                </div>
+                            </td>
+                            <td>Versatile mobile photo editor for quick cropping, color adjustments, and exports.</td>
+                            <td class="col-pricing"><span class="tag-badge tag-free">FREE</span></td>
+                            <td class="col-action"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.photoeditor" target="_blank" rel="noopener noreferrer" class="btn-dl">GOOGLE PLAY ↗</a></td>
+                        </tr>
+
+                        <!-- 16. Paperbook -->
+                        <tr data-category="reading" data-search="paperbook reader pdf epub com.s2.reader" onclick="onRowClick(event, 'https://play.google.com/store/apps/details?id=com.s2.reader')">
+                            <td>
+                                <div class="app-identity">
+                                    <a href="https://play.google.com/store/apps/details?id=com.s2.reader" target="_blank" rel="noopener noreferrer"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphaJfpYp8FTKy8NxJ9UsioDPN_FcuWEaeJUmSn00rJKI-vygNweAJoCOf9mA7SALQa-P_1uMUoG7EzvSMSNBpV_bQQYc4A=w480-h960-rw" alt="Paperbook"/></a>
+                                    <div class="app-name"><a href="https://play.google.com/store/apps/details?id=com.s2.reader" target="_blank" rel="noopener noreferrer">Paperbook: PDF &amp; EPUB Reader</a></div>
+                                </div>
+                            </td>
+                            <td>Minimalist PDF &amp; EPUB document reader for clean, distraction-free reading.</td>
+                            <td class="col-pricing"><span class="tag-badge tag-free">FREE</span></td>
+                            <td class="col-action"><a href="https://play.google.com/store/apps/details?id=com.s2.reader" target="_blank" rel="noopener noreferrer" class="btn-dl">GOOGLE PLAY ↗</a></td>
+                        </tr>
+
+                        <!-- 17. EverLog -->
+                        <tr data-category="field" data-search="everlog event timeline log time com.ssolstice.time" onclick="onRowClick(event, 'https://play.google.com/store/apps/details?id=com.ssolstice.time')">
+                            <td>
+                                <div class="app-identity">
+                                    <a href="https://play.google.com/store/apps/details?id=com.ssolstice.time" target="_blank" rel="noopener noreferrer"><img src="logo_everlog.webp" alt="EverLog"/></a>
+                                    <div class="app-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.time" target="_blank" rel="noopener noreferrer">EverLog – Event Timeline Log</a></div>
+                                </div>
+                            </td>
+                            <td>Event timeline tracker and personal milestone logging utility.</td>
+                            <td class="col-pricing"><span class="tag-badge tag-free">FREE</span></td>
+                            <td class="col-action"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.time" target="_blank" rel="noopener noreferrer" class="btn-dl">GOOGLE PLAY ↗</a></td>
+                        </tr>
+
+                        <!-- 18. IPTV+ Player -->
+                        <tr data-category="reading" data-search="iptv player live tv media com.ssolstice.iptv" onclick="onRowClick(event, 'https://play.google.com/store/apps/details?id=com.ssolstice.iptv')">
+                            <td>
+                                <div class="app-identity">
+                                    <a href="https://play.google.com/store/apps/details?id=com.ssolstice.iptv" target="_blank" rel="noopener noreferrer"><img src="logo_iptv.webp" alt="IPTV+ Player"/></a>
+                                    <div class="app-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.iptv" target="_blank" rel="noopener noreferrer">IPTV+ Player – Live TV</a></div>
+                                </div>
+                            </td>
+                            <td>Streamlined live TV and playlist player for Android media playback.</td>
+                            <td class="col-pricing"><span class="tag-badge tag-free">FREE</span></td>
+                            <td class="col-action"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.iptv" target="_blank" rel="noopener noreferrer" class="btn-dl">GOOGLE PLAY ↗</a></td>
+                        </tr>
+
+                        <!-- 19. Private Vault -->
+                        <tr data-category="utility" data-search="private vault hide photos security encryption com.ssolstice.vault" onclick="onRowClick(event, 'https://play.google.com/store/apps/details?id=com.ssolstice.vault')">
+                            <td>
+                                <div class="app-identity">
+                                    <a href="https://play.google.com/store/apps/details?id=com.ssolstice.vault" target="_blank" rel="noopener noreferrer"><img src="logo_private_vault.webp" alt="Private Vault"/></a>
+                                    <div class="app-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.vault" target="_blank" rel="noopener noreferrer">Private Vault – Hide Photos</a></div>
+                                </div>
+                            </td>
+                            <td>Secure encrypted photo &amp; document vault with PIN/Biometric lock.</td>
+                            <td class="col-pricing"><span class="tag-badge tag-free">FREE</span></td>
+                            <td class="col-action"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.vault" target="_blank" rel="noopener noreferrer" class="btn-dl">GOOGLE PLAY ↗</a></td>
+                        </tr>
+
+                        <!-- 20. 10MB Browser -->
+                        <tr data-category="utility" data-search="10mb browser fast clean light com.ssolstice.browser" onclick="onRowClick(event, 'https://play.google.com/store/apps/details?id=com.ssolstice.browser')">
+                            <td>
+                                <div class="app-identity">
+                                    <a href="https://play.google.com/store/apps/details?id=com.ssolstice.browser" target="_blank" rel="noopener noreferrer"><img src="browser.webp" alt="10MB Browser"/></a>
+                                    <div class="app-name"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.browser" target="_blank" rel="noopener noreferrer">10MB Browser – Fast &amp; Clean</a></div>
+                                </div>
+                            </td>
+                            <td>Lightweight ultra-fast Android web browser designed for low RAM devices.</td>
+                            <td class="col-pricing"><span class="tag-badge tag-free">FREE</span></td>
+                            <td class="col-action"><a href="https://play.google.com/store/apps/details?id=com.ssolstice.browser" target="_blank" rel="noopener noreferrer" class="btn-dl">GOOGLE PLAY ↗</a></td>
+                        </tr>
+
+                        <!-- 21. Fake GPS Location -->
+                        <tr data-category="utility" data-search="fake gps location mock gps.webp" onclick="onRowClick(event, 'https://play.google.com/store/apps/dev?id=4762229976399806756')">
+                            <td>
+                                <div class="app-identity">
+                                    <a href="https://play.google.com/store/apps/dev?id=4762229976399806756" target="_blank" rel="noopener noreferrer"><img src="gps.webp" alt="Fake GPS"/></a>
+                                    <div class="app-name"><a href="https://play.google.com/store/apps/dev?id=4762229976399806756" target="_blank" rel="noopener noreferrer">Fake GPS Location</a></div>
+                                </div>
+                            </td>
+                            <td>Location testing and GPS coordinate simulation tool for developers.</td>
+                            <td class="col-pricing"><span class="tag-badge tag-free">FREE</span></td>
+                            <td class="col-action"><a href="https://play.google.com/store/apps/dev?id=4762229976399806756" target="_blank" rel="noopener noreferrer" class="btn-dl">GOOGLE PLAY ↗</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </main>
         </div>
 
-    </main>
+        <!-- PORTAL FOOTER -->
+        <footer class="portal-footer">
+            <div>
+                © 2026 S²olstice Studio. All Rights Reserved. Hosted on GitHub Pages.
+            </div>
+            <nav>
+                <a href="about.html">About Studio</a> |
+                <a href="help.html">Help Center</a> |
+                <a href="terms.html">Terms of Service</a> |
+                <a href="privacy.html">Privacy Policy</a>
+            </nav>
+        </footer>
+    </div>
 
-    <!-- Footer -->
-    <footer class="w-full px-6 py-8 lg:px-16 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4">
-        <div>
-            © 2026 S²olstice Studio. All Rights Reserved.
-        </div>
-    </footer>
+    <!-- CLIENT-SIDE INTERACTIVE SEARCH & CATEGORY FILTER SCRIPT -->
+    <script>
+        let currentCat = 'all';
 
+        function filterDirectory() {
+            const query = document.getElementById('portal-search').value.toLowerCase().trim();
+            const rows = document.querySelectorAll('#directory-table tbody tr');
+            let visibleCount = 0;
+
+            rows.forEach(row => {
+                const cat = row.getAttribute('data-category');
+                const searchData = row.getAttribute('data-search').toLowerCase();
+
+                const matchesCat = (currentCat === 'all' || cat === currentCat);
+                const matchesQuery = (query === '' || searchData.includes(query));
+
+                if (matchesCat && matchesQuery) {
+                    row.style.display = '';
+                    visibleCount++;
+                } else {
+                    row.style.display = 'none';
+                }
+            });
+
+            document.getElementById('result-count').textContent = `Showing ${visibleCount} of ${rows.length} applications`;
+        }
+
+        function setCategory(cat, btnElement) {
+            currentCat = cat;
+
+            if (btnElement) {
+                document.querySelectorAll('.cat-tab-btn').forEach(b => b.classList.remove('active'));
+                btnElement.classList.add('active');
+            } else {
+                const targetBtn = Array.from(document.querySelectorAll('.cat-tab-btn')).find(b => b.id === `count-${cat}`);
+                if (targetBtn) {
+                    document.querySelectorAll('.cat-tab-btn').forEach(b => b.classList.remove('active'));
+                    targetBtn.classList.add('active');
+                }
+            }
+
+            filterDirectory();
+        }
+
+        function updateCategoryCounts() {
+            const rows = document.querySelectorAll('#directory-table tbody tr');
+            const counts = { all: rows.length, camera: 0, film: 0, field: 0, reading: 0, utility: 0 };
+            rows.forEach(r => {
+                const cat = r.getAttribute('data-category');
+                if (counts[cat] !== undefined) counts[cat]++;
+            });
+            document.getElementById('count-all').textContent = `All Software (${counts.all})`;
+            document.getElementById('count-camera').textContent = `Camera & Photography (${counts.camera})`;
+            document.getElementById('count-film').textContent = `Film & Retro (${counts.film})`;
+            document.getElementById('count-field').textContent = `Field & Survey (${counts.field})`;
+            document.getElementById('count-reading').textContent = `Reading & Media (${counts.reading})`;
+            document.getElementById('count-utility').textContent = `Utilities & Security (${counts.utility})`;
+        }
+
+        function onRowClick(event, url) {
+            if (event.target.tagName !== 'A' && !event.target.closest('a')) {
+                if (url.startsWith('http')) {
+                    window.open(url, '_blank');
+                } else {
+                    window.location.href = url;
+                }
+            }
+        }
+    </script>
 </body>
 </html>

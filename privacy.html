@@ -1,47 +1,13 @@
 <!DOCTYPE html>
-<html class="dark" lang="en">
+<html lang="en">
 <head>
     <meta charset="utf-8"/>
     <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-    <title>Privacy Policy | S²olstice Studio</title>
-    <meta name="description" content="Privacy Policy for S²olstice apps and services."/>
-
-    <link rel="icon" type="image/webp" href="icon_filroll.webp">
-    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
-
-    <script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: {
-                        "primary": "#d4af37",
-                        "background-light": "#0b0b0b",
-                        "background-dark": "#0f0f0f",
-                    },
-                    fontFamily: {
-                        "display": ["Space Grotesk", "sans-serif"]
-                    },
-                },
-            },
-        }
-    </script>
-    <style>
-        body { font-family: 'Space Grotesk', sans-serif; }
-        .glass-panel {
-            background: rgba(212, 175, 55, 0.04);
-            backdrop-filter: blur(12px);
-            border: 1px solid rgba(212, 175, 55, 0.1);
-        }
-        .prose h2 { color: #ffffff; font-weight: 700; font-size: 1.5rem; margin-top: 2.5rem; margin-bottom: 1rem; }
-        .prose h3 { color: #ffffff; font-weight: 600; font-size: 1.25rem; margin-top: 2rem; margin-bottom: 0.75rem; }
-        .prose p { color: #94a3b8; line-height: 1.8; margin-bottom: 1.25rem; }
-        .prose ul { list-style-type: disc; padding-left: 1.5rem; color: #94a3b8; margin-bottom: 1.25rem; }
-        .prose li { margin-bottom: 0.5rem; }
-        .prose strong { color: #ffffff; }
-    </style>
+    <meta name="description" content="Privacy Policy and data protection disclosures for S²olstice Studio applications and services."/>
+    <link rel="canonical" href="https://ssolstice.dev/privacy.html" />
+    <title>Privacy Policy — S²olstice Studio</title>
+    <link rel="icon" type="image/webp" href="icon_filroll.webp"/>
+    <link rel="stylesheet" href="assets/css/portal.css"/>
 
     <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-BVWXG7SHHD"></script>
@@ -52,164 +18,222 @@
         gtag('config', 'G-BVWXG7SHHD');
     </script>
 </head>
-<body class="bg-background-dark text-slate-100 overflow-x-hidden">
-    <div class="relative min-h-screen flex flex-col">
-        <!-- Navigation -->
-        <header class="fixed top-0 w-full z-50 bg-background-dark/80 backdrop-blur-md border-b border-primary/10 px-6 py-4 lg:px-20">
-            <div class="max-w-7xl mx-auto flex items-center justify-between">
-                <a href="index.html" class="flex items-center gap-3">
-                    <img src="icon_filroll.webp" alt="Logo" class="w-8 h-8 rounded-lg"/>
-                    <span class="text-2xl font-bold tracking-tight text-white">S²olstice</span>
-                </a>
-                <nav class="hidden md:flex gap-8 text-sm font-medium text-slate-400">
-                    <a href="about.html" class="hover:text-primary transition-colors">About</a>
-                    <a href="help.html" class="hover:text-primary transition-colors">Help</a>
-                    <a href="terms.html" class="hover:text-primary transition-colors">Terms</a>
-                    <a href="privacy.html" class="hover:text-primary transition-colors">Privacy</a>
-                </nav>
-                <a href="https://play.google.com/store/apps/dev?id=4762229976399806756" target="_blank"
-                   class="bg-primary text-background-dark font-bold px-5 py-2 rounded-lg text-sm hover:brightness-110 transition-all">
-                    Play Store
-                </a>
+<body>
+
+    <div class="portal-container">
+        <!-- STUDIO MASTHEAD HEADER -->
+        <header class="portal-header">
+            <div>
+                <a href="index.html" class="portal-brand">S²olstice <span>Studio</span></a>
+                <div class="portal-tagline">INDEPENDENT SOFTWARE DEVELOPER</div>
+            </div>
+            <div style="font-size: 11px; text-align: right;">
+                <a href="https://play.google.com/store/apps/dev?id=4762229976399806756" target="_blank" rel="noopener noreferrer" style="color: #ffcc00; font-weight: bold;">Developer Profile ↗</a>
             </div>
         </header>
 
-        <main class="flex-1 pt-32 pb-20 px-6 lg:px-20">
-            <div class="max-w-4xl mx-auto">
-                <header class="mb-12 border-b border-white/5 pb-8 text-center md:text-left">
-                    <h1 class="text-4xl md:text-6xl font-black mb-4 tracking-tighter">Privacy <span class="text-primary">Policy</span></h1>
-                    <p class="text-slate-500 font-mono text-sm uppercase tracking-widest">Last updated: January 2025</p>
-                </header>
-
-                <div class="glass-panel p-8 md:p-12 rounded-[2.5rem] prose prose-invert max-w-none">
-                    <p>
-                        S²olstice respects your privacy and is committed to protecting your
-                        personal information. This Privacy Policy explains how information is
-                        handled when you use our mobile applications and related services
-                        ("Services").
-                    </p>
-
-                    <p>
-                        By using our Services, you agree to the practices described in this
-                        Privacy Policy.
-                    </p>
-
-                    <h2>1. Information We Collect</h2>
-
-                    <h3>a. Personal Information</h3>
-                    <p>
-                        We do <strong>not</strong> require you to provide personal information such
-                        as your name, email address, phone number, or physical address in order to
-                        use our applications.
-                    </p>
-
-                    <h3>b. User Content</h3>
-                    <p>
-                        Our applications may allow you to create or store photos, videos, notes,
-                        or other content on your device ("User Content").
-                    </p>
-                    <p>
-                        User Content remains on your device unless you explicitly choose to share,
-                        export, or back up this content using third-party services.
-                    </p>
-                    <p>
-                        S²olstice does <strong>not</strong> access, upload, or store your personal
-                        photos, videos, or notes on our servers.
-                    </p>
-
-                    <h3>c. Automatically Collected Information</h3>
-                    <p>
-                        We may collect limited, non-personal information automatically, including:
-                    </p>
-                    <ul>
-                        <li>Application version</li>
-                        <li>Device model and operating system</li>
-                        <li>Crash reports and performance diagnostics</li>
-                    </ul>
-                    <p>
-                        This information is collected solely to improve app stability, performance,
-                        and reliability.
-                    </p>
-
-                    <h2>2. How We Use Information</h2>
-                    <p>
-                        Information collected is used only for providing core app functionality,
-                        fixing bugs, and identifying crashes. We do <strong>not</strong> use your information
-                        for advertising, tracking, or profiling purposes.
-                    </p>
-
-                    <h2>3. Third-Party Services</h2>
-                    <p>
-                        Our applications may integrate third-party services like <strong>Google Play Services</strong>,
-                        <strong>Google Play Billing</strong>, and <strong>Firebase</strong>.
-                        These services may collect information in accordance with their own privacy policies.
-                        S²olstice does not control and is not responsible for the data practices of third-party services.
-                    </p>
-
-                    <h2>4. Data Sharing & Security</h2>
-                    <p>
-                        We do <strong>not</strong> sell, rent, or share your personal information.
-                        We take reasonable measures to protect information against unauthorized access,
-                        but no method of transmission or electronic storage is completely secure.
-                    </p>
-
-                    <h2>5. Children’s Privacy</h2>
-                    <p>
-                        Our Services are not intended for children under the age of 13. We do not knowingly collect personal information from children.
-                    </p>
-
-                    <h2>6. Contact Information</h2>
-                    <p>
-                        If you have any questions or concerns about this Privacy Policy, please
-                        contact:
-                        <br/>
-                        <strong class="text-white">Email:</strong> <a href="mailto:ssolstice216@gmail.com" class="text-primary hover:underline">ssolstice216@gmail.com</a>
-                    </p>
-                </div>
+        <!-- BREADCRUMB / FILTER BAR -->
+        <div class="portal-filter-bar">
+            <div style="font-size: 11px;">
+                <a href="index.html">Home</a> &raquo; <strong>Privacy Policy</strong>
             </div>
-        </main>
+            <div class="cat-tabs-row">
+                <a href="index.html" class="cat-tab-btn">Software Directory</a>
+                <a href="about.html" class="cat-tab-btn">About Studio</a>
+                <a href="help.html" class="cat-tab-btn">Help Center</a>
+                <a href="terms.html" class="cat-tab-btn">Terms</a>
+                <a href="privacy.html" class="cat-tab-btn active">Privacy</a>
+            </div>
+        </div>
 
-        <!-- Footer -->
-        <footer class="border-t border-primary/10 px-6 py-20 lg:px-20 bg-background-dark">
-            <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
-                <div class="md:col-span-2">
-                    <div class="flex items-center gap-3 text-primary mb-8">
-                        <img src="icon_filroll.webp" alt="Logo" class="w-10 h-10 rounded-lg"/>
-                        <span class="text-3xl font-bold tracking-tighter text-white">S²olstice</span>
+        <!-- PORTAL GRID (SIDEBAR + CONTENT) -->
+        <div class="portal-grid">
+            <!-- SIDEBAR -->
+            <aside class="portal-sidebar">
+                <div class="sidebar-box">
+                    <div class="sidebar-box-head">Privacy Sections</div>
+                    <div class="sidebar-box-body">
+                        <ul class="cat-list">
+                            <li><a href="#p-collect">1. Information We Collect</a></li>
+                            <li><a href="#p-use">2. How We Use Information</a></li>
+                            <li><a href="#p-third">3. Third-Party Services</a></li>
+                            <li><a href="#p-security">4. Data Sharing &amp; Security</a></li>
+                            <li><a href="#p-apps">5. Application Privacy Directory</a></li>
+                            <li><a href="#p-contact">6. Contact Information</a></li>
+                        </ul>
                     </div>
-                    <p class="text-slate-400 max-w-sm leading-relaxed">
-                        Independent software studio dedicated to building high-quality Android
-                        experiences with a focus on design and professional utility.
+                </div>
+
+                <div class="sidebar-box">
+                    <div class="sidebar-box-head">Privacy Meta</div>
+                    <div class="sidebar-box-body" style="font-size: 10px; color: #444;">
+                        <strong>Entity:</strong> S²olstice Studio<br/>
+                        <strong>Effective:</strong> March 2026<br/>
+                        <strong>Cloud Storage:</strong> 0% (Local On-Device)
+                    </div>
+                </div>
+
+                <div class="sidebar-box">
+                    <div class="sidebar-box-head">Studio Badges</div>
+                    <div class="sidebar-box-body">
+                        <div class="web-badge-container">
+                            <div class="web-badge badge-indie">INDIE STUDIO</div>
+                            <div class="web-badge badge-vietnam">MADE IN VN 🇻🇳</div>
+                            <div class="web-badge badge-android">ANDROID READY</div>
+                            <div class="web-badge badge-handmade">HANDMADE WEB</div>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- MAIN CONTENT -->
+            <main class="portal-main">
+                <div class="section-title-bar" style="margin-top: 0;">
+                    <span>PRIVACY POLICY</span>
+                    <span style="font-weight: normal; font-size: 11px; color: #555;">Effective Date: March 2026</span>
+                </div>
+
+                <div style="background: #ffffff; border: 1px solid var(--portal-border); padding: 16px; font-size: 12px; line-height: 1.6; margin-bottom: 16px;">
+                    <p style="margin-bottom: 12px;">
+                        S²olstice respects your privacy and is committed to protecting your personal information. This Privacy Policy explains how information is handled when you use our mobile applications and related services ("Services").
+                    </p>
+                    <p style="margin-bottom: 16px;">
+                        By using our Services, you agree to the practices described in this Privacy Policy.
+                    </p>
+
+                    <h3 id="p-collect" style="font-size: 14px; color: var(--portal-header-blue); border-bottom: 1px solid #e8e8e0; padding-bottom: 4px; margin-top: 18px; margin-bottom: 8px;">
+                        1. Information We Collect
+                    </h3>
+                    <h4 style="font-size: 12px; margin-top: 10px; margin-bottom: 4px;">a. Personal Information</h4>
+                    <p style="margin-bottom: 8px;">
+                        We do <strong>not</strong> require you to provide personal information such as your name, email address, phone number, or physical address in order to use our applications.
+                    </p>
+                    <h4 style="font-size: 12px; margin-top: 10px; margin-bottom: 4px;">b. User Content</h4>
+                    <p style="margin-bottom: 8px;">
+                        Our applications may allow you to create or store photos, videos, notes, or other content on your device ("User Content"). User Content remains on your device unless you explicitly choose to share, export, or back up this content using third-party services. S²olstice does <strong>not</strong> access, upload, or store your personal photos, videos, or notes on our servers.
+                    </p>
+                    <h4 style="font-size: 12px; margin-top: 10px; margin-bottom: 4px;">c. Automatically Collected Information</h4>
+                    <p style="margin-bottom: 8px;">
+                        We may collect limited, non-personal information automatically, including application version, device model, operating system, and crash diagnostics solely to improve stability and performance.
+                    </p>
+
+                    <h3 id="p-use" style="font-size: 14px; color: var(--portal-header-blue); border-bottom: 1px solid #e8e8e0; padding-bottom: 4px; margin-top: 18px; margin-bottom: 8px;">
+                        2. How We Use Information
+                    </h3>
+                    <p style="margin-bottom: 14px;">
+                        Information collected is used only for providing core app functionality, fixing bugs, and identifying crashes. We do <strong>not</strong> use your information for advertising, tracking, or profiling purposes.
+                    </p>
+
+                    <h3 id="p-third" style="font-size: 14px; color: var(--portal-header-blue); border-bottom: 1px solid #e8e8e0; padding-bottom: 4px; margin-top: 18px; margin-bottom: 8px;">
+                        3. Third-Party Services
+                    </h3>
+                    <p style="margin-bottom: 14px;">
+                        Our applications may integrate third-party services like <strong>Google Play Services</strong>, <strong>Google Play Billing</strong>, and <strong>Firebase</strong>. These services may collect information in accordance with their own privacy policies. S²olstice does not control and is not responsible for the data practices of third-party services.
+                    </p>
+
+                    <h3 id="p-security" style="font-size: 14px; color: var(--portal-header-blue); border-bottom: 1px solid #e8e8e0; padding-bottom: 4px; margin-top: 18px; margin-bottom: 8px;">
+                        4. Data Sharing &amp; Security
+                    </h3>
+                    <p style="margin-bottom: 14px;">
+                        We do <strong>not</strong> sell, rent, or share your personal information. We take reasonable measures to protect information against unauthorized access, but no method of transmission or electronic storage is completely secure.
+                    </p>
+
+                    <h3 id="p-contact" style="font-size: 14px; color: var(--portal-header-blue); border-bottom: 1px solid #e8e8e0; padding-bottom: 4px; margin-top: 18px; margin-bottom: 8px;">
+                        6. Contact Information
+                    </h3>
+                    <p style="margin-bottom: 14px;">
+                        If you have any questions or concerns about this Privacy Policy, please contact us at:
+                        <br/>
+                        <strong>Email:</strong> <a href="mailto:ssolstice216@gmail.com">ssolstice216@gmail.com</a>
                     </p>
                 </div>
-                <div>
-                    <h4 class="text-white font-bold mb-6">Explore</h4>
-                    <ul class="space-y-4 text-sm text-slate-500">
-                        <li><a href="about.html" class="hover:text-primary transition-colors">About
-                            Studio</a></li>
-                        <li><a href="help.html" class="hover:text-primary transition-colors">Help
-                            Center</a></li>
-                    </ul>
+
+                <!-- APPLICATION PRIVACY POLICY DIRECTORY TABLE -->
+                <div class="section-title-bar" id="p-apps">
+                    <span>APPLICATION-SPECIFIC PRIVACY POLICIES</span>
+                    <span style="font-weight: normal; font-size: 11px; color: #555;">App Policy Index</span>
                 </div>
-                <div>
-                    <h4 class="text-white font-bold mb-6">Contact</h4>
-                    <ul class="space-y-4 text-sm text-slate-500">
-                        <li><a href="mailto:ssolstice216@gmail.com"
-                               class="hover:text-primary transition-colors">Email Support</a></li>
-                        <li><a href="https://web.telegram.org/k/#@S2olstice" target="_blank"
-                               class="hover:text-primary transition-colors">Telegram</a></li>
-                        <li><a href="https://www.linkedin.com/company/ssolstice/" target="_blank"
-                               class="hover:text-primary transition-colors">LinkedIn</a></li>
-                    </ul>
-                </div>
+
+                <table class="directory-table">
+                    <thead>
+                        <tr>
+                            <th style="width: 35%;">Application</th>
+                            <th style="width: 35%;">Package Name</th>
+                            <th style="width: 30%;">Privacy Policy Document</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Instant.now: Instant Camera</strong></td>
+                            <td><code>com.s2.instant.camera</code></td>
+                            <td><a href="instant-cam-privacy.html">Instant Cam Privacy Policy ↗</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>WTFC: RAW &amp; Manual Camera</strong></td>
+                            <td><code>com.s2.camera</code></td>
+                            <td><a href="camera-privacy.html">Camera Privacy Policy ↗</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>PixelPocket: Pixel Camera</strong></td>
+                            <td><code>com.s2.pixelpocket</code></td>
+                            <td><a href="camera-privacy.html">Camera Privacy Policy ↗</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>FILROLL: Vintage Film Camera</strong></td>
+                            <td><code>com.ssolstice.camera</code></td>
+                            <td><a href="camera-privacy.html">Camera Privacy Policy ↗</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Manual 2 - Pro Manual Camera</strong></td>
+                            <td><code>com.ssolstice.camera.manual</code></td>
+                            <td><a href="camera-privacy.html">Camera Privacy Policy ↗</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>AuraRAW / AuraPro Camera</strong></td>
+                            <td><code>com.s2olstice.auraraw.camera</code></td>
+                            <td><a href="camera-privacy.html">Camera Privacy Policy ↗</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>LAPhoto - Photo Editor</strong></td>
+                            <td><code>com.ssolstice.photoeditor</code></td>
+                            <td><a href="laphoto-privacy.html">LAPhoto Privacy Policy ↗</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>10MB Browser – Fast &amp; Clean</strong></td>
+                            <td><code>com.ssolstice.browser</code></td>
+                            <td><a href="browser-privacy.html">Browser Privacy Policy ↗</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>noteIt Notes</strong></td>
+                            <td><code>com.ssolstice.noteit</code></td>
+                            <td><a href="noteit-privacy-policy.html">noteIt Privacy Policy ↗</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Fake GPS Location</strong></td>
+                            <td><code>com.ssolstice.fakegps</code></td>
+                            <td><a href="fake-gps-privacy-policy.html">Fake GPS Privacy Policy ↗</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Happy Blocks</strong></td>
+                            <td><code>com.ssolstice.happyblocks</code></td>
+                            <td><a href="happyblocks.html">Happy Blocks Privacy Policy ↗</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </main>
+        </div>
+
+        <!-- PORTAL FOOTER -->
+        <footer class="portal-footer">
+            <div>
+                © 2026 S²olstice Studio. All Rights Reserved. Hosted on GitHub Pages.
             </div>
-            <div class="max-w-7xl mx-auto mt-20 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-600">
-                <p>© 2026 S²olstice Studio. All Rights Reserved.</p>
-                <div class="flex gap-6">
-                    <a href="terms.html" class="hover:text-white">Terms</a>
-                    <a href="privacy.html" class="hover:text-white">Privacy</a>
-                </div>
-            </div>
+            <nav>
+                <a href="about.html">About Studio</a> |
+                <a href="help.html">Help Center</a> |
+                <a href="terms.html">Terms of Service</a> |
+                <a href="privacy.html">Privacy Policy</a>
+            </nav>
         </footer>
     </div>
 </body>

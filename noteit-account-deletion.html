@@ -1,189 +1,160 @@
 <!DOCTYPE html>
-<html class="dark" lang="en">
+<html lang="en">
 <head>
     <meta charset="utf-8"/>
     <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-    <title>Account & Data Deletion | noteIt</title>
+    <title>Account &amp; Data Deletion | noteIt Notes</title>
+    <meta name="description" content="Account and data deletion instructions for noteIt Notes users."/>
+    <link rel="canonical" href="https://ssolstice.dev/noteit-account-deletion.html" />
+    <link rel="icon" type="image/webp" href="note.webp"/>
+    <link rel="stylesheet" href="assets/css/portal.css"/>
 
-    <link rel="icon" type="image/webp" href="note.webp">
-    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
-
-    <script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: {
-                        "primary": "#d4af37",
-                        "background-light": "#0b0b0b",
-                        "background-dark": "#0f0f0f",
-                    },
-                    fontFamily: {
-                        "display": ["Space Grotesk", "sans-serif"]
-                    },
-                },
-            },
-        }
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-BVWXG7SHHD"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-BVWXG7SHHD');
     </script>
-    <style>
-        body { font-family: 'Space Grotesk', sans-serif; }
-        .glass-panel {
-            background: rgba(212, 175, 55, 0.04);
-            backdrop-filter: blur(12px);
-            border: 1px solid rgba(212, 175, 55, 0.1);
-        }
-        .prose h2 { color: #ffffff; font-weight: 700; font-size: 1.5rem; margin-top: 2.5rem; margin-bottom: 1rem; }
-        .prose h3 { color: #ffffff; font-weight: 600; font-size: 1.25rem; margin-top: 2rem; margin-bottom: 0.75rem; }
-        .prose p { color: #94a3b8; line-height: 1.8; margin-bottom: 1.25rem; }
-        .prose ul { list-style-type: disc; padding-left: 1.5rem; color: #94a3b8; margin-bottom: 1.25rem; }
-        .prose li { margin-bottom: 0.5rem; }
-        .prose table { width: 100%; border-collapse: collapse; margin-top: 1.5rem; color: #94a3b8; }
-        .prose th { text-align: left; border-bottom: 1px solid rgba(212, 175, 55, 0.2); padding: 1rem; color: #ffffff; }
-        .prose td { padding: 1rem; border-bottom: 1px solid rgba(255, 255, 255, 0.05); }
-    </style>
 </head>
-<body class="bg-background-dark text-slate-100 overflow-x-hidden">
-    <div class="relative min-h-screen flex flex-col">
-        <!-- Navigation -->
-        <header class="fixed top-0 w-full z-50 bg-background-dark/80 backdrop-blur-md border-b border-primary/10 px-6 py-4 lg:px-20">
-            <div class="max-w-7xl mx-auto flex items-center justify-between">
-                <a href="index.html" class="flex items-center gap-3">
-                    <img src="icon_filroll.webp" alt="Logo" class="w-8 h-8 rounded-lg"/>
-                    <span class="text-2xl font-bold tracking-tight text-white">S²olstice</span>
-                </a>
-                <nav class="hidden md:flex gap-8 text-sm font-medium text-slate-400">
-                    <a href="about.html" class="hover:text-primary transition-colors">About</a>
-                    <a href="help.html" class="hover:text-primary transition-colors">Help</a>
-                    <a href="terms.html" class="hover:text-primary transition-colors">Terms</a>
-                    <a href="privacy.html" class="hover:text-primary transition-colors">Privacy</a>
-                </nav>
-                <a href="https://play.google.com/store/apps/dev?id=4762229976399806756" target="_blank"
-                   class="bg-primary text-background-dark font-bold px-5 py-2 rounded-lg text-sm hover:brightness-110 transition-all">
-                    Play Store
-                </a>
+<body>
+
+    <div class="portal-container">
+        <!-- STUDIO MASTHEAD HEADER -->
+        <header class="portal-header">
+            <div>
+                <a href="index.html" class="portal-brand">S²olstice <span>Studio</span></a>
+                <div class="portal-tagline">INDEPENDENT SOFTWARE DEVELOPER</div>
+            </div>
+            <div style="font-size: 11px; text-align: right;">
+                <a href="https://play.google.com/store/apps/dev?id=4762229976399806756" target="_blank" rel="noopener noreferrer" style="color: #ffcc00; font-weight: bold;">Developer Profile ↗</a>
             </div>
         </header>
 
-        <main class="flex-1 pt-32 pb-20 px-6 lg:px-20">
-            <div class="max-w-4xl mx-auto">
-                <header class="mb-12 border-b border-white/5 pb-8 text-center md:text-left">
-                    <h1 class="text-4xl md:text-6xl font-black mb-4 tracking-tighter">Account <span class="text-primary">Deletion</span></h1>
-                    <p class="text-slate-500 font-mono text-sm uppercase tracking-widest">Last updated: December 2025</p>
-                </header>
+        <!-- BREADCRUMB / FILTER BAR -->
+        <div class="portal-filter-bar">
+            <div style="font-size: 11px;">
+                <a href="index.html">Home</a> &raquo; <a href="privacy.html">Privacy</a> &raquo; <strong>noteIt Account Deletion</strong>
+            </div>
+            <div class="cat-tabs-row">
+                <a href="index.html" class="cat-tab-btn">Software Directory</a>
+                <a href="about.html" class="cat-tab-btn">About Studio</a>
+                <a href="help.html" class="cat-tab-btn">Help Center</a>
+                <a href="terms.html" class="cat-tab-btn">Terms</a>
+                <a href="privacy.html" class="cat-tab-btn active">Privacy</a>
+            </div>
+        </div>
 
-                <div class="glass-panel p-8 md:p-12 rounded-[2.5rem] prose prose-invert max-w-none">
-                    <p class="text-lg">
-                        This page explains how users of <strong>noteIt</strong> can request permanent deletion of their account and
-                        associated personal data.
+        <!-- PORTAL GRID (SIDEBAR + CONTENT) -->
+        <div class="portal-grid">
+            <!-- SIDEBAR -->
+            <aside class="portal-sidebar">
+                <div class="sidebar-box">
+                    <div class="sidebar-box-head">App Meta</div>
+                    <div class="sidebar-box-body" style="font-size: 10px; color: #444;">
+                        <strong>App Title:</strong> noteIt Notes<br/>
+                        <strong>Package:</strong> com.ssolstice.noteit<br/>
+                        <strong>Policy:</strong> <a href="noteit-privacy-policy.html">Privacy Policy ↗</a>
+                    </div>
+                </div>
+
+                <div class="sidebar-box">
+                    <div class="sidebar-box-head">Studio Badges</div>
+                    <div class="sidebar-box-body">
+                        <div class="web-badge-container">
+                            <div class="web-badge badge-indie">INDIE STUDIO</div>
+                            <div class="web-badge badge-vietnam">MADE IN VN 🇻🇳</div>
+                            <div class="web-badge badge-android">ANDROID READY</div>
+                            <div class="web-badge badge-handmade">HANDMADE WEB</div>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- MAIN CONTENT -->
+            <main class="portal-main">
+                <div class="section-title-bar" style="margin-top: 0;">
+                    <span>ACCOUNT &amp; DATA DELETION PORTAL — NOTEIT NOTES</span>
+                    <span style="font-weight: normal; font-size: 11px; color: #555;">Google Play Policy Compliant</span>
+                </div>
+
+                <div style="background: #ffffff; border: 1px solid var(--portal-border); padding: 16px; font-size: 12px; line-height: 1.6;">
+                    <p style="margin-bottom: 12px;">
+                        This page explains how users of <strong>noteIt Notes</strong> can request permanent deletion of their account and associated personal data.
                     </p>
 
-                    <h2>How to request deletion</h2>
+                    <h3 style="font-size: 14px; color: var(--portal-header-blue); border-bottom: 1px solid #e8e8e0; padding-bottom: 4px; margin-top: 18px; margin-bottom: 8px;">
+                        How to Request Deletion
+                    </h3>
 
-                    <h3>1. Email Request (Recommended)</h3>
-                    <div class="bg-primary/5 border border-primary/20 p-6 rounded-2xl mb-8">
-                        <p class="mb-4">Send an email to our team at:</p>
-                        <a href="mailto:ssolstice216@gmail.com?subject=Account%20Deletion%20Request%20-%20noteIt" class="bg-primary text-background-dark font-black px-6 py-3 rounded-xl inline-flex items-center gap-2 hover:scale-105 transition-transform mb-4">
-                            <span class="material-symbols-outlined">mail</span>
-                            Request account deletion
-                        </a>
-                        <p class="text-sm opacity-60">Please include your registered email address and a short confirmation of your request.</p>
+                    <div style="background: #fcfbf7; border-left: 4px solid var(--portal-header-blue); padding: 10px 14px; margin-bottom: 14px;">
+                        <strong style="color: var(--portal-header-blue);">1. Email Request (Recommended)</strong>
+                        <p style="margin-top: 4px; margin-bottom: 6px;">Send an email request to our support team:</p>
+                        <a href="mailto:ssolstice216@gmail.com?subject=Account%20Deletion%20Request%20-%20noteIt" class="btn-dl" style="padding: 6px 14px;">EMAIL DELETION REQUEST ↗</a>
+                        <p style="font-size: 10px; color: #666; margin-top: 6px;">Please include your registered email address and confirmation of your request.</p>
                     </div>
 
-                    <h3>2. In-App Request</h3>
-                    <p>
-                        Go to <strong>Settings → Account → Delete account</strong> inside the app and follow the on-screen steps.
+                    <p style="margin-bottom: 14px;">
+                        <strong>2. In-App Request:</strong> Go to <strong>Settings &rarr; Account &rarr; Delete Account</strong> inside the app and follow the on-screen steps.
                     </p>
 
-                    <h2>What we delete</h2>
-                    <table>
+                    <h3 style="font-size: 14px; color: var(--portal-header-blue); border-bottom: 1px solid #e8e8e0; padding-bottom: 4px; margin-top: 18px; margin-bottom: 8px;">
+                        Data Retention &amp; Timelines
+                    </h3>
+                    <table class="directory-table" style="margin-top: 8px; margin-bottom: 14px;">
                         <thead>
                             <tr>
-                                <th>Data category</th>
-                                <th>Removed?</th>
-                                <th>Retention</th>
+                                <th>Data Category</th>
+                                <th>Status</th>
+                                <th>Retention Period</th>
                             </tr>
                         </thead>
                         <tbody>
                             <tr>
-                                <td>Account profile</td>
-                                <td>Yes</td>
+                                <td>Account Profile</td>
+                                <td>Deleted</td>
                                 <td>Immediately</td>
                             </tr>
                             <tr>
-                                <td>User notes & content</td>
-                                <td>Yes</td>
+                                <td>User Notes &amp; Content</td>
+                                <td>Deleted</td>
                                 <td>Permanently (up to 30 days in backups)</td>
                             </tr>
                             <tr>
-                                <td>Uploaded media</td>
-                                <td>Yes</td>
+                                <td>Uploaded Media</td>
+                                <td>Deleted</td>
                                 <td>Deleted from active storage</td>
                             </tr>
                             <tr>
-                                <td>Purchase records</td>
-                                <td>Partially</td>
+                                <td>Purchase Records</td>
+                                <td>Partially Retained</td>
                                 <td>Retained for legal/tax compliance</td>
                             </tr>
                         </tbody>
                     </table>
 
-                    <h2>Verification & Timelines</h2>
+                    <p style="margin-bottom: 8px;">
+                        We acknowledge all requests within <strong>3 business days</strong> and complete deletion within <strong>7 business days</strong>.
+                    </p>
                     <p>
-                        We will acknowledge your request within <strong>3 business days</strong> and aim to complete the deletion within <strong>7 business days</strong> after verifying your identity.
+                        Contact us at: <a href="mailto:ssolstice216@gmail.com">ssolstice216@gmail.com</a>
                     </p>
+                </div>
+            </main>
+        </div>
 
-                    <h2>Contact</h2>
-                    <p>
-                        If you have questions about deletion or believe your data was not
-                        removed properly, contact our support team at <a href="mailto:ssolstice216@gmail.com" class="text-primary hover:underline">ssolstice216@gmail.com</a>.
-                    </p>
-                </div>
+        <!-- PORTAL FOOTER -->
+        <footer class="portal-footer">
+            <div>
+                © 2026 S²olstice Studio. All Rights Reserved. Hosted on GitHub Pages.
             </div>
-        </main>
-
-        <!-- Footer -->
-        <footer class="border-t border-primary/10 px-6 py-20 lg:px-20 bg-background-dark">
-            <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 text-left">
-                <div class="md:col-span-2">
-                    <div class="flex items-center gap-3 text-primary mb-8">
-                        <img src="icon_filroll.webp" alt="Logo" class="w-10 h-10 rounded-lg"/>
-                        <span class="text-3xl font-bold tracking-tighter text-white">S²olstice</span>
-                    </div>
-                    <p class="text-slate-400 max-w-sm leading-relaxed">
-                        Independent software studio dedicated to building high-quality Android
-                        experiences with a focus on design and professional utility.
-                    </p>
-                </div>
-                <div>
-                    <h4 class="text-white font-bold mb-6">Explore</h4>
-                    <ul class="space-y-4 text-sm text-slate-500">
-                        <li><a href="about.html" class="hover:text-primary transition-colors">About
-                            Studio</a></li>
-                        <li><a href="help.html" class="hover:text-primary transition-colors">Help
-                            Center</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h4 class="text-white font-bold mb-6">Contact</h4>
-                    <ul class="space-y-4 text-sm text-slate-500">
-                        <li><a href="mailto:ssolstice216@gmail.com"
-                               class="hover:text-primary transition-colors">Email Support</a></li>
-                        <li><a href="https://web.telegram.org/k/#@S2olstice" target="_blank"
-                               class="hover:text-primary transition-colors">Telegram</a></li>
-                        <li><a href="https://www.linkedin.com/company/ssolstice/" target="_blank"
-                               class="hover:text-primary transition-colors">LinkedIn</a></li>
-                    </ul>
-                </div>
-            </div>
-            <div class="max-w-7xl mx-auto mt-20 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-600">
-                <p>© 2026 S²olstice Studio. All Rights Reserved.</p>
-                <div class="flex gap-6 text-sm">
-                    <a href="terms.html" class="hover:text-white">Terms</a>
-                    <a href="privacy.html" class="hover:text-white">Privacy</a>
-                </div>
-            </div>
+            <nav>
+                <a href="about.html">About Studio</a> |
+                <a href="help.html">Help Center</a> |
+                <a href="terms.html">Terms of Service</a> |
+                <a href="privacy.html">Privacy Policy</a>
+            </nav>
         </footer>
     </div>
 </body>

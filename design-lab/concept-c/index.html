@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>S²olstice OS v98 — Desktop Concept</title>
+    <style>
+        :root {
+            --win-bg: #008080;
+            --win-gray: #c0c0c0;
+            --win-border-light: #ffffff;
+            --win-border-dark: #808080;
+            --win-border-darkest: #000000;
+            --win-blue: #000080;
+            --font-win: "MS Sans Serif", Tahoma, Arial, sans-serif;
+        }
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            background-color: var(--win-bg);
+            color: #000000;
+            font-family: var(--font-win);
+            font-size: 11px;
+            min-height: 100vh;
+            overflow: hidden;
+            user-select: none;
+        }
+        .nav-lab-bar {
+            background: #222;
+            color: #fff;
+            padding: 6px 16px;
+            font-family: monospace;
+            font-size: 11px;
+            display: flex;
+            justify-content: space-between;
+            position: relative;
+            z-index: 9999;
+        }
+        .nav-lab-bar a { color: #88ccff; }
+
+        /* DESKTOP CANVAS */
+        .desktop {
+            position: absolute;
+            top: 28px;
+            left: 0;
+            right: 0;
+            bottom: 36px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            flex-wrap: wrap;
+            align-content: flex-start;
+            gap: 20px;
+        }
+
+        /* DESKTOP ICON */
+        .desktop-icon {
+            width: 76px;
+            text-align: center;
+            cursor: pointer;
+            color: #ffffff;
+            text-shadow: 1px 1px 1px #000;
+        }
+        .desktop-icon img {
+            width: 40px;
+            height: 40px;
+            display: block;
+            margin: 0 auto 4px;
+            border-radius: 6px;
+            border: 1px solid rgba(255,255,255,0.4);
+            box-shadow: 2px 2px 4px rgba(0,0,0,0.4);
+        }
+        .desktop-icon:hover span, .desktop-icon.active span {
+            background: #000080;
+            color: #fff;
+        }
+
+        /* WINDOW STYLING */
+        .win-window {
+            position: absolute;
+            top: 60px;
+            left: 240px;
+            width: min(640px, calc(100vw - 40px));
+            background: var(--win-gray);
+            border: 2px solid;
+            border-color: var(--win-border-light) var(--win-border-darkest) var(--win-border-darkest) var(--win-border-light);
+            box-shadow: 3px 3px 10px rgba(0,0,0,0.5);
+            z-index: 100;
+        }
+        .win-titlebar {
+            background: linear-gradient(to right, #000080 0%, #1084d0 100%);
+            color: #ffffff;
+            padding: 3px 6px;
+            font-weight: bold;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .win-controls button {
+            width: 16px;
+            height: 14px;
+            font-size: 9px;
+            font-weight: bold;
+            background: var(--win-gray);
+            border: 1px solid;
+            border-color: var(--win-border-light) var(--win-border-darkest) var(--win-border-darkest) var(--win-border-light);
+            cursor: pointer;
+            line-height: 1;
+        }
+        .win-body {
+            padding: 16px;
+            background: #ffffff;
+            border: 1px solid var(--win-border-dark);
+            margin: 4px;
+            max-height: 480px;
+            overflow-y: auto;
+        }
+
+        /* TASKBAR */
+        .taskbar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 36px;
+            background: var(--win-gray);
+            border-top: 2px solid var(--win-border-light);
+            display: flex;
+            align-items: center;
+            padding: 2px 4px;
+            gap: 6px;
+            z-index: 9000;
+        }
+        .start-btn {
+            background: var(--win-gray);
+            border: 2px solid;
+            border-color: var(--win-border-light) var(--win-border-darkest) var(--win-border-darkest) var(--win-border-light);
+            padding: 3px 10px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            cursor: pointer;
+        }
+        .taskbar-item {
+            background: var(--win-gray);
+            border: 2px solid;
+            border-color: var(--win-border-darkest) var(--win-border-light) var(--win-border-light) var(--win-border-darkest);
+            padding: 3px 10px;
+            font-weight: bold;
+        }
+
+        @media (max-width: 768px) {
+            body { overflow: auto; }
+            .desktop { position: relative; top: 0; height: auto; flex-direction: row; }
+            .win-window { position: relative; top: 0; left: 0; width: 100%; margin: 10px 0; }
+        }
+    </style>
+</head>
+<body>
+    <div class="nav-lab-bar">
+        <span>CONCEPT C: S²olstice OS v98 (Windows 98/XP Virtual Desktop)</span>
+        <a href="../index.html">← Return to Design Lab</a>
+    </div>
+
+    <div class="desktop">
+        <div class="desktop-icon" onclick="openApp('wtfc')">
+            <img src="../../wtfc_icon.svg" alt="WTFC"/>
+            <span>WTFC.exe</span>
+        </div>
+        <div class="desktop-icon" onclick="openApp('pixel')">
+            <img src="https://play-lh.googleusercontent.com/pcsb/AEecphZpb1jsnUQWWo66vWP_IFroWSorvJAUGXNcYCVX3TsFcW6-LO7u5CSZHCniAkOxCZ0kUcDQQAkhKNhhkCcV4DwQmlenGg=w480-h960-rw" alt="PixelPocket"/>
+            <span>PixelPocket</span>
+        </div>
+        <div class="desktop-icon" onclick="openApp('instant')">
+            <img src="https://play-lh.googleusercontent.com/LMtMsKwEKr9iBM3VcQV3z9u32646WOKs1owc0IBrcNEckVLWybFpX0Hg2VEviJ2FV1gB4LVxWEFwZvj1Z3GYWb8=w480-h960-rw" alt="Instant"/>
+            <span>Instant.now</span>
+        </div>
+        <div class="desktop-icon" onclick="openApp('fieldly')">
+            <img src="../../fiedly_app_logo.png" alt="Fieldly"/>
+            <span>Fieldly.exe</span>
+        </div>
+        <div class="desktop-icon" onclick="openApp('paperbook')">
+            <img src="https://play-lh.googleusercontent.com/pcsb/AEecphaJfpYp8FTKy8NxJ9UsioDPN_FcuWEaeJUmSn00rJKI-vygNweAJoCOf9mA7SALQa-P_1uMUoG7EzvSMSNBpV_bQQYc4A=w480-h960-rw" alt="Paperbook"/>
+            <span>Paperbook</span>
+        </div>
+        <div class="desktop-icon" onclick="openApp('inkdot')">
+            <img src="https://play-lh.googleusercontent.com/pcsb/AEecphY_T9WV6NFwZe4Uu3N1hhI79EJqi1zzIoLvznE7ieda7M-awUAZN-dDM78qB1bjjTyZbykhg9VIuWEY4NjaoK9SrkWYlfDw=w480-h960-rw" alt="INKDOT"/>
+            <span>INKDOT.exe</span>
+        </div>
+    </div>
+
+    <!-- WINDOW 1: WTFC -->
+    <div class="win-window" id="win-wtfc">
+        <div class="win-titlebar">
+            <span>📷 WTFC Camera System — Specifications</span>
+            <div class="win-controls">
+                <button onclick="closeWin('win-wtfc')">X</button>
+            </div>
+        </div>
+        <div class="win-body">
+            <h2 style="font-size: 16px; color: #000080; margin-bottom: 8px;">WTFC: RAW &amp; Manual Camera</h2>
+            <p style="margin-bottom: 12px; color: #333;">Full manual control camera for Android photography. Unlimited RAW DNG capture, precision shutter angle, zebra exposure, and live LUT color science.</p>
+            <div style="background: #f0f0f0; border: 1px solid #ccc; padding: 10px; margin-bottom: 12px; font-family: monospace; font-size: 10px;">
+                STATUS: ACTIVE RELEASE<br/>
+                PACKAGE: com.s2.camera<br/>
+                CAPABILITIES: Camera2 API, DNG RAW, 4K Video, Live LUT
+            </div>
+            <a href="../../wtfc" style="background: #000080; color: #fff; padding: 6px 14px; text-decoration: none; font-weight: bold; inline-block">LAUNCH FULL PRODUCT PAGE ↗</a>
+        </div>
+    </div>
+
+    <!-- TASKBAR -->
+    <div class="taskbar">
+        <button class="start-btn">
+            <span style="color: #cc0000;">❖</span> Start
+        </button>
+        <div class="taskbar-item">📷 WTFC Camera System</div>
+        <div style="margin-left: auto; background: var(--win-gray); border: 1px inset; padding: 2px 8px; font-size: 10px;">
+            12:00 PM
+        </div>
+    </div>
+
+    <script>
+        function openApp(id) {
+            document.getElementById('win-wtfc').style.display = 'block';
+        }
+        function closeWin(id) {
+            document.getElementById(id).style.display = 'none';
+        }
+    </script>
+</body>
+</html>

@@ -1,47 +1,13 @@
 <!DOCTYPE html>
-<html class="dark" lang="en">
+<html lang="en">
 <head>
     <meta charset="utf-8"/>
     <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-    <title>Help Center | S²olstice Studio</title>
-    <meta name="description" content="Support and resources for S²olstice apps. Find guides, troubleshoot issues, and contact our team."/>
-
-    <link rel="icon" type="image/webp" href="icon_filroll.webp">
-    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
-
-    <script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: {
-                        "primary": "#d4af37",
-                        "background-light": "#0b0b0b",
-                        "background-dark": "#0f0f0f",
-                    },
-                    fontFamily: {
-                        "display": ["Space Grotesk", "sans-serif"]
-                    },
-                },
-            },
-        }
-    </script>
-    <style>
-        body { font-family: 'Space Grotesk', sans-serif; }
-        .glass-panel {
-            background: rgba(212, 175, 55, 0.04);
-            backdrop-filter: blur(12px);
-            border: 1px solid rgba(212, 175, 55, 0.1);
-            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-        }
-        .glass-panel:hover {
-            background: rgba(212, 175, 55, 0.08);
-            border: 1px solid rgba(212, 175, 55, 0.3);
-            transform: translateY(-4px);
-        }
-    </style>
+    <meta name="description" content="Support and technical resources for S²olstice apps. Find guides, troubleshoot issues, and contact support."/>
+    <link rel="canonical" href="https://ssolstice.dev/help.html" />
+    <title>Help Center — S²olstice Studio Support</title>
+    <link rel="icon" type="image/webp" href="icon_filroll.webp"/>
+    <link rel="stylesheet" href="assets/css/portal.css"/>
 
     <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-BVWXG7SHHD"></script>
@@ -52,142 +18,240 @@
         gtag('config', 'G-BVWXG7SHHD');
     </script>
 </head>
-<body class="bg-background-dark text-slate-100 overflow-x-hidden">
-    <div class="relative min-h-screen flex flex-col">
-        <!-- Navigation -->
-        <header class="fixed top-0 w-full z-50 bg-background-dark/80 backdrop-blur-md border-b border-primary/10 px-6 py-4 lg:px-20">
-            <div class="max-w-7xl mx-auto flex items-center justify-between">
-                <a href="index.html" class="flex items-center gap-3">
-                    <img src="icon_filroll.webp" alt="Logo" class="w-8 h-8 rounded-lg"/>
-                    <span class="text-2xl font-bold tracking-tight text-white">S²olstice</span>
-                </a>
-                <nav class="hidden md:flex gap-8 text-sm font-medium text-slate-400">
-                    <a href="about.html" class="hover:text-primary transition-colors">About</a>
-                    <a href="help.html" class="hover:text-primary transition-colors">Help</a>
-                    <a href="terms.html" class="hover:text-primary transition-colors">Terms</a>
-                    <a href="privacy.html" class="hover:text-primary transition-colors">Privacy</a>
-                </nav>
-                <a href="https://play.google.com/store/apps/dev?id=4762229976399806756" target="_blank"
-                   class="bg-primary text-background-dark font-bold px-5 py-2 rounded-lg text-sm hover:brightness-110 transition-all">
-                    Play Store
-                </a>
+<body>
+
+    <div class="portal-container">
+        <!-- STUDIO MASTHEAD HEADER -->
+        <header class="portal-header">
+            <div>
+                <a href="index.html" class="portal-brand">S²olstice <span>Studio</span></a>
+                <div class="portal-tagline">INDEPENDENT SOFTWARE DEVELOPER</div>
+            </div>
+            <div style="font-size: 11px; text-align: right;">
+                <a href="https://play.google.com/store/apps/dev?id=4762229976399806756" target="_blank" rel="noopener noreferrer" style="color: #ffcc00; font-weight: bold;">Developer Profile ↗</a>
             </div>
         </header>
 
-        <main class="flex-1 pt-32 pb-20 px-6 lg:px-20">
-            <!-- Help Hero -->
-            <section class="max-w-4xl mx-auto text-center mb-20">
-                <h1 class="text-5xl md:text-7xl font-black mb-8 tracking-tighter">How can we <span class="text-primary">help?</span></h1>
-                <p class="text-xl text-slate-400">Find answers, browse documentation, and get the most out of our apps.</p>
-            </section>
+        <!-- BREADCRUMB / FILTER BAR -->
+        <div class="portal-filter-bar">
+            <div style="font-size: 11px;">
+                <a href="index.html">Home</a> &raquo; <strong>Help Center &amp; Support</strong>
+            </div>
+            <div class="cat-tabs-row">
+                <a href="index.html" class="cat-tab-btn">Software Directory</a>
+                <a href="about.html" class="cat-tab-btn">About Studio</a>
+                <a href="help.html" class="cat-tab-btn active">Help Center</a>
+                <a href="terms.html" class="cat-tab-btn">Terms</a>
+                <a href="privacy.html" class="cat-tab-btn">Privacy</a>
+            </div>
+        </div>
 
-            <!-- Support Categories -->
-            <section class="max-w-6xl mx-auto grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-24">
-                <div class="glass-panel p-8 rounded-3xl">
-                    <span class="material-symbols-outlined text-primary text-4xl mb-6">photo_camera</span>
-                    <h3 class="text-xl font-bold mb-4">Camera & Photography</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed mb-6">Guides for AuraRAW, Manual 2, and ROLLO. Learn about RAW capture, manual focus, and film simulations.</p>
-                    <a href="auraraw.html" class="text-primary text-sm font-bold flex items-center gap-2 hover:underline">
-                        View Guides <span class="material-symbols-outlined text-xs">arrow_forward</span>
-                    </a>
-                </div>
-
-                <div class="glass-panel p-8 rounded-3xl">
-                    <span class="material-symbols-outlined text-primary text-4xl mb-6">edit_document</span>
-                    <h3 class="text-xl font-bold mb-4">Productivity & Field</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed mb-6">Troubleshooting and tutorials for Fieldly and noteIt. Setting up GPS metadata and generating reports.</p>
-                    <a href="fieldly.html" class="text-primary text-sm font-bold flex items-center gap-2 hover:underline">
-                        Fieldly Guide <span class="material-symbols-outlined text-xs">arrow_forward</span>
-                    </a>
-                </div>
-
-                <div class="glass-panel p-8 rounded-3xl">
-                    <span class="material-symbols-outlined text-primary text-4xl mb-6">payments</span>
-                    <h3 class="text-xl font-bold mb-4">Billing & Pro Access</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed mb-6">Information regarding Play Store purchases, restoring pro features, and subscription management.</p>
-                    <a href="https://support.google.com/googleplay/answer/2476088" target="_blank" class="text-primary text-sm font-bold flex items-center gap-2 hover:underline">
-                        Play Store Support <span class="material-symbols-outlined text-xs">open_in_new</span>
-                    </a>
-                </div>
-            </section>
-
-            <!-- FAQ Shortlist -->
-            <section class="max-w-3xl mx-auto mb-24">
-                <h2 class="text-3xl font-bold mb-10 text-center">Common Questions</h2>
-                <div class="space-y-6">
-                    <div class="glass-panel p-6 rounded-2xl">
-                        <h4 class="font-bold mb-2">How do I restore my Pro purchase?</h4>
-                        <p class="text-slate-400 text-sm">Ensure you are logged into the same Google account used for the purchase, then tap "Restore" in the app settings.</p>
-                    </div>
-                    <div class="glass-panel p-6 rounded-2xl">
-                        <h4 class="font-bold mb-2">Why isn't RAW capture working?</h4>
-                        <p class="text-slate-400 text-sm">RAW (DNG) support depends on your device's hardware and manufacturer support for the Camera2 API.</p>
-                    </div>
-                    <div class="glass-panel p-6 rounded-2xl">
-                        <h4 class="font-bold mb-2">Can I export data from Fieldly?</h4>
-                        <p class="text-slate-400 text-sm">Yes, Fieldly supports exporting site documentation as PDF, CSV, and KML files.</p>
+        <!-- PORTAL GRID (SIDEBAR + CONTENT) -->
+        <div class="portal-grid">
+            <!-- SIDEBAR -->
+            <aside class="portal-sidebar">
+                <div class="sidebar-box">
+                    <div class="sidebar-box-head">Support Navigation</div>
+                    <div class="sidebar-box-body">
+                        <ul class="cat-list">
+                            <li><a href="#app-directory">App Support Directory</a></li>
+                            <li><a href="#faq">Frequently Asked Questions</a></li>
+                            <li><a href="#diagnostics">Bug &amp; Crash Reporting</a></li>
+                            <li><a href="#contact">Contact Support</a></li>
+                        </ul>
                     </div>
                 </div>
-            </section>
 
-            <!-- Contact Section -->
-            <section class="max-w-4xl mx-auto text-center bg-primary/5 border border-primary/10 p-12 rounded-[2.5rem]">
-                <h2 class="text-3xl font-bold mb-4">Still need assistance?</h2>
-                <p class="text-slate-400 mb-10">Our team is ready to help with technical issues or feedback.</p>
-                <div class="flex flex-wrap justify-center gap-6">
-                    <a href="mailto:ssolstice216@gmail.com" class="bg-primary text-background-dark font-black px-10 py-4 rounded-xl hover:scale-105 transition-transform flex items-center gap-2">
-                        <span class="material-symbols-outlined">mail</span>
-                        Email Support
-                    </a>
-                    <a href="https://web.telegram.org/k/#@S2olstice" target="_blank" class="glass-panel px-10 py-4 rounded-xl font-bold hover:bg-primary/10 transition-colors flex items-center gap-2">
-                        <span class="material-symbols-outlined">send</span>
-                        Telegram
-                    </a>
-                </div>
-            </section>
-        </main>
-
-        <!-- Footer -->
-        <footer class="border-t border-primary/10 px-6 py-20 lg:px-20 bg-background-dark">
-            <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
-                <div class="md:col-span-2">
-                    <div class="flex items-center gap-3 text-primary mb-8">
-                        <img src="icon_filroll.webp" alt="Logo" class="w-10 h-10 rounded-lg"/>
-                        <span class="text-3xl font-bold tracking-tighter text-white">S²olstice</span>
+                <div class="sidebar-box">
+                    <div class="sidebar-box-head">Direct Contact</div>
+                    <div class="sidebar-box-body" style="font-size: 10px; color: #444;">
+                        <strong>Support Email:</strong><br/>
+                        <a href="mailto:ssolstice216@gmail.com">ssolstice216@gmail.com</a><br/><br/>
+                        <strong>Response Time:</strong><br/>
+                        Within 24–48 Business Hours
                     </div>
-                    <p class="text-slate-400 max-w-sm leading-relaxed">
-                        Independent software studio dedicated to building high-quality Android
-                        experiences with a focus on design and professional utility.
+                </div>
+
+                <div class="sidebar-box">
+                    <div class="sidebar-box-head">Studio Badges</div>
+                    <div class="sidebar-box-body">
+                        <div class="web-badge-container">
+                            <div class="web-badge badge-indie">INDIE STUDIO</div>
+                            <div class="web-badge badge-vietnam">MADE IN VN 🇻🇳</div>
+                            <div class="web-badge badge-android">ANDROID READY</div>
+                            <div class="web-badge badge-handmade">HANDMADE WEB</div>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- MAIN CONTENT -->
+            <main class="portal-main">
+                <div class="notice-banner">
+                    Need technical assistance or have questions about a purchase? Browse the support resources below or email <a href="mailto:ssolstice216@gmail.com">ssolstice216@gmail.com</a>.
+                </div>
+
+                <!-- 1. APPLICATION SUPPORT DIRECTORY -->
+                <div class="section-title-bar" id="app-directory" style="margin-top: 0;">
+                    <span>APPLICATION SUPPORT DIRECTORY</span>
+                    <span style="font-weight: normal; font-size: 11px; color: #555;">21 Applications Supported</span>
+                </div>
+
+                <table class="directory-table">
+                    <thead>
+                        <tr>
+                            <th style="width: 35%;">Application</th>
+                            <th style="width: 35%;">Official Listing</th>
+                            <th style="width: 30%;">Privacy &amp; Policy</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>WTFC: RAW &amp; Manual Camera</strong></td>
+                            <td><a href="https://play.google.com/store/apps/details?id=com.s2.camera" target="_blank" rel="noopener noreferrer">Google Play Listing ↗</a></td>
+                            <td><a href="camera-privacy.html">Camera Privacy Policy ↗</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>PixelPocket: Pixel Camera</strong></td>
+                            <td><a href="https://play.google.com/store/apps/details?id=com.s2.pixelpocket" target="_blank" rel="noopener noreferrer">Google Play Listing ↗</a></td>
+                            <td><a href="camera-privacy.html">Camera Privacy Policy ↗</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>FILROLL: Vintage Film Camera</strong></td>
+                            <td><a href="https://play.google.com/store/apps/details?id=com.ssolstice.camera" target="_blank" rel="noopener noreferrer">Google Play Listing ↗</a></td>
+                            <td><a href="camera-privacy.html">Camera Privacy Policy ↗</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Manual 2 - Pro Manual Camera</strong></td>
+                            <td><a href="https://play.google.com/store/apps/details?id=com.ssolstice.camera.manual" target="_blank" rel="noopener noreferrer">Google Play Listing ↗</a></td>
+                            <td><a href="camera-privacy.html">Camera Privacy Policy ↗</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Dual Camera &amp; PiP - DualView</strong></td>
+                            <td><a href="https://play.google.com/store/apps/details?id=com.ssolstice.dualcamera" target="_blank" rel="noopener noreferrer">Google Play Listing ↗</a></td>
+                            <td><a href="camera-privacy.html">Camera Privacy Policy ↗</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>AuraRAW – Pro Manual Camera</strong></td>
+                            <td><a href="https://play.google.com/store/apps/details?id=com.s2olstice.auraraw.camera" target="_blank" rel="noopener noreferrer">Google Play Listing ↗</a></td>
+                            <td><a href="camera-privacy.html">Camera Privacy Policy ↗</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>AuraPro – Manual Camera</strong></td>
+                            <td><a href="aurapro.html">Product Guide ↗</a></td>
+                            <td><a href="camera-privacy.html">Camera Privacy Policy ↗</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Instant.now: Instant Camera</strong></td>
+                            <td><a href="https://play.google.com/store/apps/details?id=com.s2.instant.camera" target="_blank" rel="noopener noreferrer">Google Play Listing ↗</a></td>
+                            <td><a href="instant-cam-privacy.html">Instant Cam Privacy ↗</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>INKDOT: Halftone &amp; Risograph</strong></td>
+                            <td><a href="https://play.google.com/store/apps/details?id=com.s2.inkdot" target="_blank" rel="noopener noreferrer">Google Play Listing ↗</a></td>
+                            <td><a href="camera-privacy.html">Camera Privacy Policy ↗</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Fieldly GPS Camera</strong></td>
+                            <td><a href="https://play.google.com/store/apps/details?id=com.ssolstice.surveycam" target="_blank" rel="noopener noreferrer">Google Play Listing ↗</a></td>
+                            <td><a href="camera-privacy.html">Camera Privacy Policy ↗</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>LAPhoto - Photo Editor</strong></td>
+                            <td><a href="https://play.google.com/store/apps/details?id=com.ssolstice.photoeditor" target="_blank" rel="noopener noreferrer">Google Play Listing ↗</a></td>
+                            <td><a href="laphoto-privacy.html">LAPhoto Privacy Policy ↗</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>10MB Browser – Fast &amp; Clean</strong></td>
+                            <td><a href="https://play.google.com/store/apps/details?id=com.ssolstice.browser" target="_blank" rel="noopener noreferrer">Google Play Listing ↗</a></td>
+                            <td><a href="browser-privacy.html">Browser Privacy Policy ↗</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>noteIt Notes</strong></td>
+                            <td><a href="https://play.google.com/store/apps/details?id=com.ssolstice.noteit" target="_blank" rel="noopener noreferrer">Google Play Listing ↗</a></td>
+                            <td><a href="noteit-privacy-policy.html">noteIt Privacy Policy ↗</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Fake GPS Location</strong></td>
+                            <td><a href="fake-gps-privacy-policy.html">Privacy Page ↗</a></td>
+                            <td><a href="fake-gps-privacy-policy.html">Fake GPS Privacy ↗</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <!-- 2. FREQUENTLY ASKED QUESTIONS -->
+                <div class="section-title-bar" id="faq">
+                    <span>FREQUENTLY ASKED QUESTIONS (FAQ)</span>
+                    <span style="font-weight: normal; font-size: 11px; color: #555;">Common Inquiries</span>
+                </div>
+
+                <div style="background: #ffffff; border: 1px solid var(--portal-border); padding: 14px; margin-bottom: 16px; font-size: 12px; line-height: 1.6;">
+                    <div style="margin-bottom: 12px;">
+                        <strong>Q1: How do I restore my Pro / Permanent purchase?</strong>
+                        <p style="color: #444; margin-top: 2px;">
+                            Ensure you are logged into the same Google account used for the purchase on Google Play. Open the app, navigate to Settings, and tap <strong>"Restore Purchases"</strong>. Google Play will verify your receipt automatically.
+                        </p>
+                    </div>
+                    <div style="margin-bottom: 12px;">
+                        <strong>Q2: Why isn't RAW (DNG) capture supported on my device?</strong>
+                        <p style="color: #444; margin-top: 2px;">
+                            RAW DNG capture requires hardware-level Camera2 API support (`HARDWARE_LEVEL_FULL` or `LEVEL_3`) from your device manufacturer. If your sensor or OEM firmware disables RAW output, the app will fall back to high-quality JPEG capture.
+                        </p>
+                    </div>
+                    <div style="margin-bottom: 12px;">
+                        <strong>Q3: How do I export geotagged PDF or KML reports from Fieldly GPS Camera?</strong>
+                        <p style="color: #444; margin-top: 2px;">
+                            Open the Fieldly gallery, select the captured site inspection photos, and choose <strong>"Export as PDF"</strong> or <strong>"Export KML"</strong>. Reports will be saved locally in your device's Documents folder.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 3. BUG & DIAGNOSTIC REPORTING -->
+                <div class="section-title-bar" id="diagnostics">
+                    <span>BUG &amp; DIAGNOSTIC REPORTING GUIDE</span>
+                    <span style="font-weight: normal; font-size: 11px; color: #555;">Technical Assistance</span>
+                </div>
+
+                <div style="background: #ffffff; border: 1px solid var(--portal-border); padding: 14px; margin-bottom: 16px; font-size: 12px; line-height: 1.6;">
+                    <p style="margin-bottom: 8px;">
+                        When emailing technical support, please include the following diagnostic details so we can investigate swiftly:
+                    </p>
+                    <ul style="padding-left: 18px; color: #333;">
+                        <li><strong>Application Name &amp; Version</strong> (e.g. WTFC Camera v1.0)</li>
+                        <li><strong>Device Model &amp; Android OS Version</strong> (e.g. Pixel 8, Android 14)</li>
+                        <li><strong>Description of the Issue</strong> (steps to reproduce, expected vs actual behavior)</li>
+                        <li><strong>Screenshots / Logcat Snippets</strong> (if available)</li>
+                    </ul>
+                    <p style="color: #cc0000; font-size: 10px; margin-top: 8px;">
+                        <em>Notice: Never attach passwords, private encryption keys, or sensitive personal documents when contacting support.</em>
                     </p>
                 </div>
-                <div>
-                    <h4 class="text-white font-bold mb-6">Explore</h4>
-                    <ul class="space-y-4 text-sm text-slate-500">
-                        <li><a href="about.html" class="hover:text-primary transition-colors">About
-                            Studio</a></li>
-                        <li><a href="help.html" class="hover:text-primary transition-colors">Help
-                            Center</a></li>
-                    </ul>
+
+                <!-- 4. CONTACT SUPPORT -->
+                <div class="section-title-bar" id="contact">
+                    <span>CONTACT SUPPORT</span>
                 </div>
-                <div>
-                    <h4 class="text-white font-bold mb-6">Contact</h4>
-                    <ul class="space-y-4 text-sm text-slate-500">
-                        <li><a href="mailto:ssolstice216@gmail.com"
-                               class="hover:text-primary transition-colors">Email Support</a></li>
-                        <li><a href="https://web.telegram.org/k/#@S2olstice" target="_blank"
-                               class="hover:text-primary transition-colors">Telegram</a></li>
-                        <li><a href="https://www.linkedin.com/company/ssolstice/" target="_blank"
-                               class="hover:text-primary transition-colors">LinkedIn</a></li>
-                    </ul>
+
+                <div style="background: #ffffff; border: 1px solid var(--portal-border); padding: 14px; text-align: center;">
+                    <p style="font-size: 12px; margin-bottom: 10px;">
+                        For support, feedback, or business inquiries, email us directly:
+                    </p>
+                    <a href="mailto:ssolstice216@gmail.com" class="btn-dl" style="padding: 6px 16px; font-size: 11px;">EMAIL SUPPORT: ssolstice216@gmail.com ↗</a>
                 </div>
+            </main>
+        </div>
+
+        <!-- PORTAL FOOTER -->
+        <footer class="portal-footer">
+            <div>
+                © 2026 S²olstice Studio. All Rights Reserved. Hosted on GitHub Pages.
             </div>
-            <div class="max-w-7xl mx-auto mt-20 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-600">
-                <p>© 2026 S²olstice Studio. All Rights Reserved.</p>
-                <div class="flex gap-6">
-                    <a href="terms.html" class="hover:text-white">Terms</a>
-                    <a href="privacy.html" class="hover:text-white">Privacy</a>
-                </div>
-            </div>
+            <nav>
+                <a href="about.html">About Studio</a> |
+                <a href="help.html">Help Center</a> |
+                <a href="terms.html">Terms of Service</a> |
+                <a href="privacy.html">Privacy Policy</a>
+            </nav>
         </footer>
     </div>
 </body>

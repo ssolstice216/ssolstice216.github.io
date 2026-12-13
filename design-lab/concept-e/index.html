@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>S²OLSTICE — Cyber Y2K Laboratory Concept</title>
+    <style>
+        :root {
+            --bg: #090a0f;
+            --surface: #12151e;
+            --surface-card: #1a1e2b;
+            --border: #2a3248;
+            --cyan: #00f0ff;
+            --lime: #a3ff12;
+            --magenta: #ff007f;
+            --text: #d1d5db;
+            --font-mono: "Consolas", "SFMono-Regular", monospace;
+        }
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            font-family: var(--font-mono);
+            font-size: 12px;
+            line-height: 1.5;
+        }
+        a { color: var(--cyan); text-decoration: none; }
+        a:hover { color: var(--lime); text-shadow: 0 0 8px var(--lime); }
+        .nav-lab-bar {
+            background: #000;
+            color: #fff;
+            padding: 6px 16px;
+            font-size: 11px;
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 1px solid var(--border);
+        }
+        .nav-lab-bar a { color: #88ccff; }
+        .wrap { max-width: 1040px; margin: 0 auto; padding: 20px 16px; }
+
+        .sys-header {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 20px;
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: inset 0 0 15px rgba(0,240,255,0.05);
+        }
+        .sys-title { font-size: 24px; font-weight: bold; color: #fff; letter-spacing: 2px; }
+        .sys-title span { color: var(--cyan); }
+        .sys-meter { color: var(--lime); font-size: 11px; border: 1px solid var(--lime); padding: 4px 8px; }
+
+        .module-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+        }
+        @media (max-width: 800px) { .module-grid { grid-template-columns: 1fr; } }
+
+        .mod-card {
+            background: var(--surface-card);
+            border: 1px solid var(--border);
+            padding: 16px;
+            position: relative;
+        }
+        .mod-card::before {
+            content: "[MOD]";
+            position: absolute;
+            top: 4px; right: 8px;
+            font-size: 9px;
+            color: var(--cyan);
+            opacity: 0.6;
+        }
+        .mod-card:hover { border-color: var(--cyan); box-shadow: 0 0 10px rgba(0,240,255,0.15); }
+        .mod-head { display: flex; gap: 12px; margin-bottom: 12px; }
+        .mod-head img { width: 44px; height: 44px; border-radius: 6px; border: 1px solid var(--cyan); }
+        .mod-title { font-size: 14px; font-weight: bold; color: #fff; }
+        .mod-desc { color: #9ca3af; font-size: 11px; margin-bottom: 14px; min-height: 36px; }
+        .btn-sys {
+            display: block;
+            text-align: center;
+            background: rgba(0,240,255,0.1);
+            border: 1px solid var(--cyan);
+            color: var(--cyan);
+            padding: 6px;
+            font-weight: bold;
+            font-size: 11px;
+        }
+        .btn-sys:hover { background: var(--cyan); color: #000; }
+    </style>
+</head>
+<body>
+    <div class="nav-lab-bar">
+        <span>CONCEPT E: Cyber Y2K Laboratory (1997–2005)</span>
+        <a href="../index.html">← Return to Design Lab</a>
+    </div>
+
+    <div class="wrap">
+        <header class="sys-header">
+            <div>
+                <div class="sys-title">S²OLSTICE<span>_LABS</span></div>
+                <div style="color: #6b7280; font-size: 11px; margin-top: 4px;">CYBERNETIC MOBILE SOFTWARE CORE // HO CHI MINH CITY</div>
+            </div>
+            <div class="sys-meter">[SYS_STATUS: ONLINE 100%]</div>
+        </header>
+
+        <div style="font-size: 14px; color: var(--cyan); margin-bottom: 12px; font-weight: bold;">// ACTIVE SOFTWARE MODULES</div>
+
+        <div class="module-grid">
+            <div class="mod-card">
+                <div class="mod-head">
+                    <img src="../../wtfc_icon.svg" alt="WTFC"/>
+                    <div>
+                        <div class="mod-title">WTFC CAMERA</div>
+                        <div style="color: var(--lime); font-size: 10px;">MODULE_01 // RAW</div>
+                    </div>
+                </div>
+                <div class="mod-desc">RAW DNG engine, manual exposure controls, histogram monitoring &amp; cinema LUT.</div>
+                <a class="btn-sys" href="../../wtfc">EXECUTE MODULE ↗</a>
+            </div>
+
+            <div class="mod-card">
+                <div class="mod-head">
+                    <img src="https://play-lh.googleusercontent.com/pcsb/AEecphZpb1jsnUQWWo66vWP_IFroWSorvJAUGXNcYCVX3TsFcW6-LO7u5CSZHCniAkOxCZ0kUcDQQAkhKNhhkCcV4DwQmlenGg=w480-h960-rw" alt="PixelPocket"/>
+                    <div>
+                        <div class="mod-title">PIXELPOCKET</div>
+                        <div style="color: var(--cyan); font-size: 10px;">MODULE_02 // 8-BIT</div>
+                    </div>
+                </div>
+                <div class="mod-desc">8-bit retro pixel-art camera with colorful pattern matrix.</div>
+                <a class="btn-sys" href="https://play.google.com/store/apps/details?id=com.s2.pixelpocket" target="_blank">EXECUTE MODULE ↗</a>
+            </div>
+
+            <div class="mod-card">
+                <div class="mod-head">
+                    <img src="../../fiedly_app_logo.png" alt="Fieldly"/>
+                    <div>
+                        <div class="mod-title">FIELDLY GPS</div>
+                        <div style="color: var(--magenta); font-size: 10px;">MODULE_03 // GEO</div>
+                    </div>
+                </div>
+                <div class="mod-desc">Certified geotagging inspection camera with PDF report generator.</div>
+                <a class="btn-sys" href="../../fieldly.html">EXECUTE MODULE ↗</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

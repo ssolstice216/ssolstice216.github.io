@@ -1,55 +1,13 @@
 <!DOCTYPE html>
-<html class="dark" lang="en">
+<html lang="en">
 <head>
     <meta charset="utf-8"/>
     <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-    <title>Terms of Use | S²olstice Studio</title>
-    <meta name="description" content="Terms of Use for S²olstice apps and services."/>
-
-    <link rel="icon" type="image/webp" href="icon_filroll.webp">
-    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
-
-    <script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: {
-                        "primary": "#d4af37",
-                        "background-light": "#0b0b0b",
-                        "background-dark": "#0f0f0f",
-                    },
-                    fontFamily: {
-                        "display": ["Space Grotesk", "sans-serif"]
-                    },
-                },
-            },
-        }
-    </script>
-    <style>
-        body { font-family: 'Space Grotesk', sans-serif; }
-        .glass-panel {
-            background: rgba(212, 175, 55, 0.04);
-            backdrop-filter: blur(12px);
-            border: 1px solid rgba(212, 175, 55, 0.1);
-        }
-        .prose h2 { color: #ffffff; font-weight: 700; font-size: 1.5rem; margin-top: 2.5rem; margin-bottom: 1rem; }
-        .prose h3 { color: #ffffff; font-weight: 600; font-size: 1.25rem; margin-top: 2rem; margin-bottom: 0.75rem; }
-        .prose p { color: #94a3b8; line-height: 1.8; margin-bottom: 1.25rem; }
-        .prose ul { list-style-type: disc; padding-left: 1.5rem; color: #94a3b8; margin-bottom: 1.25rem; }
-        .prose li { margin-bottom: 0.5rem; }
-        .highlight-box {
-            background: rgba(212, 175, 55, 0.08);
-            border-left: 4px solid #d4af37;
-            padding: 1.5rem;
-            margin: 2rem 0;
-            border-radius: 0 1rem 1rem 0;
-        }
-        .highlight-box p { color: #cbd5e1; margin-bottom: 0.75rem; }
-        .highlight-box p:last-child { margin-bottom: 0; }
-    </style>
+    <meta name="description" content="Terms of Use and legal agreement for S²olstice Studio apps, software, and services."/>
+    <link rel="canonical" href="https://ssolstice.dev/terms.html" />
+    <title>Terms of Service — S²olstice Studio</title>
+    <link rel="icon" type="image/webp" href="icon_filroll.webp"/>
+    <link rel="stylesheet" href="assets/css/portal.css"/>
 
     <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-BVWXG7SHHD"></script>
@@ -60,191 +18,196 @@
         gtag('config', 'G-BVWXG7SHHD');
     </script>
 </head>
-<body class="bg-background-dark text-slate-100 overflow-x-hidden">
-    <div class="relative min-h-screen flex flex-col">
-        <!-- Navigation -->
-        <header class="fixed top-0 w-full z-50 bg-background-dark/80 backdrop-blur-md border-b border-primary/10 px-6 py-4 lg:px-20">
-            <div class="max-w-7xl mx-auto flex items-center justify-between">
-                <a href="index.html" class="flex items-center gap-3">
-                    <img src="icon_filroll.webp" alt="Logo" class="w-8 h-8 rounded-lg"/>
-                    <span class="text-2xl font-bold tracking-tight text-white">S²olstice</span>
-                </a>
-                <nav class="hidden md:flex gap-8 text-sm font-medium text-slate-400">
-                    <a href="about.html" class="hover:text-primary transition-colors">About</a>
-                    <a href="help.html" class="hover:text-primary transition-colors">Help</a>
-                    <a href="terms.html" class="hover:text-primary transition-colors">Terms</a>
-                    <a href="privacy.html" class="hover:text-primary transition-colors">Privacy</a>
-                </nav>
-                <a href="https://play.google.com/store/apps/dev?id=4762229976399806756" target="_blank"
-                   class="bg-primary text-background-dark font-bold px-5 py-2 rounded-lg text-sm hover:brightness-110 transition-all">
-                    Play Store
-                </a>
+<body>
+
+    <div class="portal-container">
+        <!-- STUDIO MASTHEAD HEADER -->
+        <header class="portal-header">
+            <div>
+                <a href="index.html" class="portal-brand">S²olstice <span>Studio</span></a>
+                <div class="portal-tagline">INDEPENDENT SOFTWARE DEVELOPER</div>
+            </div>
+            <div style="font-size: 11px; text-align: right;">
+                <a href="https://play.google.com/store/apps/dev?id=4762229976399806756" target="_blank" rel="noopener noreferrer" style="color: #ffcc00; font-weight: bold;">Developer Profile ↗</a>
             </div>
         </header>
 
-        <main class="flex-1 pt-32 pb-20 px-6 lg:px-20">
-            <div class="max-w-4xl mx-auto">
-                <header class="mb-12 border-b border-white/5 pb-8 text-center md:text-left">
-                    <h1 class="text-4xl md:text-6xl font-black mb-4 tracking-tighter">Terms of <span class="text-primary">Use</span></h1>
-                    <p class="text-slate-500 font-mono text-sm uppercase tracking-widest">Last updated: March 2026</p>
-                </header>
+        <!-- BREADCRUMB / FILTER BAR -->
+        <div class="portal-filter-bar">
+            <div style="font-size: 11px;">
+                <a href="index.html">Home</a> &raquo; <strong>Terms of Service</strong>
+            </div>
+            <div class="cat-tabs-row">
+                <a href="index.html" class="cat-tab-btn">Software Directory</a>
+                <a href="about.html" class="cat-tab-btn">About Studio</a>
+                <a href="help.html" class="cat-tab-btn">Help Center</a>
+                <a href="terms.html" class="cat-tab-btn active">Terms</a>
+                <a href="privacy.html" class="cat-tab-btn">Privacy</a>
+            </div>
+        </div>
 
-                <div class="glass-panel p-8 md:p-12 rounded-[2.5rem] prose prose-invert max-w-none">
-                    <p>
-                        These Terms of Use ("Terms") govern your access to and use of mobile
-                        applications, websites, and related services provided by S²olstice
-                        ("we", "our", or "us").
+        <!-- PORTAL GRID (SIDEBAR + CONTENT) -->
+        <div class="portal-grid">
+            <!-- SIDEBAR -->
+            <aside class="portal-sidebar">
+                <div class="sidebar-box">
+                    <div class="sidebar-box-head">Document Sections</div>
+                    <div class="sidebar-box-body">
+                        <ul class="cat-list">
+                            <li><a href="#sec1">1. Scope of Services</a></li>
+                            <li><a href="#sec2">2. Eligibility</a></li>
+                            <li><a href="#sec3">3. Acceptable Use</a></li>
+                            <li><a href="#sec4">4. Intellectual Property</a></li>
+                            <li><a href="#sec5">5. User Content</a></li>
+                            <li><a href="#sec6">6. Purchases &amp; Billing</a></li>
+                            <li><a href="#sec7">7. Third-Party Services</a></li>
+                            <li><a href="#sec8">8. Disclaimer &amp; Liability</a></li>
+                            <li><a href="#sec10">10. Contact Information</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="sidebar-box">
+                    <div class="sidebar-box-head">Legal Document Meta</div>
+                    <div class="sidebar-box-body" style="font-size: 10px; color: #444;">
+                        <strong>Entity:</strong> S²olstice Studio<br/>
+                        <strong>Effective:</strong> March 2026<br/>
+                        <strong>Applies to:</strong> All Android Apps
+                    </div>
+                </div>
+
+                <div class="sidebar-box">
+                    <div class="sidebar-box-head">Studio Badges</div>
+                    <div class="sidebar-box-body">
+                        <div class="web-badge-container">
+                            <div class="web-badge badge-indie">INDIE STUDIO</div>
+                            <div class="web-badge badge-vietnam">MADE IN VN 🇻🇳</div>
+                            <div class="web-badge badge-android">ANDROID READY</div>
+                            <div class="web-badge badge-handmade">HANDMADE WEB</div>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- MAIN CONTENT -->
+            <main class="portal-main">
+                <div class="section-title-bar" style="margin-top: 0;">
+                    <span>TERMS OF SERVICE</span>
+                    <span style="font-weight: normal; font-size: 11px; color: #555;">Effective Date: March 2026</span>
+                </div>
+
+                <div style="background: #ffffff; border: 1px solid var(--portal-border); padding: 16px; font-size: 12px; line-height: 1.6;">
+                    <p style="margin-bottom: 12px;">
+                        These Terms of Use ("Terms") govern your access to and use of mobile applications, websites, and related services provided by S²olstice ("we", "our", or "us").
                     </p>
-                    <p>
-                        By downloading, installing, or using our applications, you agree to be
-                        bound by these Terms. If you do not agree, please discontinue use of
-                        the Services.
+                    <p style="margin-bottom: 16px;">
+                        By downloading, installing, or using our applications, you agree to be bound by these Terms. If you do not agree, please discontinue use of the Services.
                     </p>
 
-                    <h2>1. Scope of Services</h2>
-                    <p>
-                        S²olstice develops independent mobile applications focused on photography,
-                        camera tools, photo and video editing, creative utilities, and productivity
-                        features such as note-taking.
+                    <h3 id="sec1" style="font-size: 14px; color: var(--portal-header-blue); border-bottom: 1px solid #e8e8e0; padding-bottom: 4px; margin-top: 18px; margin-bottom: 8px;">
+                        1. Scope of Services
+                    </h3>
+                    <p style="margin-bottom: 8px;">
+                        S²olstice develops independent mobile applications focused on photography, camera tools, photo and video editing, creative utilities, and productivity features such as note-taking and document reading.
                     </p>
-                    <p>
-                        The Services are provided for personal, non-commercial use unless explicitly
-                        stated otherwise.
-                    </p>
-
-                    <h2>2. Eligibility</h2>
-                    <p>
-                        You must be at least 13 years old to use the Services. By using the Services,
-                        you confirm that you meet this requirement and have the legal capacity to
-                        accept these Terms.
+                    <p style="margin-bottom: 14px;">
+                        The Services are provided for personal, non-commercial use unless explicitly stated otherwise.
                     </p>
 
-                    <h2>3. Acceptable Use</h2>
-                    <p>
-                        You agree to use the Services only for lawful purposes and in accordance
-                        with applicable laws and regulations.
+                    <h3 id="sec2" style="font-size: 14px; color: var(--portal-header-blue); border-bottom: 1px solid #e8e8e0; padding-bottom: 4px; margin-top: 18px; margin-bottom: 8px;">
+                        2. Eligibility
+                    </h3>
+                    <p style="margin-bottom: 14px;">
+                        You must be at least 13 years old to use the Services. By using the Services, you confirm that you meet this requirement and have the legal capacity to accept these Terms.
                     </p>
-                    <ul>
+
+                    <h3 id="sec3" style="font-size: 14px; color: var(--portal-header-blue); border-bottom: 1px solid #e8e8e0; padding-bottom: 4px; margin-top: 18px; margin-bottom: 8px;">
+                        3. Acceptable Use
+                    </h3>
+                    <p style="margin-bottom: 8px;">
+                        You agree to use the Services only for lawful purposes and in accordance with applicable laws and regulations.
+                    </p>
+                    <ul style="padding-left: 18px; margin-bottom: 14px;">
                         <li>Do not misuse, abuse, or exploit the Services</li>
                         <li>Do not reverse engineer, modify, or redistribute the applications</li>
                         <li>Do not interfere with security or system integrity</li>
                         <li>Do not use the Services to infringe the rights of others</li>
                     </ul>
 
-                    <h2>4. Intellectual Property</h2>
-                    <p>
-                        All intellectual property rights, including software, designs, logos,
-                        trademarks, and content, are owned by S²olstice or its licensors.
+                    <h3 id="sec4" style="font-size: 14px; color: var(--portal-header-blue); border-bottom: 1px solid #e8e8e0; padding-bottom: 4px; margin-top: 18px; margin-bottom: 8px;">
+                        4. Intellectual Property
+                    </h3>
+                    <p style="margin-bottom: 8px;">
+                        All intellectual property rights, including software, designs, logos, trademarks, and content, are owned by S²olstice or its licensors.
                     </p>
-                    <p>
-                        A limited, non-exclusive, non-transferable license is granted to you solely
-                        for personal use of the Services.
+                    <p style="margin-bottom: 14px;">
+                        A limited, non-exclusive, non-transferable license is granted to you solely for personal use of the Services.
                     </p>
 
-                    <h2>5. User Content</h2>
-                    <p>
-                        Some applications allow you to create or store content such as photos,
-                        videos, and notes ("User Content").
+                    <h3 id="sec5" style="font-size: 14px; color: var(--portal-header-blue); border-bottom: 1px solid #e8e8e0; padding-bottom: 4px; margin-top: 18px; margin-bottom: 8px;">
+                        5. User Content
+                    </h3>
+                    <p style="margin-bottom: 8px;">
+                        Some applications allow you to create or store content such as photos, videos, and notes ("User Content").
                     </p>
-                    <p>
-                        You retain full ownership of your User Content. S²olstice does not claim
-                        ownership and does not access your personal content unless explicitly stated.
+                    <p style="margin-bottom: 8px;">
+                        You retain full ownership of your User Content. S²olstice does not claim ownership and does not access your personal content unless explicitly stated.
                     </p>
-                    <p>
+                    <p style="margin-bottom: 14px;">
                         You are solely responsible for your User Content and how it is used or shared.
                     </p>
 
-                    <h2>6. Purchases and Subscriptions</h2>
-                    <div class="highlight-box">
-                        <p><strong>Subscription Basis:</strong> Certain features are billed on a
-                            subscription basis. You will be billed in advance on a
-                            recurring and periodic basis (monthly or annually), depending on the plan you
-                            select.</p>
-
-                        <p><strong>Automatic Renewal:</strong> Your Google Play Account will be charged for
-                            renewal within 24 hours prior to the end of the current period.</p>
-
-                        <p><strong>Cancellation:</strong> You can manage or cancel your subscription at any
-                            time via your <strong>Google Play Account Settings</strong>. Cancellation must be made at least 24 hours before
-                            the current period ends.</p>
-
-                        <p><strong>Lifetime Access:</strong> If you purchase a "Permanent" license, you will be charged a single fee for ongoing access to Pro
-                            features without recurring billing.</p>
-
-                        <p><strong>Refunds:</strong> All transactions are processed by Google Play. Refund
-                            requests are subject to Google Play's refund policies.</p>
+                    <h3 id="sec6" style="font-size: 14px; color: var(--portal-header-blue); border-bottom: 1px solid #e8e8e0; padding-bottom: 4px; margin-top: 18px; margin-bottom: 8px;">
+                        6. Purchases and Subscriptions
+                    </h3>
+                    <div style="background: #f9f8f3; border-left: 4px solid var(--portal-header-blue); padding: 10px 14px; margin-bottom: 14px;">
+                        <p style="margin-bottom: 6px;"><strong>Subscription Basis:</strong> Certain features are billed on a subscription basis. You will be billed in advance on a recurring and periodic basis (monthly or annually), depending on the plan you select.</p>
+                        <p style="margin-bottom: 6px;"><strong>Automatic Renewal:</strong> Your Google Play Account will be charged for renewal within 24 hours prior to the end of the current period.</p>
+                        <p style="margin-bottom: 6px;"><strong>Cancellation:</strong> You can manage or cancel your subscription at any time via your <strong>Google Play Account Settings</strong>. Cancellation must be made at least 24 hours before the current period ends.</p>
+                        <p style="margin-bottom: 6px;"><strong>Lifetime Access:</strong> If you purchase a "Permanent" license, you will be charged a single fee for ongoing access to Pro features without recurring billing.</p>
+                        <p style="margin-bottom: 0;"><strong>Refunds:</strong> All transactions are processed by Google Play. Refund requests are subject to Google Play's refund policies.</p>
                     </div>
 
-                    <h2>7. Third-Party Services</h2>
-                    <p>
-                        The Services may integrate third-party services such as Google Play Services
-                        or analytics tools. We are not responsible for third-party services, which are governed by their
-                        own terms and policies.
+                    <h3 id="sec7" style="font-size: 14px; color: var(--portal-header-blue); border-bottom: 1px solid #e8e8e0; padding-bottom: 4px; margin-top: 18px; margin-bottom: 8px;">
+                        7. Third-Party Services
+                    </h3>
+                    <p style="margin-bottom: 14px;">
+                        The Services may integrate third-party services such as Google Play Services or analytics tools. We are not responsible for third-party services, which are governed by their own terms and policies.
                     </p>
 
-                    <h2>8. Disclaimer of Warranties</h2>
-                    <p>
-                        The Services are provided on an "as is" and "as available" basis without
-                        warranties of any kind. We do not guarantee uninterrupted operation or accuracy.
+                    <h3 id="sec8" style="font-size: 14px; color: var(--portal-header-blue); border-bottom: 1px solid #e8e8e0; padding-bottom: 4px; margin-top: 18px; margin-bottom: 8px;">
+                        8. Disclaimer of Warranties &amp; Limitation of Liability
+                    </h3>
+                    <p style="margin-bottom: 8px;">
+                        The Services are provided on an "as is" and "as available" basis without warranties of any kind. We do not guarantee uninterrupted operation or accuracy.
+                    </p>
+                    <p style="margin-bottom: 14px;">
+                        S²olstice shall not be liable for indirect, incidental, or consequential damages resulting from the use of the Services.
                     </p>
 
-                    <h2>9. Limitation of Liability</h2>
-                    <p>
-                        S²olstice shall not be liable for indirect, incidental, or consequential damages resulting from the use of
-                        the Services.
-                    </p>
-
-                    <h2>10. Contact</h2>
+                    <h3 id="sec10" style="font-size: 14px; color: var(--portal-header-blue); border-bottom: 1px solid #e8e8e0; padding-bottom: 4px; margin-top: 18px; margin-bottom: 8px;">
+                        10. Contact Information
+                    </h3>
                     <p>
                         If you have any questions regarding these Terms, please contact:
                         <br/>
-                        <strong class="text-white">Email:</strong> <a href="mailto:ssolstice216@gmail.com" class="text-primary hover:underline">ssolstice216@gmail.com</a>
+                        <strong>Email:</strong> <a href="mailto:ssolstice216@gmail.com">ssolstice216@gmail.com</a>
                     </p>
                 </div>
-            </div>
-        </main>
+            </main>
+        </div>
 
-        <!-- Footer -->
-        <footer class="border-t border-primary/10 px-6 py-20 lg:px-20 bg-background-dark">
-            <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
-                <div class="md:col-span-2">
-                    <div class="flex items-center gap-3 text-primary mb-8">
-                        <img src="icon_filroll.webp" alt="Logo" class="w-10 h-10 rounded-lg"/>
-                        <span class="text-3xl font-bold tracking-tighter text-white">S²olstice</span>
-                    </div>
-                    <p class="text-slate-400 max-w-sm leading-relaxed">
-                        Independent software studio dedicated to building high-quality Android
-                        experiences with a focus on design and professional utility.
-                    </p>
-                </div>
-                <div>
-                    <h4 class="text-white font-bold mb-6">Explore</h4>
-                    <ul class="space-y-4 text-sm text-slate-500">
-                        <li><a href="about.html" class="hover:text-primary transition-colors">About
-                            Studio</a></li>
-                        <li><a href="help.html" class="hover:text-primary transition-colors">Help
-                            Center</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h4 class="text-white font-bold mb-6">Contact</h4>
-                    <ul class="space-y-4 text-sm text-slate-500">
-                        <li><a href="mailto:ssolstice216@gmail.com"
-                               class="hover:text-primary transition-colors">Email Support</a></li>
-                        <li><a href="https://web.telegram.org/k/#@S2olstice" target="_blank"
-                               class="hover:text-primary transition-colors">Telegram</a></li>
-                        <li><a href="https://www.linkedin.com/company/ssolstice/" target="_blank"
-                               class="hover:text-primary transition-colors">LinkedIn</a></li>
-                    </ul>
-                </div>
+        <!-- PORTAL FOOTER -->
+        <footer class="portal-footer">
+            <div>
+                © 2026 S²olstice Studio. All Rights Reserved. Hosted on GitHub Pages.
             </div>
-            <div class="max-w-7xl mx-auto mt-20 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-600">
-                <p>© 2026 S²olstice Studio. All Rights Reserved.</p>
-                <div class="flex gap-6">
-                    <a href="terms.html" class="hover:text-white">Terms</a>
-                    <a href="privacy.html" class="hover:text-white">Privacy</a>
-                </div>
-            </div>
+            <nav>
+                <a href="about.html">About Studio</a> |
+                <a href="help.html">Help Center</a> |
+                <a href="terms.html">Terms of Service</a> |
+                <a href="privacy.html">Privacy Policy</a>
+            </nav>
         </footer>
     </div>
 </body>

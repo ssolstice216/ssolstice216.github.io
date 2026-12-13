@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>S²olstice Studio — Handcrafted Indie Corner</title>
+    <style>
+        :root {
+            --paper: #faf8f2;
+            --ink: #2b2b28;
+            --accent: #d946ef;
+            --green: #15803d;
+            --border: #d4ceb8;
+            --font-serif: "Georgia", "Times New Roman", serif;
+            --font-mono: "Courier New", monospace;
+        }
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            background-color: var(--paper);
+            background-image: radial-gradient(#e2dcce 1px, transparent 1px);
+            background-size: 16px 16px;
+            color: var(--ink);
+            font-family: var(--font-serif);
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        a { color: #0284c7; text-decoration: underline; }
+        a:hover { color: #d946ef; }
+        .nav-lab-bar {
+            background: #1e1b4b;
+            color: #fff;
+            padding: 6px 16px;
+            font-family: var(--font-mono);
+            font-size: 11px;
+            display: flex;
+            justify-content: space-between;
+        }
+        .nav-lab-bar a { color: #a5f3fc; }
+        .wrap { max-width: 900px; margin: 20px auto; padding: 0 16px; }
+
+        .indie-box {
+            background: #ffffff;
+            border: 2px solid var(--ink);
+            box-shadow: 4px 4px 0px var(--ink);
+            padding: 24px;
+            margin-bottom: 24px;
+        }
+        .indie-head {
+            font-size: 32px;
+            font-weight: normal;
+            border-bottom: 2px dashed var(--border);
+            padding-bottom: 12px;
+            margin-bottom: 16px;
+        }
+        .badges-row {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin: 16px 0;
+        }
+        .retro-badge {
+            background: #18181b;
+            color: #38bdf8;
+            border: 1px solid #38bdf8;
+            font-family: var(--font-mono);
+            font-size: 10px;
+            padding: 4px 8px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .app-entry {
+            border-bottom: 1px solid var(--border);
+            padding: 16px 0;
+            display: flex;
+            gap: 16px;
+        }
+        .app-entry img { width: 56px; height: 56px; border-radius: 8px; border: 1px solid var(--ink); }
+    </style>
+</head>
+<body>
+    <div class="nav-lab-bar">
+        <span>CONCEPT D: Indie Internet (GeoCities/NeoCities Personal Homepage)</span>
+        <a href="../index.html">← Return to Design Lab</a>
+    </div>
+
+    <div class="wrap">
+        <div class="indie-box">
+            <h1 class="indie-head">S²olstice Studio ✦ Handmade Apps</h1>
+            <p>Welcome to our little home on the World Wide Web! We are a small crew based in Ho Chi Minh City crafting camera tools, photography instruments, and software utilities for Android.</p>
+
+            <div class="badges-row">
+                <span class="retro-badge" style="color: #a3ff12; border-color: #a3ff12;">VIETNAM MADE 🇻🇳</span>
+                <span class="retro-badge" style="color: #f472b6; border-color: #f472b6;">RAW DNG READY</span>
+                <span class="retro-badge" style="color: #38bdf8; border-color: #38bdf8;">NO TRACKING</span>
+                <span class="retro-badge" style="color: #facc15; border-color: #facc15;">HTML5 VALID</span>
+            </div>
+        </div>
+
+        <div class="indie-box">
+            <h2 style="font-size: 20px; margin-bottom: 16px;">★ Featured Craft: WTFC Camera</h2>
+            <div style="display: flex; gap: 20px; align-items: center;">
+                <img src="../../wtfc_icon.svg" alt="WTFC" style="width: 80px; height: 80px; border: 2px solid var(--ink);"/>
+                <div>
+                    <p style="margin-bottom: 8px;">A manual camera built around the act of taking real photographs. Unlimited JPEG and RAW DNG, manual ISO/shutter, and live LUT color science.</p>
+                    <a href="../../wtfc" style="font-weight: bold; font-size: 15px;">Read the WTFC Story &amp; Specs ↗</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="indie-box">
+            <h2 style="font-size: 20px; margin-bottom: 16px;">✦ Software Collection</h2>
+
+            <div class="app-entry">
+                <img src="https://play-lh.googleusercontent.com/pcsb/AEecphZpb1jsnUQWWo66vWP_IFroWSorvJAUGXNcYCVX3TsFcW6-LO7u5CSZHCniAkOxCZ0kUcDQQAkhKNhhkCcV4DwQmlenGg=w480-h960-rw" alt="PixelPocket"/>
+                <div>
+                    <strong><a href="https://play.google.com/store/apps/details?id=com.s2.pixelpocket" target="_blank">PixelPocket Camera</a></strong>
+                    <p>Retro pixel-art camera with vibrant color block patterns and 8-bit digital simulation.</p>
+                </div>
+            </div>
+
+            <div class="app-entry">
+                <img src="https://play-lh.googleusercontent.com/LMtMsKwEKr9iBM3VcQV3z9u32646WOKs1owc0IBrcNEckVLWybFpX0Hg2VEviJ2FV1gB4LVxWEFwZvj1Z3GYWb8=w480-h960-rw" alt="Instant.now"/>
+                <div>
+                    <strong><a href="../../instant-now.html">Instant.now</a></strong>
+                    <p>Instant camera emulator with chemical photo development simulation.</p>
+                </div>
+            </div>
+
+            <div class="app-entry">
+                <img src="../../fiedly_app_logo.png" alt="Fieldly"/>
+                <div>
+                    <strong><a href="../../fieldly.html">Fieldly GPS Camera</a></strong>
+                    <p>Certified geotagging inspection camera with PDF report export.</p>
+                </div>
+            </div>
+
+            <div class="app-entry">
+                <img src="https://play-lh.googleusercontent.com/pcsb/AEecphaJfpYp8FTKy8NxJ9UsioDPN_FcuWEaeJUmSn00rJKI-vygNweAJoCOf9mA7SALQa-P_1uMUoG7EzvSMSNBpV_bQQYc4A=w480-h960-rw" alt="Paperbook"/>
+                <div>
+                    <strong><a href="https://play.google.com/store/apps/details?id=com.s2.reader" target="_blank">Paperbook Reader</a></strong>
+                    <p>Minimalist PDF &amp; EPUB reader for clean, distraction-free reading.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

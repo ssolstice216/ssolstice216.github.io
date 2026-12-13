@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>S²olstice — Design Lab (Old Web Visual Exploration Portal)</title>
+    <style>
+        :root {
+            --bg: #111827;
+            --card-bg: #1f2937;
+            --border: #374151;
+            --accent: #38bdf8;
+            --text: #f3f4f6;
+            --muted: #9ca3af;
+            --font-mono: ui-monospace, SFMono-Regular, Consolas, monospace;
+            --font-sans: system-ui, -apple-system, sans-serif;
+        }
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            font-family: var(--font-sans);
+            font-size: 14px;
+            line-height: 1.6;
+            padding-bottom: 60px;
+        }
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .wrap { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+
+        header.lab-header {
+            padding: 40px 0 24px;
+            border-bottom: 1px solid var(--border);
+            margin-bottom: 32px;
+        }
+        .lab-title { font-size: 32px; font-weight: 900; letter-spacing: -0.03em; color: #ffffff; }
+        .lab-title span { color: var(--accent); }
+        .lab-badge {
+            display: inline-block;
+            background: rgba(56, 189, 248, 0.1);
+            border: 1px solid var(--accent);
+            color: var(--accent);
+            font-family: var(--font-mono);
+            font-size: 11px;
+            padding: 3px 10px;
+            border-radius: 4px;
+            margin-bottom: 12px;
+        }
+
+        .concepts-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+        }
+        @media (max-width: 768px) { .concepts-grid { grid-template-columns: 1fr; } }
+
+        .concept-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .concept-card:hover { border-color: var(--accent); }
+        .concept-meta { font-family: var(--font-mono); font-size: 11px; color: var(--accent); margin-bottom: 4px; }
+        .concept-name { font-size: 20px; font-weight: 700; color: #ffffff; margin-bottom: 8px; }
+        .concept-desc { color: var(--muted); font-size: 13px; margin-bottom: 16px; flex: 1; }
+        .concept-traits {
+            background: rgba(0,0,0,0.3);
+            border: 1px solid rgba(255,255,255,0.05);
+            border-radius: 6px;
+            padding: 10px;
+            font-size: 12px;
+            margin-bottom: 16px;
+        }
+        .concept-traits ul { padding-left: 16px; color: #d1d5db; }
+        .btn-launch {
+            display: inline-block;
+            background: var(--accent);
+            color: #0f172a;
+            font-weight: 800;
+            font-size: 13px;
+            padding: 10px 18px;
+            border-radius: 6px;
+            text-align: center;
+        }
+        .btn-launch:hover { background: #7dd3fc; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <header class="lab-header">
+        <div class="wrap">
+            <span class="lab-badge">PHASE 00.A + 00.B DESIGN LAB PORTAL</span>
+            <h1 class="lab-title">S²olstice <span>Old Web Prototypes</span></h1>
+            <p style="color: var(--muted); max-width: 680px; margin-top: 8px; font-size: 15px;">
+                Exploring six distinct historical web visual identities (1998–2009 era) combining modern engineering with classic Internet soul. Select a prototype below to test in real browser rendering.
+            </p>
+        </div>
+    </header>
+
+    <main class="wrap">
+        <div class="concepts-grid">
+
+            <!-- CONCEPT A -->
+            <div class="concept-card">
+                <div>
+                    <div class="concept-meta">CONCEPT A · REFERENCE ERA: 1999–2006</div>
+                    <div class="concept-name">Japanese Digital Studio</div>
+                    <p class="concept-desc">Inspired by Japanese technology manufacturer catalogues (Sony, Canon, Epson Japan). Features a compact editorial layout, thin 1px borders, cobalt blue/vermilion red accents, and detailed specification matrices.</p>
+                    <div class="concept-traits">
+                        <strong>Key Traits:</strong>
+                        <ul>
+                            <li>Square corners &amp; thin 1px structural grid</li>
+                            <li>Ivory/light gray surface with cobalt blue highlights</li>
+                            <li>Compact camera &amp; optics specification matrix</li>
+                        </ul>
+                    </div>
+                </div>
+                <a href="concept-a/index.html" class="btn-launch">Launch Concept A Prototype ↗</a>
+            </div>
+
+            <!-- CONCEPT B -->
+            <div class="concept-card">
+                <div>
+                    <div class="concept-meta">CONCEPT B · REFERENCE ERA: 2000–2008</div>
+                    <div class="concept-name">Classic Software Portal</div>
+                    <p class="concept-desc">Modeled after early 2000s software download directories (VersionTracker, Softpedia, Tucows). Features category sidebars, blue header bars, information tables, license badges, and classic blue hyperlinks.</p>
+                    <div class="concept-traits">
+                        <strong>Key Traits:</strong>
+                        <ul>
+                            <li>Dense table &amp; category sidebar navigation</li>
+                            <li>Classic blue links, bevel buttons, and license tags</li>
+                            <li>Software directory archive layout</li>
+                        </ul>
+                    </div>
+                </div>
+                <a href="concept-b/index.html" class="btn-launch">Launch Concept B Prototype ↗</a>
+            </div>
+
+            <!-- CONCEPT C -->
+            <div class="concept-card">
+                <div>
+                    <div class="concept-meta">CONCEPT C · REFERENCE ERA: WINDOWS 98 / XP</div>
+                    <div class="concept-name">S²olstice OS Virtual Desktop</div>
+                    <p class="concept-desc">Simulates a classic 1990s desktop operating system environment. Features desktop icons, start taskbar, draggable window controls, and full mobile responsive fallback.</p>
+                    <div class="concept-traits">
+                        <strong>Key Traits:</strong>
+                        <ul>
+                            <li>Teal desktop wallpaper &amp; Start taskbar</li>
+                            <li>Interactive window titlebars (open/close)</li>
+                            <li>Icon-driven desktop navigation</li>
+                        </ul>
+                    </div>
+                </div>
+                <a href="concept-c/index.html" class="btn-launch">Launch Concept C Prototype ↗</a>
+            </div>
+
+            <!-- CONCEPT D -->
+            <div class="concept-card">
+                <div>
+                    <div class="concept-meta">CONCEPT D · REFERENCE ERA: GEOCITIES / NEOCITIES</div>
+                    <div class="concept-name">Indie Internet Corner</div>
+                    <p class="concept-desc">Embraces the handcrafted personal homepage aesthetic of Web 1.0. Features grid paper textures, retro 88x31 web badges, studio notebook entries, and authentic personal studio warmth.</p>
+                    <div class="concept-traits">
+                        <strong>Key Traits:</strong>
+                        <ul>
+                            <li>Handcrafted paper grid &amp; 88x31 web badges</li>
+                            <li>Studio creator notes &amp; personal charm</li>
+                            <li>100% clean &amp; accessible without fake counters</li>
+                        </ul>
+                    </div>
+                </div>
+                <a href="concept-d/index.html" class="btn-launch">Launch Concept D Prototype ↗</a>
+            </div>
+
+            <!-- CONCEPT E -->
+            <div class="concept-card">
+                <div>
+                    <div class="concept-meta">CONCEPT E · REFERENCE ERA: 1997–2005 Y2K</div>
+                    <div class="concept-name">Cyber Y2K Laboratory</div>
+                    <p class="concept-desc">Dark metallic industrial interface inspired by Y2K cyberpunk tools and Winamp skins. Features metallic slate surfaces, chrome frames, cyan/lime accents, and monospace data meters.</p>
+                    <div class="concept-traits">
+                        <strong>Key Traits:</strong>
+                        <ul>
+                            <li>Dark metallic panels with neon cyan/lime accents</li>
+                            <li>Monospace telemetry meters &amp; data blocks</li>
+                            <li>Industrial software module presentation</li>
+                        </ul>
+                    </div>
+                </div>
+                <a href="concept-e/index.html" class="btn-launch">Launch Concept E Prototype ↗</a>
+            </div>
+
+            <!-- CONCEPT F -->
+            <div class="concept-card">
+                <div>
+                    <div class="concept-meta">CONCEPT F · REFERENCE ERA: 2004–2012 WEB 2.0</div>
+                    <div class="concept-name">Frutiger Aero Studio</div>
+                    <p class="concept-desc">Captures the optimistic, glossy Web 2.0 consumer software era. Features soft sky blue gradients, glass reflective cards, pill badges, and friendly accessible typography.</p>
+                    <div class="concept-traits">
+                        <strong>Key Traits:</strong>
+                        <ul>
+                            <li>Soft sky gradients &amp; glossy glass cards</li>
+                            <li>Friendly rounded components &amp; Web 2.0 pills</li>
+                            <li>Restrained reflective visual accents</li>
+                        </ul>
+                    </div>
+                </div>
+                <a href="concept-f/index.html" class="btn-launch">Launch Concept F Prototype ↗</a>
+            </div>
+
+        </div>
+    </main>
+</body>
+</html>

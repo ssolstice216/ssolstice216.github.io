@@ -1,163 +1,135 @@
 <!DOCTYPE html>
-<html class="dark" lang="en">
+<html lang="en">
 <head>
     <meta charset="utf-8"/>
     <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-    <title>Privacy Policy | noteIt</title>
+    <title>Privacy Policy | noteIt Notes</title>
+    <meta name="description" content="Privacy Policy for noteIt Notes application developed by S²olstice Studio."/>
+    <link rel="canonical" href="https://ssolstice.dev/noteit-privacy-policy.html" />
+    <link rel="icon" type="image/webp" href="note.webp"/>
+    <link rel="stylesheet" href="assets/css/portal.css"/>
 
-    <link rel="icon" type="image/webp" href="note.webp">
-    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
-
-    <script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: {
-                        "primary": "#d4af37",
-                        "background-light": "#0b0b0b",
-                        "background-dark": "#0f0f0f",
-                    },
-                    fontFamily: {
-                        "display": ["Space Grotesk", "sans-serif"]
-                    },
-                },
-            },
-        }
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-BVWXG7SHHD"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-BVWXG7SHHD');
     </script>
-    <style>
-        body { font-family: 'Space Grotesk', sans-serif; }
-        .glass-panel {
-            background: rgba(212, 175, 55, 0.04);
-            backdrop-filter: blur(12px);
-            border: 1px solid rgba(212, 175, 55, 0.1);
-        }
-        .prose h2 { color: #ffffff; font-weight: 700; font-size: 1.5rem; margin-top: 2.5rem; margin-bottom: 1rem; }
-        .prose p { color: #94a3b8; line-height: 1.8; margin-bottom: 1.25rem; }
-        .prose ul { list-style-type: disc; padding-left: 1.5rem; color: #94a3b8; margin-bottom: 1.25rem; }
-        .prose li { margin-bottom: 0.5rem; }
-        .prose strong { color: #ffffff; }
-    </style>
 </head>
-<body class="bg-background-dark text-slate-100 overflow-x-hidden">
-    <div class="relative min-h-screen flex flex-col">
-        <!-- Navigation -->
-        <header class="fixed top-0 w-full z-50 bg-background-dark/80 backdrop-blur-md border-b border-primary/10 px-6 py-4 lg:px-20">
-            <div class="max-w-7xl mx-auto flex items-center justify-between">
-                <a href="index.html" class="flex items-center gap-3">
-                    <img src="icon_filroll.webp" alt="Logo" class="w-8 h-8 rounded-lg"/>
-                    <span class="text-2xl font-bold tracking-tight text-white">S²olstice</span>
-                </a>
-                <nav class="hidden md:flex gap-8 text-sm font-medium text-slate-400">
-                    <a href="about.html" class="hover:text-primary transition-colors">About</a>
-                    <a href="help.html" class="hover:text-primary transition-colors">Help</a>
-                    <a href="terms.html" class="hover:text-primary transition-colors">Terms</a>
-                    <a href="privacy.html" class="hover:text-primary transition-colors">Privacy</a>
-                </nav>
-                <a href="https://play.google.com/store/apps/dev?id=4762229976399806756" target="_blank"
-                   class="bg-primary text-background-dark font-bold px-5 py-2 rounded-lg text-sm hover:brightness-110 transition-all">
-                    Play Store
-                </a>
+<body>
+
+    <div class="portal-container">
+        <!-- STUDIO MASTHEAD HEADER -->
+        <header class="portal-header">
+            <div>
+                <a href="index.html" class="portal-brand">S²olstice <span>Studio</span></a>
+                <div class="portal-tagline">INDEPENDENT SOFTWARE DEVELOPER</div>
+            </div>
+            <div style="font-size: 11px; text-align: right;">
+                <a href="https://play.google.com/store/apps/dev?id=4762229976399806756" target="_blank" rel="noopener noreferrer" style="color: #ffcc00; font-weight: bold;">Developer Profile ↗</a>
             </div>
         </header>
 
-        <main class="flex-1 pt-32 pb-20 px-6 lg:px-20">
-            <div class="max-w-4xl mx-auto">
-                <header class="mb-12 border-b border-white/5 pb-8 text-center md:text-left">
-                    <h1 class="text-4xl md:text-6xl font-black mb-4 tracking-tighter">Privacy <span class="text-primary">Policy</span></h1>
-                    <p class="text-slate-500 font-mono text-sm uppercase tracking-widest">Last updated: December 2025</p>
-                </header>
+        <!-- BREADCRUMB / FILTER BAR -->
+        <div class="portal-filter-bar">
+            <div style="font-size: 11px;">
+                <a href="index.html">Home</a> &raquo; <a href="privacy.html">Privacy</a> &raquo; <strong>noteIt Privacy Policy</strong>
+            </div>
+            <div class="cat-tabs-row">
+                <a href="index.html" class="cat-tab-btn">Software Directory</a>
+                <a href="about.html" class="cat-tab-btn">About Studio</a>
+                <a href="help.html" class="cat-tab-btn">Help Center</a>
+                <a href="terms.html" class="cat-tab-btn">Terms</a>
+                <a href="privacy.html" class="cat-tab-btn active">Privacy</a>
+            </div>
+        </div>
 
-                <div class="glass-panel p-8 md:p-12 rounded-[2.5rem] prose prose-invert max-w-none">
-                    <p>
-                        Welcome to noteIt. This Privacy Policy explains how we collect,
-                        use, and protect your information when you use our application.
+        <!-- PORTAL GRID (SIDEBAR + CONTENT) -->
+        <div class="portal-grid">
+            <!-- SIDEBAR -->
+            <aside class="portal-sidebar">
+                <div class="sidebar-box">
+                    <div class="sidebar-box-head">App Meta</div>
+                    <div class="sidebar-box-body" style="font-size: 10px; color: #444;">
+                        <strong>App Title:</strong> noteIt Notes<br/>
+                        <strong>Package:</strong> com.ssolstice.noteit<br/>
+                        <strong>Account Deletion:</strong> <a href="noteit-account-deletion.html">Deletion Portal ↗</a>
+                    </div>
+                </div>
+
+                <div class="sidebar-box">
+                    <div class="sidebar-box-head">Studio Badges</div>
+                    <div class="sidebar-box-body">
+                        <div class="web-badge-container">
+                            <div class="web-badge badge-indie">INDIE STUDIO</div>
+                            <div class="web-badge badge-vietnam">MADE IN VN 🇻🇳</div>
+                            <div class="web-badge badge-android">ANDROID READY</div>
+                            <div class="web-badge badge-handmade">HANDMADE WEB</div>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- MAIN CONTENT -->
+            <main class="portal-main">
+                <div class="section-title-bar" style="margin-top: 0;">
+                    <span>PRIVACY POLICY — NOTEIT NOTES</span>
+                    <span style="font-weight: normal; font-size: 11px; color: #555;">Effective Date: December 2025</span>
+                </div>
+
+                <div style="background: #ffffff; border: 1px solid var(--portal-border); padding: 16px; font-size: 12px; line-height: 1.6;">
+                    <p style="margin-bottom: 12px;">
+                        Welcome to noteIt. This Privacy Policy explains how we collect, use, and protect your information when you use our application.
                     </p>
 
-                    <h2>1. Information We Collect</h2>
-                    <ul>
+                    <h3 style="font-size: 14px; color: var(--portal-header-blue); border-bottom: 1px solid #e8e8e0; padding-bottom: 4px; margin-top: 18px; margin-bottom: 8px;">
+                        1. Information We Collect
+                    </h3>
+                    <ul style="padding-left: 18px; margin-bottom: 14px;">
                         <li><strong>User-Provided Content</strong>: notes, drawings, images, and any customizations you save.</li>
                         <li><strong>Device Information</strong>: device model, OS version, language, and app version.</li>
                         <li><strong>Usage Data</strong>: interactions with notes, widgets, and sync features.</li>
                         <li><strong>Crash Reports</strong>: used to improve performance and reliability.</li>
                     </ul>
 
-                    <h2>2. How We Use Your Information</h2>
-                    <ul>
-                        <li>Provide and improve app functionality.</li>
-                        <li>Sync your content across devices (if cloud sync is enabled).</li>
-                        <li>Personalize features and monitor for fraudulent activities.</li>
-                    </ul>
-
-                    <h2>3. Data Storage & Security</h2>
-                    <p>
-                        Your data is stored securely using industry-standard encryption. Content may be stored
-                        locally on your device or in cloud storage if you enable cloud backup.
+                    <h3 style="font-size: 14px; color: var(--portal-header-blue); border-bottom: 1px solid #e8e8e0; padding-bottom: 4px; margin-top: 18px; margin-bottom: 8px;">
+                        2. How We Use Your Information &amp; Data Storage
+                    </h3>
+                    <p style="margin-bottom: 8px;">
+                        Your data is stored securely using industry-standard encryption. Content may be stored locally on your device or in cloud storage if you enable cloud backup.
                     </p>
-                    <p><strong>We do not sell your personal data under any circumstances.</strong></p>
+                    <p style="margin-bottom: 14px;"><strong>We do not sell your personal data under any circumstances.</strong></p>
 
-                    <h2>4. Third-Party Services</h2>
-                    <p>
-                        Our app may use services like <strong>Google Play Billing</strong>, <strong>Firebase</strong>, and <strong>AdMob</strong>. These services operate according to their respective privacy policies.
+                    <h3 style="font-size: 14px; color: var(--portal-header-blue); border-bottom: 1px solid #e8e8e0; padding-bottom: 4px; margin-top: 18px; margin-bottom: 8px;">
+                        3. Account &amp; Data Deletion
+                    </h3>
+                    <p style="margin-bottom: 14px;">
+                        Users can request complete deletion of their account and associated data at any time via our dedicated <a href="noteit-account-deletion.html">Account &amp; Data Deletion Portal</a>.
                     </p>
 
-                    <h2>5. Children's Privacy</h2>
+                    <h3 style="font-size: 14px; color: var(--portal-header-blue); border-bottom: 1px solid #e8e8e0; padding-bottom: 4px; margin-top: 18px; margin-bottom: 8px;">
+                        4. Contact Us
+                    </h3>
                     <p>
-                        This app is not intended for children under 13, and we do not knowingly collect personal information from minors.
-                    </p>
-
-                    <h2>6. Contact Us</h2>
-                    <p>
-                        If you have any questions regarding this Privacy Policy, please contact us at:
-                        <br/>
-                        <strong class="text-white">Email:</strong> <a href="mailto:ssolstice216@gmail.com" class="text-primary hover:underline">ssolstice216@gmail.com</a>
+                        If you have questions regarding this Privacy Policy, contact us at: <a href="mailto:ssolstice216@gmail.com">ssolstice216@gmail.com</a>
                     </p>
                 </div>
+            </main>
+        </div>
+
+        <!-- PORTAL FOOTER -->
+        <footer class="portal-footer">
+            <div>
+                © 2026 S²olstice Studio. All Rights Reserved. Hosted on GitHub Pages.
             </div>
-        </main>
-
-        <!-- Footer -->
-        <footer class="border-t border-primary/10 px-6 py-20 lg:px-20 bg-background-dark">
-            <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 text-left">
-                <div class="md:col-span-2">
-                    <div class="flex items-center gap-3 text-primary mb-8">
-                        <img src="icon_filroll.webp" alt="Logo" class="w-10 h-10 rounded-lg"/>
-                        <span class="text-3xl font-bold tracking-tighter text-white">S²olstice</span>
-                    </div>
-                    <p class="text-slate-400 max-w-sm leading-relaxed">
-                        Independent software studio dedicated to building high-quality Android
-                        experiences with a focus on design and professional utility.
-                    </p>
-                </div>
-                <div>
-                    <h4 class="text-white font-bold mb-6">Explore</h4>
-                    <ul class="space-y-4 text-sm text-slate-500">
-                        <li><a href="about.html" class="hover:text-primary transition-colors">About
-                            Studio</a></li>
-                        <li><a href="help.html" class="hover:text-primary transition-colors">Help
-                            Center</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h4 class="text-white font-bold mb-6">Contact</h4>
-                    <ul class="space-y-4 text-sm text-slate-500">
-                        <li><a href="mailto:ssolstice216@gmail.com"
-                               class="hover:text-primary transition-colors">Email Support</a></li>
-                        <li><a href="https://web.telegram.org/k/#@S2olstice" target="_blank"
-                               class="hover:text-primary transition-colors">Telegram</a></li>
-                        <li><a href="https://www.linkedin.com/company/ssolstice/" target="_blank"
-                               class="hover:text-primary transition-colors">LinkedIn</a></li>
-                    </ul>
-                </div>
-            </div>
-            <div class="max-w-7xl mx-auto mt-20 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-600">
-                <p>© 2026 S²olstice Studio. All Rights Reserved.</p>
-                <div class="flex gap-6 text-sm">
-                    <a href="terms.html" class="hover:text-white">Terms</a>
-                    <a href="privacy.html" class="hover:text-white">Privacy</a>
-                </div>
-            </div>
+            <nav>
+                <a href="about.html">About Studio</a> |
+                <a href="help.html">Help Center</a> |
+                <a href="terms.html">Terms of Service</a> |
+                <a href="privacy.html">Privacy Policy</a>
+            </nav>
         </footer>
     </div>
 </body>
