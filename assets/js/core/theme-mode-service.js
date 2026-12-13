@@ -24,11 +24,12 @@
         const targetMode = (mode === 'dark' || mode === 'light') ? mode : getSystemPreference();
         document.documentElement.setAttribute('data-theme', targetMode);
 
-        // Update toggle button text if available
+        // Update toggle element icon + text if available
         const toggleBtn = document.getElementById('theme-toggle-btn');
         if (toggleBtn) {
-            toggleBtn.innerHTML = targetMode === 'dark' ? '☀️ Light Mode' : '🌙 Dark Mode';
-            toggleBtn.setAttribute('aria-label', `Switch to ${targetMode === 'dark' ? 'light' : 'dark'} mode`);
+            toggleBtn.innerHTML = targetMode === 'dark' ? '☀️ Light' : '🌙 Dark';
+            toggleBtn.setAttribute('title', `Switch to ${targetMode === 'dark' ? 'Light' : 'Dark'} Mode`);
+            toggleBtn.setAttribute('aria-label', `Switch to ${targetMode === 'dark' ? 'Light' : 'Dark'} Mode`);
         }
         return targetMode;
     }
