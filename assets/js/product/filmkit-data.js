@@ -8,7 +8,7 @@
         category: "film",
         pricing: "FREE / PRO",
         tagClass: "tag-freepro",
-        icon: "icon_filroll.webp",
+        icon: "icon_filmkit.svg",
         googlePlayUrl: "https://play.google.com/store/apps/dev?id=4762229976399806756",
         headline: "BUILD YOUR CAMERA. FIND YOUR FILM.",
         subhead: "A photography-first mobile instrument combining modular camera bodies, optical lenses, classic film emulsions, and authentic chemistry.",

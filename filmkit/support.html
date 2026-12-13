@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="description" content="Technical support, user guides, and FAQs for FILMKIT — Modular Analog Film Camera for Android."/>
+    <title>Support &amp; FAQ — FILMKIT Analog Camera</title>
+    <link rel="icon" type="image/webp" href="../icon_filroll.webp"/>
+    <link rel="stylesheet" href="assets/fonts/fonts.css"/>
+    <link rel="stylesheet" href="../assets/css/portal.css"/>
+
+    <!-- CORE ARCHITECTURE MODULES -->
+    <script src="../assets/js/core/data-validator.js"></script>
+    <script src="../assets/js/core/app-repository.js"></script>
+    <script src="../assets/js/core/category-service.js"></script>
+    <script src="../assets/js/core/search-engine.js"></script>
+    <script src="../assets/js/core/filter-engine.js"></script>
+    <script src="../assets/js/core/sort-engine.js"></script>
+    <script src="../assets/js/core/style-registry.js"></script>
+    <script src="../assets/js/core/preferences.js"></script>
+
+    <!-- PRODUCT ENGINE -->
+    <script src="../assets/js/product/product-engine.js"></script>
+
+    <style>
+        .fk-info-container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 28px 32px;
+            background-color: var(--portal-surface);
+            border: 1px solid var(--portal-border);
+            border-radius: var(--portal-radius);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            font-family: var(--filmkit-font-family) !important;
+            font-size: 16px;
+            line-height: 1.7;
+        }
+
+        @media (max-width: 640px) {
+            .fk-info-container {
+                font-size: 15px;
+                padding: 20px 18px;
+            }
+        }
+
+        .fk-header-brand {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 24px;
+            border-bottom: 1px solid var(--portal-border);
+            padding-bottom: 16px;
+        }
+
+        .fk-brand-icon {
+            width: 44px;
+            height: 44px;
+            border: none;
+            object-fit: contain;
+        }
+
+        .fk-brand-title {
+            font-family: var(--filmkit-font-family);
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--portal-text);
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+
+        .fk-brand-sub {
+            font-family: var(--filmkit-font-family);
+            font-size: 12px;
+            font-weight: 400;
+            color: var(--portal-muted);
+            letter-spacing: 0.02em;
+        }
+
+        .fk-info-h1 {
+            font-family: var(--filmkit-font-family);
+            font-size: 40px;
+            font-weight: 600;
+            color: var(--portal-text);
+            letter-spacing: -0.035em;
+            margin-bottom: 8px;
+        }
+
+        @media (max-width: 640px) {
+            .fk-info-h1 {
+                font-size: 30px;
+            }
+        }
+
+        .fk-info-h2 {
+            font-family: var(--filmkit-font-family);
+            font-size: 18px;
+            font-weight: 600;
+            color: var(--portal-header-blue);
+            letter-spacing: -0.02em;
+            margin-top: 28px;
+            margin-bottom: 10px;
+            border-bottom: 1px dashed var(--portal-border);
+            padding-bottom: 4px;
+        }
+
+        .fk-faq-q {
+            font-family: var(--filmkit-font-family);
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--portal-text);
+            margin-top: 16px;
+            margin-bottom: 4px;
+        }
+
+        .fk-minimal-footer {
+            font-family: var(--filmkit-font-family);
+            padding-top: 18px;
+            margin-top: 36px;
+            text-align: center;
+            font-size: 13px;
+            font-weight: 400;
+            color: var(--portal-muted);
+            border-top: 1px solid var(--portal-border);
+        }
+
+        .fk-footer-nav {
+            margin-bottom: 8px;
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="fk-info-container">
+        <!-- BRAND HEADER -->
+        <header class="fk-header-brand">
+            <img src="../icon_filmkit.svg" alt="FILMKIT" class="fk-brand-icon"/>
+            <div>
+                <div class="fk-brand-title">FILMKIT</div>
+                <div class="fk-brand-sub">Analog Camera</div>
+            </div>
+        </header>
+
+        <main>
+            <h1 class="fk-info-h1">Support &amp; FAQ</h1>
+            <p>
+                Welcome to the official FILMKIT support page. Below you will find answers to frequently asked questions regarding modular camera selection, storage permissions, and technical troubleshooting.
+            </p>
+
+            <h2 class="fk-info-h2">Frequently Asked Questions</h2>
+
+            <div class="fk-faq-q">Q: How do I select camera bodies, lenses, and film stocks in FILMKIT?</div>
+            <p>A: Inside the camera viewfinder interface, tap the optical module icon at the bottom of the screen to switch between 12 physical camera bodies, 32 optical lenses, and 100 chemical film emulsions.</p>
+
+            <div class="fk-faq-q">Q: Where are my captured photos saved on my Android device?</div>
+            <p>A: Photos captured with FILMKIT are saved directly to your device's primary Photo Gallery inside the <code>Pictures/FILMKIT</code> folder.</p>
+
+            <div class="fk-faq-q">Q: Does FILMKIT require an active internet connection to take photos?</div>
+            <p>A: No. FILMKIT processes 100% of photos locally on-device and operates fully offline without internet connection requirements.</p>
+
+            <div class="fk-faq-q">Q: How do I restore my PRO purchase or report a bug?</div>
+            <p>A: Purchases are linked to your Google Play account and restore automatically when signed into the Play Store. If you encounter any technical issue, email our support team directly with your device model.</p>
+
+            <h2 class="fk-info-h2">Contact Support</h2>
+            <p>
+                Need technical assistance or want to suggest a new film stock or lens profile?<br/>
+                Email Support: <a href="mailto:ssolstice216@gmail.com"><strong>ssolstice216@gmail.com</strong></a>
+            </p>
+        </main>
+
+        <!-- MINIMAL FOOTER -->
+        <footer class="fk-minimal-footer">
+            <nav class="fk-footer-nav">
+                <a href="index.html">← Back to FILMKIT</a> |
+                <a href="privacy.html">Privacy Policy</a>
+            </nav>
+            <div>© 2026 FILMKIT Project. All rights reserved.</div>
+        </footer>
+    </div>
+
+</body>
+</html>

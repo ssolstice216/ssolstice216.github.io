@@ -1,0 +1,110 @@
+[
+  {
+    "id": "photo-01",
+    "src": "assets/photography/demo/photo-01.webp",
+    "sourceUrl": "https://unsplash.com/photos/golden-hour-sea",
+    "category": "Golden Hour",
+    "photographer": "Unsplash Community",
+    "license": "Unsplash License (Free Commercial Use)",
+    "alt": "FILMKIT Demo Photograph — Golden Hour Coast",
+    "width": 1200,
+    "height": 800,
+    "isDemo": true
+  },
+  {
+    "id": "photo-02",
+    "src": "assets/photography/demo/photo-02.webp",
+    "sourceUrl": "https://unsplash.com/photos/tungsten-night-city",
+    "category": "Tungsten Night",
+    "photographer": "Unsplash Community",
+    "license": "Unsplash License (Free Commercial Use)",
+    "alt": "FILMKIT Demo Photograph — Tungsten City Night",
+    "width": 1200,
+    "height": 800,
+    "isDemo": true
+  },
+  {
+    "id": "photo-03",
+    "src": "assets/photography/demo/photo-03.webp",
+    "sourceUrl": "https://unsplash.com/photos/street-photography",
+    "category": "Street Photography",
+    "photographer": "Unsplash Community",
+    "license": "Unsplash License (Free Commercial Use)",
+    "alt": "FILMKIT Demo Photograph — Street Perspective",
+    "width": 1200,
+    "height": 800,
+    "isDemo": true
+  },
+  {
+    "id": "photo-04",
+    "src": "assets/photography/demo/photo-04.webp",
+    "sourceUrl": "https://unsplash.com/photos/black-and-white-film",
+    "category": "Monochrome B&W",
+    "photographer": "Unsplash Community",
+    "license": "Unsplash License (Free Commercial Use)",
+    "alt": "FILMKIT Demo Photograph — Black and White Mono",
+    "width": 1200,
+    "height": 800,
+    "isDemo": true
+  },
+  {
+    "id": "photo-05",
+    "src": "assets/photography/demo/photo-05.webp",
+    "sourceUrl": "https://unsplash.com/photos/pastel-film-mountains",
+    "category": "Pastel Film",
+    "photographer": "Unsplash Community",
+    "license": "Unsplash License (Free Commercial Use)",
+    "alt": "FILMKIT Demo Photograph — Pastel Mountain Vista",
+    "width": 1200,
+    "height": 800,
+    "isDemo": true
+  },
+  {
+    "id": "photo-06",
+    "src": "assets/photography/demo/photo-06.webp",
+    "sourceUrl": "https://unsplash.com/photos/analog-landscape-forest",
+    "category": "Analog Landscape",
+    "photographer": "Unsplash Community",
+    "license": "Unsplash License (Free Commercial Use)",
+    "alt": "FILMKIT Demo Photograph — Forest Landscape",
+    "width": 1200,
+    "height": 800,
+    "isDemo": true
+  },
+  {
+    "id": "photo-07",
+    "src": "assets/photography/demo/photo-07.webp",
+    "sourceUrl": "https://unsplash.com/photos/vintage-car-film",
+    "category": "Classic Automotive",
+    "photographer": "Unsplash Community",
+    "license": "Unsplash License (Free Commercial Use)",
+    "alt": "FILMKIT Demo Photograph — Vintage Sports Car",
+    "width": 1200,
+    "height": 800,
+    "isDemo": true
+  },
+  {
+    "id": "photo-08",
+    "src": "assets/photography/demo/photo-08.webp",
+    "sourceUrl": "https://unsplash.com/photos/cinematic-night",
+    "category": "Cinematic Night",
+    "photographer": "Unsplash Community",
+    "license": "Unsplash License (Free Commercial Use)",
+    "alt": "FILMKIT Demo Photograph — Cinematic City Lights",
+    "width": 1200,
+    "height": 800,
+    "isDemo": true
+  },
+  {
+    "id": "photo-09",
+    "src": "assets/photography/demo/photo-09.webp",
+    "sourceUrl": "https://unsplash.com/photos/everyday-moments",
+    "category": "Everyday Moments",
+    "photographer": "Unsplash Community",
+    "license": "Unsplash License (Free Commercial Use)",
+    "alt": "FILMKIT Demo Photograph — Everyday Life",
+    "width": 1200,
+    "height": 800,
+    "isDemo": true
+  }
+]
