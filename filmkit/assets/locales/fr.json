@@ -1,0 +1,26 @@
+{
+  "brand": {
+    "title": "FILMKIT",
+    "subtitle": "Appareil Photo Argentique"
+  },
+  "hero": {
+    "headlineFirst": "Créez votre appareil.",
+    "headlineSecond": "Trouvez votre film.",
+    "description": "Combinez 24 boîtiers, 64 objectifs, 100 films et 40 filtres pour composer votre propre style photographique.",
+    "purchaseMessage": "Achat unique. Sans abonnement.",
+    "downloadAction": "Disponible sur Google Play ↗"
+  },
+  "footer": {
+    "privacy": "Politique de confidentialité",
+    "support": "Support technique",
+    "copyright": "© 2026 FILMKIT Project. Tous droits réservés.",
+    "language": "Langue:"
+  },
+  "viewer": {
+    "close": "Fermer",
+    "previous": "Photo précédente",
+    "next": "Photo suivante",
+    "zoomIn": "Agrandir",
+    "zoomOut": "Réduire"
+  }
+}

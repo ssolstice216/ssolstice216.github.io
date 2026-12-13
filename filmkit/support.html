@@ -22,6 +22,12 @@
     <!-- PRODUCT ENGINE -->
     <script src="../assets/js/product/product-engine.js"></script>
 
+    <!-- LOCALIZATION ENGINE (18 LOCALES) -->
+    <script src="assets/js/i18n/locale-registry.js"></script>
+    <script src="assets/js/i18n/locale-preferences.js"></script>
+    <script src="assets/js/i18n/localization-service.js"></script>
+    <script src="assets/js/i18n/language-selector.js"></script>
+
     <style>
         .fk-info-container {
             max-width: 800px;
@@ -172,13 +178,17 @@
             </p>
         </main>
 
-        <!-- MINIMAL FOOTER -->
+        <!-- MINIMAL FOOTER WITH COMPACT LANGUAGE SELECTOR -->
         <footer class="fk-minimal-footer">
             <nav class="fk-footer-nav">
-                <a href="index.html">← Back to FILMKIT</a> |
-                <a href="privacy.html">Privacy Policy</a>
+                <a href="index.html">← Back to FILMKIT</a> ·
+                <a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a> ·
+                <span>
+                    <label for="fk-language-select" data-i18n="footer.language" style="margin-right: 4px;">Language:</label>
+                    <select id="fk-language-select" class="skin-select" style="font-size: 11px; padding: 2px 6px;"></select>
+                </span>
             </nav>
-            <div>© 2026 FILMKIT Project. All rights reserved.</div>
+            <div data-i18n="footer.copyright">© 2026 FILMKIT Project. All rights reserved.</div>
         </footer>
     </div>
 

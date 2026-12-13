@@ -1,0 +1,26 @@
+{
+  "brand": {
+    "title": "FILMKIT",
+    "subtitle": "アナログフィルムカメラ"
+  },
+  "hero": {
+    "headlineFirst": "カメラを組み立てる。",
+    "headlineSecond": "理想のフィルムを見つける。",
+    "description": "24種類のカメラボディ、64種類のレンズ、100種類のフィルム、40種類のフィルターを組み合わせて、あなただけの表現を。",
+    "purchaseMessage": "買い切り型アプリ。サブスクリプション不要。",
+    "downloadAction": "Google Play で入手 ↗"
+  },
+  "footer": {
+    "privacy": "プライバシーポリシー",
+    "support": "サポート",
+    "copyright": "© 2026 FILMKIT Project. All rights reserved.",
+    "language": "言語:"
+  },
+  "viewer": {
+    "close": "閉じる",
+    "previous": "前の写真",
+    "next": "次の写真",
+    "zoomIn": "拡大",
+    "zoomOut": "縮小"
+  }
+}

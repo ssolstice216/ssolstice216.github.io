@@ -1,0 +1,26 @@
+{
+  "brand": {
+    "title": "FILMKIT",
+    "subtitle": "底片模擬相機"
+  },
+  "hero": {
+    "headlineFirst": "打造你的專屬相機。",
+    "headlineSecond": "尋找你的底片質感。",
+    "description": "結合 24 款相機機身、64 款鏡頭、100 款底片與 40 款濾鏡，自由組合出完全屬於你的獨特風格。",
+    "purchaseMessage": "一次性購買。無訂閱費用。",
+    "downloadAction": "在 Google Play 下載 ↗"
+  },
+  "footer": {
+    "privacy": "隱私權政策",
+    "support": "技術支援",
+    "copyright": "© 2026 FILMKIT Project. 保留所有權利。",
+    "language": "語言:"
+  },
+  "viewer": {
+    "close": "關閉",
+    "previous": "上一張照片",
+    "next": "下一張照片",
+    "zoomIn": "放大",
+    "zoomOut": "縮小"
+  }
+}

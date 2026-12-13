@@ -1,0 +1,26 @@
+{
+  "brand": {
+    "title": "FILMKIT",
+    "subtitle": "Fotocamera Analogica"
+  },
+  "hero": {
+    "headlineFirst": "Crea la tua fotocamera.",
+    "headlineSecond": "Trova la tua pellicola.",
+    "description": "Combina 24 corpi macchina, 64 obiettivi, 100 pellicole e 40 filtri per creare uno stile unico e personale.",
+    "purchaseMessage": "Acquisto singolo. Nessun abbonamento.",
+    "downloadAction": "Disponibile su Google Play ↗"
+  },
+  "footer": {
+    "privacy": "Informativa sulla privacy",
+    "support": "Supporto tecnico",
+    "copyright": "© 2026 Progetto FILMKIT. Tutti i diritti riservati.",
+    "language": "Lingua:"
+  },
+  "viewer": {
+    "close": "Chiudi",
+    "previous": "Foto precedente",
+    "next": "Foto successiva",
+    "zoomIn": "Ingrandisci",
+    "zoomOut": "Riduci"
+  }
+}

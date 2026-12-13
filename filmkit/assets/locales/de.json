@@ -1,0 +1,26 @@
+{
+  "brand": {
+    "title": "FILMKIT",
+    "subtitle": "Analoge Filmkamera"
+  },
+  "hero": {
+    "headlineFirst": "Bauen Sie Ihre Kamera.",
+    "headlineSecond": "Finden Sie Ihren Film.",
+    "description": "Kombinieren Sie 24 Kameragehäuse, 64 Objektive, 100 Filme und 40 Filter für Ihren ganz persönlichen Look.",
+    "purchaseMessage": "Einmaliger Kauf. Kein Abonnement.",
+    "downloadAction": "Bei Google Play laden ↗"
+  },
+  "footer": {
+    "privacy": "Datenschutzrichtlinie",
+    "support": "Kundensupport",
+    "copyright": "© 2026 FILMKIT Project. Alle Rechte vorbehalten.",
+    "language": "Sprache:"
+  },
+  "viewer": {
+    "close": "Schließen",
+    "previous": "Vorheriges Foto",
+    "next": "Nächstes Foto",
+    "zoomIn": "Vergrößern",
+    "zoomOut": "Verkleinern"
+  }
+}

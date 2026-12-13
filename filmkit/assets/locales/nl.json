@@ -1,0 +1,26 @@
+{
+  "brand": {
+    "title": "FILMKIT",
+    "subtitle": "Analoge Filmcamera"
+  },
+  "hero": {
+    "headlineFirst": "Bouw je eigen camera.",
+    "headlineSecond": "Vind jouw filmstijl.",
+    "description": "Combineer 24 camerabodys, 64 lenzen, 100 films en 40 filters om je eigen unieke fotografielook te creëren.",
+    "purchaseMessage": "Eenmalige aankoop. Geen abonnement.",
+    "downloadAction": "Download op Google Play ↗"
+  },
+  "footer": {
+    "privacy": "Privacybeleid",
+    "support": "Ondersteuning",
+    "copyright": "© 2026 FILMKIT Project. Alle rechten voorbehouden.",
+    "language": "Taal:"
+  },
+  "viewer": {
+    "close": "Sluiten",
+    "previous": "Vorige foto",
+    "next": "Volgende foto",
+    "zoomIn": "Inzoomen",
+    "zoomOut": "Uitzoomen"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "brand": {
+    "title": "FILMKIT",
+    "subtitle": "Kamera Film Analog"
+  },
+  "hero": {
+    "headlineFirst": "Rakit kameramuเอง.",
+    "headlineSecond": "Temukan karakter filmmu.",
+    "description": "Kombinasikan 24 bodi kamera, 64 lensa, 100 stok film, dan 40 filter untuk menciptakan gaya foto unik milikmu.",
+    "purchaseMessage": "Sekali bayar. Tanpa biaya langganan.",
+    "downloadAction": "Dapatkan di Google Play ↗"
+  },
+  "footer": {
+    "privacy": "Kebijakan Privasi",
+    "support": "Dukungan Teknis",
+    "copyright": "© 2026 Proyek FILMKIT. Hak cipta dilindungi undang-undang.",
+    "language": "Bahasa:"
+  },
+  "viewer": {
+    "close": "Tutup",
+    "previous": "Foto sebelumnya",
+    "next": "Foto berikutnya",
+    "zoomIn": "Perbesar",
+    "zoomOut": "Perkecil"
+  }
+}

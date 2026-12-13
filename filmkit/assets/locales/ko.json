@@ -1,0 +1,26 @@
+{
+  "brand": {
+    "title": "FILMKIT",
+    "subtitle": "아날로그 필름 카메라"
+  },
+  "hero": {
+    "headlineFirst": "나만의 카메라를 조립하세요.",
+    "headlineSecond": "나만의 필름을 발견하세요.",
+    "description": "24개의 카메라 바디, 64개의 렌즈, 100개의 필름, 40개의 필터를 조합하여 나만의 독창적인 스타일을 만드세요.",
+    "purchaseMessage": "일회성 구매. 구독료 없음.",
+    "downloadAction": "Google Play에서 다운로드 ↗"
+  },
+  "footer": {
+    "privacy": "개인정보 처리방침",
+    "support": "지원 센터",
+    "copyright": "© 2026 FILMKIT Project. All rights reserved.",
+    "language": "언어:"
+  },
+  "viewer": {
+    "close": "닫기",
+    "previous": "이전 사진",
+    "next": "다음 사진",
+    "zoomIn": "확대",
+    "zoomOut": "축소"
+  }
+}

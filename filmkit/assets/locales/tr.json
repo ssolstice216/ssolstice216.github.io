@@ -1,0 +1,26 @@
+{
+  "brand": {
+    "title": "FILMKIT",
+    "subtitle": "Analog Film Kamerası"
+  },
+  "hero": {
+    "headlineFirst": "Kameranı tasarla.",
+    "headlineSecond": "Filmini keşfet.",
+    "description": "24 kamera gövdesi, 64 lens, 100 film ve 40 filtreyi birleştirerek tamamen sana özel bir tarz oluştur.",
+    "purchaseMessage": "Tek seferlik satın alma. Abonelik yok.",
+    "downloadAction": "Google Play'den İndir ↗"
+  },
+  "footer": {
+    "privacy": "Gizlilik Politikası",
+    "support": "Destek",
+    "copyright": "© 2026 FILMKIT Projesi. Tüm hakları saklıdır.",
+    "language": "Dil:"
+  },
+  "viewer": {
+    "close": "Kapat",
+    "previous": "Önceki fotoğraf",
+    "next": "Sonraki fotoğraf",
+    "zoomIn": "Yakınlaştır",
+    "zoomOut": "Uzaklaştır"
+  }
+}

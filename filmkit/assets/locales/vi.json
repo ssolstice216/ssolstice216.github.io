@@ -1,0 +1,26 @@
+{
+  "brand": {
+    "title": "FILMKIT",
+    "subtitle": "Máy ảnh Film Analog"
+  },
+  "hero": {
+    "headlineFirst": "Xây dựng máy ảnh của bạn.",
+    "headlineSecond": "Khám phá phong cách film riêng.",
+    "description": "Kết hợp 24 thân máy, 64 ống kính, 100 cuộn film và 40 kính lọc để tạo ra góc nhìn độc bản của riêng bạn.",
+    "purchaseMessage": "Thanh toán một lần. Không đăng ký thuê bao.",
+    "downloadAction": "Tải trên Google Play ↗"
+  },
+  "footer": {
+    "privacy": "Chính sách riêng tư",
+    "support": "Hỗ trợ kỹ thuật",
+    "copyright": "© 2026 Dự án FILMKIT. Đã đăng ký bản quyền.",
+    "language": "Ngôn ngữ:"
+  },
+  "viewer": {
+    "close": "Đóng",
+    "previous": "Bức ảnh trước",
+    "next": "Bức ảnh tiếp theo",
+    "zoomIn": "Phóng to",
+    "zoomOut": "Thu nhỏ"
+  }
+}
