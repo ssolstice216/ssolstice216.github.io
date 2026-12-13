@@ -67,17 +67,19 @@
 
         .fk-brand-title {
             font-family: var(--filmkit-font-family);
-            font-size: 20px;
+            font-size: 28px;
             font-weight: 700;
             color: var(--portal-text);
             letter-spacing: 0.08em;
             text-transform: uppercase;
+            line-height: 1;
         }
 
-        .fk-brand-sub {
-            font-family: var(--filmkit-font-family);
-            font-size: 12px;
-            font-weight: 400;
+        @media (max-width: 640px) {
+            .fk-brand-title {
+                font-size: 24px;
+            }
+        }
             color: var(--portal-muted);
             letter-spacing: 0.02em;
         }
@@ -145,7 +147,6 @@
             <img src="../icon_filmkit.svg" alt="FILMKIT" class="fk-brand-icon"/>
             <div>
                 <div class="fk-brand-title">FILMKIT</div>
-                <div class="fk-brand-sub">Analog Camera</div>
             </div>
         </header>
 
