@@ -369,7 +369,7 @@ img {
 }
 
 @media (min-width: 769px) {
-  .portal-sidebar {
+  .portal-grid > .portal-sidebar {
     position: sticky;
     top: 12px;
     align-self: flex-start;
@@ -377,7 +377,7 @@ img {
     overflow-y: auto;
     order: 1;
   }
-  .portal-main {
+  .portal-grid > .portal-main {
     order: 2;
   }
 }
@@ -387,10 +387,10 @@ img {
     display: flex;
     flex-direction: column;
   }
-  .portal-main {
+  .portal-grid > .portal-main {
     order: 1; /* Software Directory appears FIRST on Mobile right below Search! */
   }
-  .portal-sidebar {
+  .portal-grid > .portal-sidebar {
     order: 2; /* Sidebar modules appear AFTER the directory on Mobile */
     border-right: none;
     border-top: 1px solid var(--portal-border);
@@ -711,6 +711,7 @@ img {
   text-align: center;
   font-size: 10px;
   color: var(--portal-muted);
+  order: 99;
 }
 
 .portal-footer nav {

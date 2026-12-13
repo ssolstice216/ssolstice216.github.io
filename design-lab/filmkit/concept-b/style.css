@@ -1,0 +1,161 @@
+/* FILMKIT CONCEPT B — JAPANESE CAMERA CATALOGUE STYLESHEET */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #F5F5F0;
+  color: #222222;
+  font-family: "Hiragino Kaku Gothic ProN", Meiryo, Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  line-height: 1.5;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  color: #003399;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #CC0000;
+  text-decoration: underline;
+}
+
+.jp-top-line {
+  height: 3px;
+  background-color: #CC0000;
+  width: 100%;
+}
+
+.jp-container {
+  max-width: 1140px;
+  margin: 0 auto;
+  background-color: #FFFFFF;
+  border-left: 1px solid #DDDDDD;
+  border-right: 1px solid #DDDDDD;
+  padding: 0 24px 32px;
+}
+
+/* HEADER */
+.jp-header {
+  padding: 20px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #E5E5E0;
+}
+
+.jp-brand h1 {
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #222222;
+  margin: 0;
+}
+
+.jp-brand h1 span {
+  color: #CC0000;
+}
+
+.jp-tagline {
+  font-size: 10px;
+  color: #666666;
+  letter-spacing: 1px;
+  margin-top: 2px;
+}
+
+/* HERO */
+.jp-hero {
+  padding: 40px 0;
+  background: linear-gradient(135deg, #F5F5F0 0%, #E8E8E2 100%);
+  border-bottom: 1px solid #DDDDDD;
+  margin: 0 -24px 32px;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+.jp-hero-num {
+  font-size: 11px;
+  font-weight: bold;
+  color: #CC0000;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.jp-hero-title {
+  font-size: 36px;
+  font-weight: bold;
+  color: #222222;
+  letter-spacing: -0.5px;
+  line-height: 1.15;
+  margin-bottom: 12px;
+}
+
+.jp-hero-desc {
+  font-size: 14px;
+  color: #555555;
+  max-width: 620px;
+  margin-bottom: 24px;
+}
+
+.jp-btn {
+  background-color: #222222;
+  color: #FFFFFF;
+  border: 1px solid #222222;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  padding: 10px 20px;
+  display: inline-block;
+  text-transform: uppercase;
+}
+
+.jp-btn:hover {
+  background-color: #CC0000;
+  border-color: #CC0000;
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+/* SPECIFICATION MATRIX TABLE */
+.jp-spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid #DDDDDD;
+  margin-top: 16px;
+  margin-bottom: 32px;
+}
+
+.jp-spec-table th, .jp-spec-table td {
+  border: 1px solid #DDDDDD;
+  padding: 10px 14px;
+  text-align: left;
+}
+
+.jp-spec-table th {
+  background-color: #F5F5F0;
+  font-weight: bold;
+  width: 25%;
+  color: #222222;
+}
+
+/* FOOTER */
+.jp-footer {
+  background-color: #222222;
+  color: #AAAAAA;
+  padding: 20px 24px;
+  text-align: center;
+  font-size: 10px;
+  margin: 32px -24px -32px;
+}
+
+.jp-footer a {
+  color: #FFFFFF;
+  margin: 0 6px;
+}

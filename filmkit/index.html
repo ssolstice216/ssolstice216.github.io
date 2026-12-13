@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="description" content="FILMKIT — 35mm Film Camera for Android. Build your camera, find your film."/>
+    <title>FILMKIT — 35mm Film Camera</title>
+    <link rel="icon" type="image/webp" href="../icon_filroll.webp"/>
+    <link rel="stylesheet" href="../assets/css/portal.css"/>
+
+    <!-- CORE ARCHITECTURE MODULES -->
+    <script src="../assets/js/core/data-validator.js"></script>
+    <script src="../assets/js/core/app-repository.js"></script>
+    <script src="../assets/js/core/category-service.js"></script>
+    <script src="../assets/js/core/search-engine.js"></script>
+    <script src="../assets/js/core/filter-engine.js"></script>
+    <script src="../assets/js/core/sort-engine.js"></script>
+    <script src="../assets/js/core/style-registry.js"></script>
+    <script src="../assets/js/core/preferences.js"></script>
+    <script src="../assets/js/core/app-store.js"></script>
+    <script src="../assets/js/core/selectors.js"></script>
+
+    <!-- PRODUCT MODEL & ENGINE -->
+    <script src="../assets/js/product/filmkit-data.js"></script>
+    <script src="../assets/js/product/product-engine.js"></script>
+
+    <style>
+        .fk-minimal-container {
+            max-width: 960px;
+            margin: 20px auto;
+            padding: 24px;
+            background-color: var(--portal-surface);
+            border: 1px solid var(--portal-border);
+            border-radius: var(--portal-radius);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .fk-header-brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+
+        .fk-brand-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 10px;
+            border: 1px solid var(--portal-border);
+            object-fit: cover;
+        }
+
+        .fk-brand-title {
+            font-size: 24px;
+            font-weight: bold;
+            color: var(--portal-text);
+            line-height: 1.1;
+        }
+
+        .fk-brand-sub {
+            font-size: 12px;
+            color: var(--portal-muted);
+            font-family: var(--font-mono);
+        }
+
+        .fk-hero-intro {
+            margin-bottom: 40px;
+        }
+
+        .fk-headline {
+            font-size: 38px;
+            font-weight: bold;
+            color: var(--portal-text);
+            line-height: 1.15;
+            letter-spacing: -0.5px;
+            margin-bottom: 12px;
+        }
+
+        .fk-description {
+            font-size: 15px;
+            color: var(--portal-muted);
+            max-width: 580px;
+            margin-bottom: 24px;
+            line-height: 1.5;
+        }
+
+        .fk-gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+            margin-bottom: 40px;
+        }
+
+        @media (max-width: 640px) {
+            .fk-gallery-grid {
+                grid-template-columns: 1fr;
+            }
+            .fk-headline {
+                font-size: 28px;
+            }
+        }
+
+        .fk-gallery-card {
+            background-color: var(--portal-sidebar);
+            border: 1px solid var(--portal-border);
+            padding: 8px;
+            border-radius: var(--portal-radius);
+        }
+
+        .fk-gallery-card img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            display: block;
+            border-radius: 2px;
+        }
+
+        .fk-philosophy-box {
+            padding: 32px 20px;
+            text-align: center;
+            border-top: 1px solid var(--portal-border);
+            border-bottom: 1px solid var(--portal-border);
+            margin-bottom: 32px;
+            background-color: var(--portal-sidebar);
+        }
+
+        .fk-philosophy-head {
+            font-size: 22px;
+            font-weight: bold;
+            color: var(--portal-text);
+            margin-bottom: 8px;
+        }
+
+        .fk-philosophy-sub {
+            font-size: 14px;
+            color: var(--portal-muted);
+        }
+
+        .fk-minimal-footer {
+            padding-top: 16px;
+            text-align: center;
+            font-size: 11px;
+            color: var(--portal-muted);
+            border-top: 1px solid var(--portal-border);
+        }
+
+        .fk-footer-nav {
+            margin-bottom: 8px;
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="fk-minimal-container">
+        <!-- 1. PRODUCT INTRODUCTION -->
+        <header class="fk-header-brand">
+            <img src="../icon_filroll.webp" alt="FILMKIT" class="fk-brand-icon"/>
+            <div>
+                <div class="fk-brand-title">FILMKIT</div>
+                <div class="fk-brand-sub">35mm Film Camera</div>
+            </div>
+        </header>
+
+        <section class="fk-hero-intro">
+            <h1 class="fk-headline">Build your camera.<br/>Find your film.</h1>
+            <p class="fk-description">
+                Choose your camera, lens and film.<br/>Make every frame your own.
+            </p>
+            <a href="https://play.google.com/store/apps/dev?id=4762229976399806756" target="_blank" rel="noopener noreferrer" class="btn-dl" style="padding: 10px 22px; font-size: 12px;">GET IT ON GOOGLE PLAY ↗</a>
+        </section>
+
+        <!-- 2. PHOTOGRAPHY SHOWCASE -->
+        <section class="fk-gallery-grid">
+            <div class="fk-gallery-card">
+                <img src="../preview.jpg" alt="FILMKIT Sample 1"/>
+            </div>
+            <div class="fk-gallery-card">
+                <img src="../preview.jpg" alt="FILMKIT Sample 2"/>
+            </div>
+        </section>
+
+        <!-- 3. SHORT PRODUCT PHILOSOPHY -->
+        <section class="fk-philosophy-box">
+            <div class="fk-philosophy-head">A camera of your own.</div>
+            <div class="fk-philosophy-sub">12 cameras. 32 lenses. 100 films.<br/>Endless ways to see the world.</div>
+        </section>
+
+        <!-- 4. MINIMAL FOOTER -->
+        <footer class="fk-minimal-footer">
+            <nav class="fk-footer-nav">
+                <a href="../privacy.html">Privacy Policy</a> |
+                <a href="../help.html">Support</a> |
+                <a href="../index.html">S²olstice Studio</a>
+            </nav>
+            <div>© 2026 FILMKIT Project. All rights reserved.</div>
+        </footer>
+    </div>
+
+</body>
+</html>
