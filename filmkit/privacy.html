@@ -22,6 +22,13 @@
     <!-- PRODUCT ENGINE -->
     <script src="../assets/js/product/product-engine.js"></script>
 
+    <!-- LOCALIZATION ENGINE (18 LOCALES) -->
+    <script src="assets/js/i18n/locale-registry.js"></script>
+    <script src="assets/js/i18n/locale-preferences.js"></script>
+    <script src="assets/js/i18n/locales.js"></script>
+    <script src="assets/js/i18n/localization-service.js"></script>
+    <script src="assets/js/i18n/language-selector.js"></script>
+
     <style>
         .fk-info-container {
             max-width: 800px;
@@ -141,46 +148,50 @@
         </header>
 
         <main>
-            <h1 class="fk-info-h1">Privacy Policy</h1>
-            <div class="fk-info-date">Last Updated: March 2026</div>
+            <h1 class="fk-info-h1" data-i18n="privacyPage.title">Privacy Policy</h1>
+            <div class="fk-info-date" data-i18n="privacyPage.date">Last Updated: March 2026</div>
 
-            <p>
+            <p data-i18n="privacyPage.intro">
                 S²olstice Studio respects your privacy. FILMKIT is designed as an on-device analog photography application for Android. We prioritize user data protection, local processing, and transparent hardware permissions.
             </p>
 
-            <h2 class="fk-info-h2">1. Device Permissions &amp; Data Usage</h2>
-            <p>
+            <h2 class="fk-info-h2" data-i18n="privacyPage.sec1Title">1. Device Permissions &amp; Data Usage</h2>
+            <p data-i18n="privacyPage.sec1Body">
                 FILMKIT requests hardware permissions solely to deliver camera functionality:
             </p>
             <ul style="padding-left: 20px; margin: 8px 0 16px;">
-                <li><strong>Camera Permission:</strong> Required to access your Android device camera sensor for real-time optical viewfinder display and RAW/JPEG capture.</li>
-                <li><strong>Storage / Media Access:</strong> Required to save your captured analog photographs directly to your device's local photo gallery.</li>
-                <li><strong>Microphone Permission (Optional):</strong> Requested only if recording video clips with accompanying audio.</li>
+                <li data-i18n="privacyPage.permCam"><strong>Camera Permission:</strong> Required to access your Android device camera sensor for real-time optical viewfinder display and RAW/JPEG capture.</li>
+                <li data-i18n="privacyPage.permStore"><strong>Storage / Media Access:</strong> Required to save your captured analog photographs directly to your device's local photo gallery.</li>
+                <li data-i18n="privacyPage.permMic"><strong>Microphone Permission (Optional):</strong> Requested only if recording video clips with accompanying audio.</li>
             </ul>
 
-            <h2 class="fk-info-h2">2. 100% Local On-Device Processing</h2>
-            <p>
+            <h2 class="fk-info-h2" data-i18n="privacyPage.sec2Title">2. 100% Local On-Device Processing</h2>
+            <p data-i18n="privacyPage.sec2Body">
                 All photograph processing, film stock emulation, optical color filtering, and chemical chemistry modeling occur 100% locally on your Android device. Your photos are never uploaded to external servers, cloud storage, or third-party networks without your explicit instruction.
             </p>
 
-            <h2 class="fk-info-h2">3. Analytics &amp; Third-Party Services</h2>
-            <p>
+            <h2 class="fk-info-h2" data-i18n="privacyPage.sec3Title">3. Analytics &amp; Third-Party Services</h2>
+            <p data-i18n="privacyPage.sec3Body">
                 FILMKIT does not use invasive tracking or sell personal user data. Standard anonymous Google Play developer statistics (such as crash reports and install telemetry) may be processed by Google Play Services to improve stability and performance.
             </p>
 
-            <h2 class="fk-info-h2">4. Privacy Support &amp; Inquiries</h2>
+            <h2 class="fk-info-h2" data-i18n="privacyPage.sec4Title">4. Privacy Support &amp; Inquiries</h2>
             <p>
-                If you have questions regarding privacy disclosures or data handling, please contact our support team at: <a href="mailto:ssolstice216@gmail.com">ssolstice216@gmail.com</a>.
+                <span data-i18n="privacyPage.sec4Body">If you have questions regarding privacy disclosures or data handling, please contact our support team at:</span> <a href="mailto:ssolstice216@gmail.com">ssolstice216@gmail.com</a>.
             </p>
         </main>
 
-        <!-- MINIMAL FOOTER -->
+        <!-- MINIMAL FOOTER WITH COMPACT LANGUAGE SELECTOR -->
         <footer class="fk-minimal-footer">
             <nav class="fk-footer-nav">
                 <a href="index.html">← Back to FILMKIT</a> ·
-                <a href="support.html">Support</a>
+                <a href="support.html" data-i18n="footer.support">Support</a> ·
+                <span>
+                    <label for="fk-language-select" data-i18n="footer.language" style="margin-right: 4px;">Language:</label>
+                    <select id="fk-language-select" class="skin-select" style="font-size: 11px; padding: 2px 6px;"></select>
+                </span>
             </nav>
-            <div>© 2026 FILMKIT Project. All rights reserved.</div>
+            <div data-i18n="footer.copyright">© 2026 FILMKIT Project. All rights reserved.</div>
         </footer>
     </div>
 

@@ -22,6 +22,13 @@
     <!-- PRODUCT ENGINE -->
     <script src="../assets/js/product/product-engine.js"></script>
 
+    <!-- LOCALIZATION ENGINE (18 LOCALES) -->
+    <script src="assets/js/i18n/locale-registry.js"></script>
+    <script src="assets/js/i18n/locale-preferences.js"></script>
+    <script src="assets/js/i18n/locales.js"></script>
+    <script src="assets/js/i18n/localization-service.js"></script>
+    <script src="assets/js/i18n/language-selector.js"></script>
+
     <style>
         .fk-info-container {
             max-width: 800px;
@@ -143,42 +150,45 @@
         </header>
 
         <main>
-            <h1 class="fk-info-h1">Support &amp; FAQ</h1>
-            <p>
+            <h1 class="fk-info-h1" data-i18n="supportPage.title">Support &amp; FAQ</h1>
+            <p data-i18n="supportPage.intro">
                 Welcome to the official FILMKIT support page. Below you will find answers to frequently asked questions regarding modular camera selection, storage permissions, and technical troubleshooting.
             </p>
 
-            <h2 class="fk-info-h2">Frequently Asked Questions</h2>
+            <h2 class="fk-info-h2" data-i18n="supportPage.faqTitle">Frequently Asked Questions</h2>
 
-            <div class="fk-faq-q">Q: Does FILMKIT require a subscription?</div>
-            <p>A: No. FILMKIT offers a one-time purchase for the optional PRO upgrade with no recurring subscription fees. You can restore your purchase anytime on devices signed into your Google Play account.</p>
+            <div class="fk-faq-q" data-i18n="supportPage.qSub">Q: Does FILMKIT require a subscription?</div>
+            <p data-i18n="supportPage.aSub">A: No. FILMKIT offers a one-time purchase for the optional PRO upgrade with no recurring subscription fees. You can restore your purchase anytime on devices signed into your Google Play account.</p>
 
-            <div class="fk-faq-q">Q: How do I select camera bodies, lenses, and film stocks in FILMKIT?</div>
-            <p>A: Inside the camera viewfinder interface, tap the optical module icon at the bottom of the screen to switch between 24 physical camera bodies, 64 optical lenses, 100 chemical film emulsions, and 40 filters.</p>
+            <div class="fk-faq-q" data-i18n="supportPage.qSel">Q: How do I select camera bodies, lenses, and film stocks in FILMKIT?</div>
+            <p data-i18n="supportPage.aSel">A: Inside the camera viewfinder interface, tap the optical module icon at the bottom of the screen to switch between 24 physical camera bodies, 64 optical lenses, 100 chemical film emulsions, and 40 filters.</p>
 
-            <div class="fk-faq-q">Q: Where are my captured photos saved on my Android device?</div>
-            <p>A: Photos captured with FILMKIT are saved directly to your device's primary Photo Gallery inside the <code>Pictures/FILMKIT</code> folder.</p>
+            <div class="fk-faq-q" data-i18n="supportPage.qLoc">Q: Where are my captured photos saved on my Android device?</div>
+            <p data-i18n="supportPage.aLoc">A: Photos captured with FILMKIT are saved directly to your device's primary Photo Gallery inside the Pictures/FILMKIT folder.</p>
 
-            <div class="fk-faq-q">Q: Does FILMKIT require an active internet connection to take photos?</div>
-            <p>A: No. FILMKIT processes 100% of photos locally on-device and operates fully offline without internet connection requirements.</p>
+            <div class="fk-faq-q" data-i18n="supportPage.qNet">Q: Does FILMKIT require an active internet connection to take photos?</div>
+            <p data-i18n="supportPage.aNet">A: No. FILMKIT processes 100% of photos locally on-device and operates fully offline without internet connection requirements.</p>
 
-            <div class="fk-faq-q">Q: How do I restore my PRO purchase or report a bug?</div>
-            <p>A: Purchases are linked to your Google Play account and restore automatically when signed into the Play Store. If you encounter any technical issue, email our support team directly with your device model.</p>
+            <div class="fk-faq-q" data-i18n="supportPage.qRes">Q: How do I restore my PRO purchase or report a bug?</div>
+            <p data-i18n="supportPage.aRes">A: Purchases are linked to your Google Play account and restore automatically when signed into the Play Store. If you encounter any technical issue, email our support team directly with your device model.</p>
 
-            <h2 class="fk-info-h2">Contact Support</h2>
+            <h2 class="fk-info-h2" data-i18n="supportPage.contactTitle">Contact Support</h2>
             <p>
-                Need technical assistance or want to suggest a new film stock or lens profile?<br/>
-                Email Support: <a href="mailto:ssolstice216@gmail.com"><strong>ssolstice216@gmail.com</strong></a>
+                <span data-i18n="supportPage.contactBody">Need technical assistance or want to suggest a new film stock or lens profile?<br/>Email Support:</span> <a href="mailto:ssolstice216@gmail.com"><strong>ssolstice216@gmail.com</strong></a>
             </p>
         </main>
 
-        <!-- MINIMAL FOOTER -->
+        <!-- MINIMAL FOOTER WITH COMPACT LANGUAGE SELECTOR -->
         <footer class="fk-minimal-footer">
             <nav class="fk-footer-nav">
                 <a href="index.html">← Back to FILMKIT</a> ·
-                <a href="privacy.html">Privacy Policy</a>
+                <a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a> ·
+                <span>
+                    <label for="fk-language-select" data-i18n="footer.language" style="margin-right: 4px;">Language:</label>
+                    <select id="fk-language-select" class="skin-select" style="font-size: 11px; padding: 2px 6px;"></select>
+                </span>
             </nav>
-            <div>© 2026 FILMKIT Project. All rights reserved.</div>
+            <div data-i18n="footer.copyright">© 2026 FILMKIT Project. All rights reserved.</div>
         </footer>
     </div>
 
