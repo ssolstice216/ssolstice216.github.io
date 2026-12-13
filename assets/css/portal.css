@@ -229,6 +229,61 @@ html[data-skin="digital-industrial"] .btn-dl { background: #252a36; color: #f5c5
 html[data-skin="digital-industrial"] .btn-dl:hover { background: #f5c518; color: #000; }
 
 /* --------------------------------------------------------------------------
+   GLOBAL DARK MODE OVERRIDES [data-theme="dark"]
+   -------------------------------------------------------------------------- */
+html[data-theme="dark"] {
+  --portal-bg: #111318;
+  --portal-surface: #1a1e29;
+  --portal-sidebar: #151822;
+  --portal-header-start: #0f172a;
+  --portal-header-end: #1e293b;
+  --portal-header-blue: #38bdf8;
+  --portal-border: #334155;
+  --portal-gray-bar: #1e293b;
+  --portal-link: #38bdf8;
+  --portal-link-hover: #f472b6;
+  --portal-text: #f1f5f9;
+  --portal-muted: #94a3b8;
+  --portal-tr-even: #151822;
+  --portal-tr-hover: #262e3d;
+
+  --filmkit-background: #111318;
+  --filmkit-text-primary: #f1f5f9;
+  --filmkit-text-secondary: #94a3b8;
+  --filmkit-text-muted: #64748b;
+  --filmkit-divider: #334155;
+  --filmkit-action-background: #38bdf8;
+  --filmkit-action-text: #0f172a;
+}
+
+html[data-theme="dark"] .portal-container {
+  background-color: var(--portal-surface);
+  border-color: var(--portal-border);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+}
+
+html[data-theme="dark"] .btn-dl {
+  background: #1e293b;
+  color: #38bdf8;
+  border-color: #334155;
+}
+
+html[data-theme="dark"] .btn-dl:hover {
+  background: #38bdf8;
+  color: #0f172a;
+}
+
+html[data-theme="dark"] .fk-cta-btn {
+  background-color: #38bdf8 !important;
+  color: #0f172a !important;
+}
+
+html[data-theme="dark"] .fk-cta-btn:hover {
+  background-color: #7dd3fc !important;
+  color: #0f172a !important;
+}
+
+/* --------------------------------------------------------------------------
    CORE LAYOUT & RESET
    -------------------------------------------------------------------------- */
 *, *::before, *::after {

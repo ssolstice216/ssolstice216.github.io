@@ -22,6 +22,7 @@
     <script src="../assets/js/core/selectors.js"></script>
 
     <!-- PRODUCT MODEL & ENGINE -->
+    <script src="../assets/js/core/theme-mode-service.js"></script>
     <script src="../assets/js/product/filmkit-data.js"></script>
     <script src="../assets/js/product/product-engine.js"></script>
 
@@ -287,6 +288,7 @@
             <nav class="fk-footer-nav">
                 <a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a> ·
                 <a href="support.html" data-i18n="footer.support">Support</a> ·
+                <button class="btn-dl" id="theme-toggle-btn" style="font-size: 11px; padding: 2px 8px;" onclick="ThemeModeService.toggleThemeMode()">🌙 Dark Mode</button>
             </nav>
             <div data-i18n="footer.copyright">© 2026 FILMKIT Project. All rights reserved.</div>
         </footer>

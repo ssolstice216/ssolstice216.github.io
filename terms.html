@@ -22,6 +22,7 @@
     <script src="assets/js/core/selectors.js"></script>
 
     <!-- INFORMATION PAGE MULTI-STYLE ENGINE -->
+    <script src="assets/js/core/theme-mode-service.js"></script>
     <script src="assets/js/information/info-engine.js"></script>
 
     <!-- Google Analytics -->
@@ -237,6 +238,7 @@
                     <option value="digital-industrial">Digital Industrial Workspace</option>
                 </select>
                 <button class="btn-dl" onclick="resetWebsiteStyle()">Reset Style</button>
+                <button class="btn-dl" id="theme-toggle-btn" onclick="ThemeModeService.toggleThemeMode()">🌙 Dark Mode</button>
             </div>
         </footer>
     </div>
