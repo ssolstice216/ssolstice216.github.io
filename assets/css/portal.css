@@ -359,12 +359,102 @@ img {
     align-self: flex-start;
     max-height: calc(100vh - 24px);
     overflow-y: auto;
+    order: 1;
+  }
+  .portal-main {
+    order: 2;
   }
 }
 
 @media (max-width: 768px) {
   .portal-grid {
-    grid-template-columns: 1fr;
+    display: flex;
+    flex-direction: column;
+  }
+  .portal-main {
+    order: 1; /* Software Directory appears FIRST on Mobile right below Search! */
+  }
+  .portal-sidebar {
+    order: 2; /* Sidebar modules appear AFTER the directory on Mobile */
+    border-right: none;
+    border-top: 1px solid var(--portal-border);
+  }
+  .sidebar-box.categories-box {
+    display: none; /* Hide redundant category links on mobile */
+  }
+  .search-input-group {
+    width: 100%;
+  }
+  .search-input {
+    width: 100%;
+  }
+  .portal-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .btn-dl, .cat-tab-btn {
+    min-height: 36px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* MOBILE CLASSIC PORTAL ROW/CARD REPLACEMENT FOR DESKTOP TABLE */
+  .directory-table {
+    display: block;
+    border: none;
+  }
+  .directory-table thead {
+    display: none; /* Hide 4-column header on mobile */
+  }
+  .directory-table tbody {
+    display: block;
+  }
+  .directory-table tr {
+    display: flex;
+    flex-direction: column;
+    padding: 12px;
+    border: 1px solid var(--portal-border);
+    border-radius: 4px;
+    margin-bottom: 10px;
+    background-color: var(--portal-surface);
+  }
+  .directory-table td {
+    display: block;
+    border: none;
+    padding: 2px 0;
+    width: 100% !important;
+  }
+  .directory-table td.col-name {
+    margin-bottom: 4px;
+  }
+  .directory-table td.col-desc {
+    font-size: 11px;
+    color: var(--portal-muted);
+    margin-bottom: 8px;
+  }
+  .directory-table td.col-pricing {
+    display: inline-block;
+    text-align: left;
+  }
+  .directory-table td.col-action {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 6px;
+    border-top: 1px dashed var(--portal-border);
+    padding-top: 8px;
+  }
+  .app-identity img {
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+  }
+  .app-name {
+    font-size: 13px;
   }
 }
 
@@ -441,7 +531,7 @@ img {
   align-items: center;
 }
 
-/* SOFTWARE DIRECTORY TABLE & COLUMN WIDTH DISTRIBUTION */
+/* SOFTWARE DIRECTORY TABLE & COLUMN WIDTH DISTRIBUTION (DESKTOP) */
 .directory-table {
   width: 100%;
   border-collapse: collapse;
@@ -639,7 +729,7 @@ img {
   border-radius: 2px;
 }
 
-/* ACCESSIBILITY & MOTION */
+/* ACCESSIBILITY & REDUCED MOTION */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;

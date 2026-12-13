@@ -1,0 +1,10 @@
+# Ignore all documentation Markdown files from production publish
+*.md
+*.MD
+design-lab/audit/*.md
+design-lab/**/*.md
+
+# IDE and OS files
+.idea/
+.DS_Store
+*.log
