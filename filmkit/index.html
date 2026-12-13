@@ -25,12 +25,6 @@
     <script src="../assets/js/product/filmkit-data.js"></script>
     <script src="../assets/js/product/product-engine.js"></script>
 
-    <!-- LOCALIZATION ENGINE (18 LOCALES) -->
-    <script src="assets/js/i18n/locale-registry.js"></script>
-    <script src="assets/js/i18n/locale-preferences.js"></script>
-    <script src="assets/js/i18n/localization-service.js"></script>
-    <script src="assets/js/i18n/language-selector.js"></script>
-
     <!-- IMMERSIVE PHOTOGRAPHY VIEWER -->
     <link rel="stylesheet" href="assets/css/photo-viewer.css"/>
     <script src="assets/js/photo-viewer.js"></script>
@@ -266,18 +260,18 @@
             <img src="../icon_filmkit.svg" alt="FILMKIT" class="fk-brand-icon"/>
             <div>
                 <div class="fk-brand-title">FILMKIT</div>
-                <div class="fk-brand-sub" data-i18n="brand.subtitle">Analog Camera</div>
+                <div class="fk-brand-sub">Analog Camera</div>
             </div>
         </header>
 
         <!-- 1. HERO INTRO SECTION -->
         <section class="fk-hero-intro">
-            <h1 class="filmkit-headline"><span data-i18n="hero.headlineFirst">Build your camera.</span><br/><span data-i18n="hero.headlineSecond">Find your film.</span></h1>
-            <p class="fk-description" data-i18n="hero.description">
+            <h1 class="filmkit-headline">Build your camera.<br/>Find your film.</h1>
+            <p class="fk-description">
                 Combine 24 cameras, 64 lenses, 100 films and 40 filters to create a look that's entirely your own.
             </p>
-            <div class="fk-monetization-msg" data-i18n="hero.purchaseMessage">One-time purchase. No subscription.</div>
-            <a href="https://play.google.com/store/apps/dev?id=4762229976399806756" target="_blank" rel="noopener noreferrer" class="fk-cta-btn" data-i18n="hero.downloadAction">Get it on Google Play ↗</a>
+            <div class="fk-monetization-msg">One-time purchase. No subscription.</div>
+            <a href="https://play.google.com/store/apps/dev?id=4762229976399806756" target="_blank" rel="noopener noreferrer" class="fk-cta-btn">Get it on Google Play ↗</a>
         </section>
 
         <!-- 2. 12-PHOTO EDITORIAL PHOTOGRAPHY GALLERY GRID -->
@@ -296,17 +290,13 @@
             <div class="fk-gallery-item"><img src="assets/photography/demo/photo-12.webp" alt="FILMKIT Photograph — Architectural Mono Shadow" loading="lazy"/></div>
         </section>
 
-        <!-- 3. MINIMAL FOOTER WITH COMPACT LANGUAGE SELECTOR -->
+        <!-- 3. MINIMAL FOOTER -->
         <footer class="fk-minimal-footer">
             <nav class="fk-footer-nav">
-                <a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a> ·
-                <a href="support.html" data-i18n="footer.support">Support</a> ·
-                <span>
-                    <label for="fk-language-select" data-i18n="footer.language" style="margin-right: 4px;">Language:</label>
-                    <select id="fk-language-select" class="skin-select" style="font-size: 11px; padding: 2px 6px;"></select>
-                </span>
+                <a href="privacy.html">Privacy Policy</a> ·
+                <a href="support.html">Support</a>
             </nav>
-            <div data-i18n="footer.copyright">© 2026 FILMKIT Project. All rights reserved.</div>
+            <div>© 2026 FILMKIT Project. All rights reserved.</div>
         </footer>
     </div>
 

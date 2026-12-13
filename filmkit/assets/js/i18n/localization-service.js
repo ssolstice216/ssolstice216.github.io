@@ -1,30 +1,23 @@
-/* FILMKIT LOCALIZATION SERVICE (DICTIONARY LOADER & DOM APPLIER) */
+/* FILMKIT LOCALIZATION SERVICE (FILE:// & HTTP SAFE ENGINE) */
 
 (function(root) {
     let currentLocale = 'en-US';
     let currentTranslations = {};
 
     function getNestedTranslation(obj, path) {
+        if (!obj || !path) return null;
         return path.split('.').reduce((prev, curr) => (prev && prev[curr] !== undefined) ? prev[curr] : null, obj);
     }
 
-    async function loadLocale(localeCode) {
+    function loadLocaleSync(localeCode) {
         const canonical = root.LocaleRegistry ? root.LocaleRegistry.normalizeLocale(localeCode) : localeCode;
         currentLocale = canonical;
 
-        // Path resolution helper for root/subfolder access
-        const basePath = window.location.pathname.includes('/filmkit/') ? '' : 'filmkit/';
-        const jsonPath = `${basePath}assets/locales/${canonical}.json`;
-
-        try {
-            const resp = await fetch(jsonPath);
-            if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
-            currentTranslations = await resp.json();
-        } catch (e) {
-            console.warn(`[FILMKIT i18n] Failed to load ${jsonPath}, falling back to en-US`, e);
-            if (canonical !== 'en-US') {
-                return loadLocale('en-US');
-            }
+        if (root.FilmkitLocalesBundle) {
+            currentTranslations = root.FilmkitLocalesBundle.getTranslationData(canonical);
+        } else {
+            console.warn(`[FILMKIT i18n] Locales bundle not loaded for ${canonical}`);
+            currentTranslations = {};
         }
 
         applyTranslations();
@@ -44,6 +37,11 @@
                 }
             }
         });
+
+        // Trigger custom event for external components (like PhotoViewer)
+        try {
+            window.dispatchEvent(new CustomEvent('filmkitLanguageChanged', { detail: { locale: currentLocale } }));
+        } catch (e) {}
     }
 
     function updateDocumentMetadata() {
@@ -68,7 +66,7 @@
             window.history.replaceState({}, '', url.toString());
         } catch (e) {}
 
-        loadLocale(norm);
+        loadLocaleSync(norm);
     }
 
     function getCurrentLocale() {
@@ -80,7 +78,7 @@
     }
 
     const LocalizationService = {
-        loadLocale,
+        loadLocale: loadLocaleSync,
         changeLanguage,
         getCurrentLocale,
         getTranslation,
@@ -95,6 +93,6 @@
 
     document.addEventListener('DOMContentLoaded', function() {
         const initialLocale = root.LocalePreferences ? root.LocalePreferences.getSavedLocale() : 'en-US';
-        loadLocale(initialLocale);
+        loadLocaleSync(initialLocale);
     });
 })(typeof window !== 'undefined' ? window : this);
