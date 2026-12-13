@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="description" content="FILMKIT — Analog Camera for Android. Build your camera, find your film."/>
     <title>FILMKIT — Analog Camera</title>
-    <link rel="icon" type="image/webp" href="../icon_filroll.webp"/>
+    <link rel="icon" type="image/svg+xml" href="../icon_filmkit.svg"/>
     <link rel="stylesheet" href="assets/fonts/fonts.css"/>
     <link rel="stylesheet" href="../assets/css/portal.css"/>
 
@@ -113,13 +113,29 @@
             font-weight: 400;
             color: var(--filmkit-text-secondary, var(--portal-muted));
             letter-spacing: -0.005em;
-            margin-bottom: 30px;
+            margin-bottom: 10px;
             line-height: 1.5;
             max-width: 640px;
         }
 
         @media (max-width: 768px) {
             .fk-description {
+                font-size: 16px;
+            }
+        }
+
+        .fk-monetization-msg {
+            font-family: var(--filmkit-font-family);
+            font-size: 18px;
+            font-weight: 600;
+            color: var(--filmkit-text-primary, var(--portal-text));
+            letter-spacing: -0.01em;
+            line-height: 1.5;
+            margin-bottom: 26px;
+        }
+
+        @media (max-width: 768px) {
+            .fk-monetization-msg {
                 font-size: 16px;
             }
         }
@@ -252,8 +268,9 @@
         <section class="fk-hero-intro">
             <h1 class="filmkit-headline">Build your camera.<br/>Find your film.</h1>
             <p class="fk-description">
-                Combine 24 cameras, 64 lenses, 100 films and 40 filters. Discover your own look, right in the viewfinder.
+                Combine 24 cameras, 64 lenses, 100 films and 40 filters to create a look that's entirely your own.
             </p>
+            <div class="fk-monetization-msg">One-time purchase. No subscription.</div>
             <a href="https://play.google.com/store/apps/dev?id=4762229976399806756" target="_blank" rel="noopener noreferrer" class="fk-cta-btn">Google Play ↗</a>
         </section>
 
