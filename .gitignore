@@ -8,3 +8,16 @@ design-lab/**/*.md
 .idea/
 .DS_Store
 *.log
+/filmkit/assets/localization/de-DE.json
+/filmkit/assets/localization/en-US.json
+/filmkit/assets/localization/es-419.json
+/filmkit/assets/localization/fr-FR.json
+/filmkit/assets/localization/id-ID.json
+/filmkit/assets/localization/ja-JP.json
+/filmkit/assets/localization/ko-KR.json
+/filmkit/assets/localization/pt-BR.json
+/filmkit/assets/localization/README.txt
+/filmkit/assets/localization/th-TH.json
+/filmkit/assets/localization/vi-VN.json
+/filmkit/assets/localization/zh-CN.json
+/filmkit/assets/localization/zh-TW.json
