@@ -79,9 +79,19 @@
             }
         }
 
-        /* HERO INTRO & TYPOGRAPHY REFINEMENT */
+        /* HERO INTRO & RESPONSIVE 2-COLUMN LAYOUT */
         .fk-hero-intro {
+            display: grid;
+            grid-template-columns: 1fr 320px;
+            gap: 36px;
+            align-items: center;
             margin-bottom: 52px;
+        }
+
+        .fk-hero-content {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
         }
 
         .filmkit-headline, .fk-headline {
@@ -127,6 +137,67 @@
         @media (max-width: 768px) {
             .fk-monetization-msg {
                 font-size: 16px;
+            }
+        }
+
+        /* HERO APP PREVIEW COLUMN & ROTATION FRAME */
+        .fk-hero-preview-col {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+        }
+
+        .fk-hero-preview-frame {
+            position: relative;
+            width: 100%;
+            max-width: 320px;
+            aspect-ratio: 2 / 3;
+            border-radius: 6px;
+            overflow: hidden;
+            background-color: #141414;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+        }
+
+        .fk-hero-preview-img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 6px;
+            opacity: 0;
+            transition: opacity 700ms ease;
+            pointer-events: none;
+        }
+
+        .fk-hero-preview-img.active {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        @media (max-width: 1024px) {
+            .fk-hero-intro {
+                grid-template-columns: 1fr 280px;
+                gap: 24px;
+            }
+            .fk-hero-preview-frame {
+                max-width: 280px;
+            }
+        }
+
+        @media (max-width: 767px) {
+            .fk-hero-intro {
+                grid-template-columns: 1fr;
+                gap: 28px;
+                margin-bottom: 40px;
+            }
+            .fk-hero-preview-col {
+                order: 2;
+            }
+            .fk-hero-preview-frame {
+                max-width: 260px;
+                margin: 0 auto;
             }
         }
 
@@ -253,14 +324,30 @@
             </div>
         </header>
 
-        <!-- 1. HERO INTRO SECTION -->
+        <!-- 1. HERO INTRO 2-COLUMN SECTION -->
         <section class="fk-hero-intro">
-            <h1 class="filmkit-headline">Build your camera.<br/>Find your film.</h1>
-            <p class="fk-description">
-                Combine 24 cameras, 64 lenses, 100 films and 40 filters to create a look that's entirely your own.
-            </p>
-            <div class="fk-monetization-msg">One-time purchase. No subscription.</div>
-            <a href="https://play.google.com/store/apps/details?id=com.s2.filmkit" target="_blank" rel="noopener noreferrer" class="fk-cta-btn">Get it on Google Play ↗</a>
+            <!-- LEFT COLUMN: TEXT & CTA -->
+            <div class="fk-hero-content">
+                <h1 class="filmkit-headline">Build your camera.<br/>Find your film.</h1>
+                <p class="fk-description">
+                    Combine 24 cameras, 64 lenses, 100 films and 40 filters to create a look that's entirely your own.
+                </p>
+                <div class="fk-monetization-msg">One-time purchase. No subscription.</div>
+                <a href="https://play.google.com/store/apps/details?id=com.s2.filmkit" target="_blank" rel="noopener noreferrer" class="fk-cta-btn">Get it on Google Play ↗</a>
+            </div>
+
+            <!-- RIGHT COLUMN: REAL-WORLD APP PREVIEW PHOTOGRAPH ROTATION -->
+            <div class="fk-hero-preview-col">
+                <div class="fk-hero-preview-frame">
+                    <img src="assets/images/hero/hero-01.webp" alt="FILMKIT Real-World App Preview — Primary" class="fk-hero-preview-img active" loading="eager"/>
+                    <img src="assets/images/hero/hero-02.webp" alt="FILMKIT Real-World App Preview 2" class="fk-hero-preview-img" loading="lazy"/>
+                    <img src="assets/images/hero/hero-03.webp" alt="FILMKIT Real-World App Preview 3" class="fk-hero-preview-img" loading="lazy"/>
+                    <img src="assets/images/hero/hero-04.webp" alt="FILMKIT Real-World App Preview 4" class="fk-hero-preview-img" loading="lazy"/>
+                    <img src="assets/images/hero/hero-05.webp" alt="FILMKIT Real-World App Preview 5" class="fk-hero-preview-img" loading="lazy"/>
+                    <img src="assets/images/hero/hero-06.webp" alt="FILMKIT Real-World App Preview 6" class="fk-hero-preview-img" loading="lazy"/>
+                    <img src="assets/images/hero/hero-07.webp" alt="FILMKIT Real-World App Preview 7" class="fk-hero-preview-img" loading="lazy"/>
+                </div>
+            </div>
         </section>
 
         <!-- 2. 12-PHOTO EDITORIAL PHOTOGRAPHY GALLERY GRID -->
@@ -290,5 +377,56 @@
         </footer>
     </div>
 
+    <!-- HERO APP PREVIEW ROTATION ENGINE -->
+    <script>
+        (function() {
+            let images = [];
+            let currentIndex = 0;
+            let timer = null;
+
+            function initHeroRotation() {
+                images = Array.from(document.querySelectorAll('.fk-hero-preview-img'));
+                if (images.length <= 1) return;
+
+                // Check prefers-reduced-motion
+                const motionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+                if (motionQuery && motionQuery.matches) {
+                    return; // Keep static initial image
+                }
+
+                startRotation();
+
+                // Pause on tab hide
+                document.addEventListener('visibilitychange', function() {
+                    if (document.hidden) {
+                        stopRotation();
+                    } else {
+                        startRotation();
+                    }
+                });
+            }
+
+            function startRotation() {
+                if (timer) clearInterval(timer);
+                timer = setInterval(nextImage, 5000);
+            }
+
+            function stopRotation() {
+                if (timer) {
+                    clearInterval(timer);
+                    timer = null;
+                }
+            }
+
+            function nextImage() {
+                if (images.length <= 1) return;
+                images[currentIndex].classList.remove('active');
+                currentIndex = (currentIndex + 1) % images.length;
+                images[currentIndex].classList.add('active');
+            }
+
+            document.addEventListener('DOMContentLoaded', initHeroRotation);
+        })();
+    </script>
 </body>
 </html>
