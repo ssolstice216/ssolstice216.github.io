@@ -73,7 +73,7 @@
 
         <!-- CATALOGUE FOOTER -->
         <footer style="background-color:#25282B; color:#C8CDD1; padding:16px 24px; text-align:center; font-size:10px;">
-            <p>© 2026 S²OLSTICE STUDIO. ALL RIGHTS RESERVED. HOSTED ON GITHUB PAGES.</p>
+            <p>© 2026 S²OLSTICE STUDIO. ALL RIGHTS RESERVED.© 2026 S²olstice Studio. All Rights Reserved.</p>
             <nav style="margin:8px 0;">
                 <a href="about.html" style="color:#fff;">About Studio</a> |
                 <a href="help.html" style="color:#fff;">Help Center</a> |
