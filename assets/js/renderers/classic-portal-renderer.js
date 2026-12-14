@@ -134,7 +134,7 @@
 
         <!-- PORTAL FOOTER WITH STYLE SELECTOR -->
         <footer class="portal-footer">
-            <div>© 2026 S²olstice Studio. All Rights Reserved. Hosted on GitHub Pages.</div>
+            <div>© 2026 S²olstice Studio. All Rights Reserved.</div>
             <nav>
                 <a href="about.html">About Studio</a> |
                 <a href="help.html">Help Center</a> |

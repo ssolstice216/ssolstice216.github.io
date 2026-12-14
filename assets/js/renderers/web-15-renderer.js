@@ -92,7 +92,7 @@
 
         <!-- FOOTER -->
         <footer class="portal-footer" style="background-color:#E7EBEF; border-top:1px solid #b0c4de; padding:12px 18px; text-align:center;">
-            <div>© 2026 S²olstice Studio. All Rights Reserved. Hosted on GitHub Pages.</div>
+            <div>© 2026 S²olstice Studio. All Rights Reserved.</div>
             <nav style="margin-top:4px;">
                 <a href="about.html">About Studio</a> |
                 <a href="help.html">Help Center</a> |

@@ -39,7 +39,7 @@
             <hr style="border:0; border-top:1px solid #000; margin:20px 0;"/>
 
             <footer style="font-size:12px; color:#555;">
-                <p>© 2026 S²olstice Studio. All Rights Reserved. Hosted on GitHub Pages.</p>
+                <p>© 2026 S²olstice Studio. All Rights Reserved.</p>
                 <nav style="margin-top:6px;">
                     <a href="about.html" style="color:#0000cc;">About Studio</a> |
                     <a href="help.html" style="color:#0000cc;">Help Center</a> |

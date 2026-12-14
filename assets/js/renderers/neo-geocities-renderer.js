@@ -82,7 +82,7 @@
 
             <!-- 10. FOOTER -->
             <footer style="text-align:center; margin-top:24px; padding-top:16px; border-top:2px dashed #c084fc; font-size:11px; color:#d8b4fe;">
-                <p>© 2026 S²olstice Studio. All Rights Reserved. Hosted on GitHub Pages.</p>
+                <p>© 2026 S²olstice Studio. All Rights Reserved.</p>
                 <nav style="margin:8px 0;">
                     <a href="about.html" style="color:#38bdf8;">About Studio</a> |
                     <a href="help.html" style="color:#38bdf8;">Help Center</a> |
