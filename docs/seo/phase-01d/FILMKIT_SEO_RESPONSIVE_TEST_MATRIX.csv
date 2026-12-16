@@ -1,0 +1,8 @@
+Viewport Width,Device Profile,Gallery Columns,Horizontal Overflow,Status
+320px,Small Mobile (iPhone SE),2 Columns,0 Overflow,PASS
+390px,Standard Mobile (iPhone 14),2 Columns,0 Overflow,PASS
+427px,Pixel 9 Pro,2 Columns,0 Overflow,PASS
+768px,Tablet (iPad),3 Columns,0 Overflow,PASS
+1024px,Small Laptop,4 Columns,0 Overflow,PASS
+1440px,Desktop,4 Columns,0 Overflow,PASS
+1920px,Large Monitor,4 Columns,0 Overflow,PASS

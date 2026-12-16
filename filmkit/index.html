@@ -3,8 +3,68 @@
 <head>
     <meta charset="utf-8"/>
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-    <meta name="description" content="FILMKIT — Analog Camera for Android. Build your camera, find your film."/>
-    <title>FILMKIT</title>
+    <!-- TECHNICAL & SOCIAL SEO METADATA -->
+    <title>FILMKIT – Analog Film Camera &amp; Darkroom for Android</title>
+    <meta name="description" content="Build your own film camera with 24 cameras, 64 lenses, 100 films and 40 filters. Shoot, develop and collect. One purchase. No ads or subscriptions."/>
+    <link rel="canonical" href="https://ssolstice.dev/filmkit/"/>
+    <meta name="robots" content="index, follow"/>
+
+    <!-- OPEN GRAPH SOCIAL METADATA -->
+    <meta property="og:title" content="FILMKIT — Your Entire Analog World"/>
+    <meta property="og:description" content="Build your camera. Find your film. 24 cameras, 64 lenses, 100 films and 40 filters. One purchase. Everything included."/>
+    <meta property="og:type" content="website"/>
+    <meta property="og:url" content="https://ssolstice.dev/filmkit/"/>
+    <meta property="og:site_name" content="FILMKIT"/>
+    <meta property="og:locale" content="en_US"/>
+    <meta property="og:image" content="https://ssolstice.dev/filmkit/assets/images/og-filmkit-cover.jpg"/>
+    <meta property="og:image:width" content="1200"/>
+    <meta property="og:image:height" content="630"/>
+    <meta property="og:image:alt" content="FILMKIT — Modular Analog Film Camera for Android"/>
+
+    <!-- TWITTER CARD METADATA -->
+    <meta name="twitter:card" content="summary_large_image"/>
+    <meta name="twitter:title" content="FILMKIT — Your Entire Analog World"/>
+    <meta name="twitter:description" content="Build your camera. Find your film. 24 cameras, 64 lenses, 100 films and 40 filters. One purchase."/>
+    <meta name="twitter:image" content="https://ssolstice.dev/filmkit/assets/images/og-filmkit-cover.jpg"/>
+    <meta name="twitter:image:alt" content="FILMKIT — Modular Analog Film Camera for Android"/>
+
+    <!-- SCHEMA.ORG STRUCTURED DATA -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "MobileApplication",
+          "@id": "https://ssolstice.dev/filmkit/#app",
+          "name": "FILMKIT",
+          "url": "https://ssolstice.dev/filmkit/",
+          "description": "FILMKIT is a modular analog camera and digital darkroom for Android creators. Combine 24 physical camera bodies, 64 optical lenses, 100 chemical film emulsions, 40 optical color filters, and 6 physical imperfection controls.",
+          "operatingSystem": "ANDROID",
+          "applicationCategory": "MultimediaApplication",
+          "image": "https://ssolstice.dev/filmkit/assets/images/og-filmkit-cover.jpg",
+          "installUrl": "https://play.google.com/store/apps/details?id=com.s2.filmkit",
+          "isAccessibleForFree": false,
+          "inLanguage": "en-US",
+          "publisher": {
+            "@type": "Organization",
+            "@id": "https://ssolstice.dev/#organization",
+            "name": "SSOLSTICE",
+            "url": "https://ssolstice.dev/"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://ssolstice.dev/filmkit/#webpage",
+          "url": "https://ssolstice.dev/filmkit/",
+          "name": "FILMKIT – Analog Film Camera & Darkroom for Android",
+          "description": "Build your own film camera with 24 cameras, 64 lenses, 100 films and 40 filters. Shoot, develop and collect. One purchase. No ads or subscriptions.",
+          "mainEntity": {
+            "@id": "https://ssolstice.dev/filmkit/#app"
+          }
+        }
+      ]
+    }
+    </script>
     <link rel="icon" type="image/svg+xml" href="../icon_filmkit.svg"/>
     <link rel="stylesheet" href="assets/fonts/fonts.css"/>
     <link rel="stylesheet" href="../assets/css/portal.css"/>
@@ -54,12 +114,26 @@
             }
         }
 
-        /* BRAND IDENTITY SCALE */
+        /* BRAND IDENTITY SCALE & TOP BAR CONTROLS */
         .fk-header-brand {
             display: flex;
             align-items: center;
-            gap: 16px;
+            justify-content: space-between;
             margin-bottom: 44px;
+            gap: 16px;
+        }
+
+        .fk-brand-left {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .fk-top-controls {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            font-size: 13px;
         }
 
         .fk-brand-icon {
@@ -81,6 +155,10 @@
         }
 
         @media (max-width: 640px) {
+            .fk-header-brand {
+                flex-wrap: wrap;
+                gap: 12px;
+            }
             .fk-brand-title {
                 font-size: 28px;
             }
@@ -252,12 +330,20 @@
 <body>
 
     <div class="fk-minimal-container">
-        <!-- BRAND HEADER -->
+        <!-- BRAND HEADER WITH TOP BAR RIGHT CONTROLS -->
         <header class="fk-header-brand">
-            <img src="../icon_filmkit.svg" alt="FILMKIT" class="fk-brand-icon"/>
-            <div>
-                <div class="fk-brand-title">FILMKIT</div>
-                <div class="fk-brand-sub" data-i18n="brand.subtitle">Analog Camera</div>
+            <div class="fk-brand-left">
+                <img src="../icon_filmkit.svg" alt="FILMKIT" class="fk-brand-icon"/>
+                <div>
+                    <div class="fk-brand-title">FILMKIT</div>
+                </div>
+            </div>
+            <div class="fk-top-controls">
+                <a href="#" id="theme-toggle-btn" style="cursor: pointer; text-decoration: none; font-size: 13px; font-weight: 500;" onclick="ThemeModeService.toggleThemeMode(); return false;">🌙 Dark Mode</a>
+                <span>
+                    <label for="fk-language-select" data-i18n="footer.language" style="margin-right: 4px; font-size: 12px;">Language:</label>
+                    <select id="fk-language-select" class="skin-select" style="font-size: 12px; padding: 3px 8px;"></select>
+                </span>
             </div>
         </header>
 
@@ -273,30 +359,100 @@
 
         <!-- 2. 12-PHOTO EDITORIAL PHOTOGRAPHY GALLERY GRID -->
         <section class="fk-gallery-grid">
-            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-01.webp" alt="FILMKIT Photograph — Warm Color Golden Hour" loading="eager"/></div>
-            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-02.webp" alt="FILMKIT Photograph — Tungsten City Night" loading="eager"/></div>
-            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-03.webp" alt="FILMKIT Photograph — Monochrome B&amp;W Street" loading="eager"/></div>
-            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-04.webp" alt="FILMKIT Photograph — Soft Pastel Landscape" loading="eager"/></div>
-            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-05.webp" alt="FILMKIT Photograph — Japanese Everyday Life" loading="lazy"/></div>
-            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-06.webp" alt="FILMKIT Photograph — Vivid Color Automobile" loading="lazy"/></div>
-            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-07.webp" alt="FILMKIT Photograph — Direct Flash Moment" loading="lazy"/></div>
-            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-08.webp" alt="FILMKIT Photograph — Natural Light Interior" loading="lazy"/></div>
-            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-09.webp" alt="FILMKIT Photograph — Muted Mountain Fog" loading="lazy"/></div>
-            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-10.webp" alt="FILMKIT Photograph — Blue Hour Evening" loading="lazy"/></div>
-            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-11.webp" alt="FILMKIT Photograph — Summer Memory Coast" loading="lazy"/></div>
-            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-12.webp" alt="FILMKIT Photograph — Architectural Mono Shadow" loading="lazy"/></div>
+            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-01.webp" alt="FILMKIT 35mm Gold 200 film emulation photograph showing warm coastal sunlight" loading="eager"/></div>
+            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-02.webp" alt="FILMKIT CineStill 800T tungsten film emulation photograph showing neon city night" loading="eager"/></div>
+            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-03.webp" alt="FILMKIT Tri-X 400 monochrome film photograph showing street architecture" loading="eager"/></div>
+            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-04.webp" alt="FILMKIT Portra 400 soft pastel film photograph showing mountain vista" loading="eager"/></div>
+            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-05.webp" alt="FILMKIT Rangefinder camera photograph showing Japanese street scene" loading="lazy"/></div>
+            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-06.webp" alt="FILMKIT Kodak Ektar vivid color film photograph showing classic sports car" loading="lazy"/></div>
+            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-07.webp" alt="FILMKIT direct flash analog camera photograph showing intimate portrait moment" loading="lazy"/></div>
+            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-08.webp" alt="FILMKIT optical lens simulation photograph showing natural light cafe interior" loading="lazy"/></div>
+            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-09.webp" alt="FILMKIT analog landscape photograph showing muted mountain fog" loading="lazy"/></div>
+            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-10.webp" alt="FILMKIT blue hour evening photograph showing cinematic city streetlights" loading="lazy"/></div>
+            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-11.webp" alt="FILMKIT summer memory film photograph showing nostalgic beach coastline" loading="lazy"/></div>
+            <div class="fk-gallery-item"><img src="assets/photography/demo/photo-12.webp" alt="FILMKIT architectural monochrome photograph showing light and shadow geometry" loading="lazy"/></div>
         </section>
 
-        <!-- 3. MINIMAL FOOTER WITH COMPACT LANGUAGE SELECTOR -->
+        <!-- 3. EDITORIAL PRODUCT CONTENT & SEARCH OPTIMIZATION -->
+        <section class="fk-editorial-content" style="margin-bottom: 48px;">
+            <h2 class="fk-section-h2" style="font-size: 28px; font-weight: 600; color: var(--filmkit-text-primary, var(--portal-text)); letter-spacing: -0.02em; margin-bottom: 14px;" data-i18n="editorial.sec1Title">
+                Your entire analog world.
+            </h2>
+            <p style="font-size: 16px; color: var(--filmkit-text-secondary, var(--portal-muted)); line-height: 1.6; max-width: 680px; margin-bottom: 36px;" data-i18n="editorial.sec1Body">
+                FILMKIT brings the spirit of analog photography into your pocket. A modular film camera, a collection of vintage-inspired optics, a library of film simulations, and a personal darkroom — all in one Android app. Build your own camera, discover your favorite combinations, and experience a photographic look that is entirely your own.
+            </p>
+
+            <h2 class="fk-section-h2" style="font-size: 28px; font-weight: 600; color: var(--filmkit-text-primary, var(--portal-text)); letter-spacing: -0.02em; margin-bottom: 14px;" data-i18n="editorial.sec2Title">
+                Build your camera before you shoot.
+            </h2>
+            <p style="font-size: 16px; color: var(--filmkit-text-secondary, var(--portal-muted)); line-height: 1.6; max-width: 680px; margin-bottom: 24px;" data-i18n="editorial.sec2Body">
+                Every camera, lens, film, and filter combination has its own character. Explore the collection, build your camera, and see your creative choices come to life in the viewfinder.
+            </p>
+
+            <div class="fk-collection-grid" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin-bottom: 36px;">
+                <div>
+                    <h3 style="font-size: 18px; font-weight: 600; color: var(--filmkit-text-primary, var(--portal-text)); margin-bottom: 6px;" data-i18n="editorial.camTitle">24 Cameras</h3>
+                    <p style="font-size: 14px; color: var(--filmkit-text-secondary, var(--portal-muted)); line-height: 1.5;" data-i18n="editorial.camBody">Explore classic 35mm rangefinders, mechanical SLRs, medium format, instant, panoramic, compact, and experimental camera designs.</p>
+                </div>
+                <div>
+                    <h3 style="font-size: 18px; font-weight: 600; color: var(--filmkit-text-primary, var(--portal-text)); margin-bottom: 6px;" data-i18n="editorial.lensTitle">64 Lenses</h3>
+                    <p style="font-size: 14px; color: var(--filmkit-text-secondary, var(--portal-muted)); line-height: 1.5;" data-i18n="editorial.lensBody">Discover classic primes, wide-angle lenses, telephoto lenses, dreamy soft focus, swirly bokeh, fisheye distortion, toy optics, and pinhole photography.</p>
+                </div>
+                <div>
+                    <h3 style="font-size: 18px; font-weight: 600; color: var(--filmkit-text-primary, var(--portal-text)); margin-bottom: 6px;" data-i18n="editorial.filmTitle">100 Films</h3>
+                    <p style="font-size: 14px; color: var(--filmkit-text-secondary, var(--portal-muted)); line-height: 1.5;" data-i18n="editorial.filmBody">Explore film simulations with natural colors, cinematic tones, nostalgic palettes, expressive colors, and classic black-and-white photography.</p>
+                </div>
+                <div>
+                    <h3 style="font-size: 18px; font-weight: 600; color: var(--filmkit-text-primary, var(--portal-text)); margin-bottom: 6px;" data-i18n="editorial.filterTitle">40 Filters</h3>
+                    <p style="font-size: 14px; color: var(--filmkit-text-secondary, var(--portal-muted)); line-height: 1.5;" data-i18n="editorial.filterBody">Experiment with mist, diffusion, star effects, color filters, and other creative optical effects to soften highlights and transform light.</p>
+                </div>
+            </div>
+
+            <h2 class="fk-section-h2" style="font-size: 28px; font-weight: 600; color: var(--filmkit-text-primary, var(--portal-text)); letter-spacing: -0.02em; margin-bottom: 14px;" data-i18n="editorial.workflowTitle">
+                Shoot. Develop. Collect.
+            </h2>
+            <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-bottom: 36px;">
+                <div>
+                    <h3 style="font-size: 16px; font-weight: 600; color: var(--filmkit-text-primary, var(--portal-text)); margin-bottom: 6px;" data-i18n="editorial.shootTitle">Shoot</h3>
+                    <p style="font-size: 14px; color: var(--filmkit-text-secondary, var(--portal-muted)); line-height: 1.5;" data-i18n="editorial.shootBody">Build your camera, choose your lens, find your film, and experience your creative choices live in the viewfinder.</p>
+                </div>
+                <div>
+                    <h3 style="font-size: 16px; font-weight: 600; color: var(--filmkit-text-primary, var(--portal-text)); margin-bottom: 6px;" data-i18n="editorial.devTitle">Develop</h3>
+                    <p style="font-size: 14px; color: var(--filmkit-text-secondary, var(--portal-muted)); line-height: 1.5;" data-i18n="editorial.devBody">Rediscover your photographs in your personal digital darkroom with non-destructive editing, double exposures, and custom LUTs.</p>
+                </div>
+                <div>
+                    <h3 style="font-size: 16px; font-weight: 600; color: var(--filmkit-text-primary, var(--portal-text)); margin-bottom: 6px;" data-i18n="editorial.collectTitle">Collect</h3>
+                    <p style="font-size: 14px; color: var(--filmkit-text-secondary, var(--portal-muted)); line-height: 1.5;" data-i18n="editorial.collectBody">Organize your photography into virtual film rolls, create contact sheets, and save your favorite photographic recipes.</p>
+                </div>
+            </div>
+
+            <h2 class="fk-section-h2" style="font-size: 28px; font-weight: 600; color: var(--filmkit-text-primary, var(--portal-text)); letter-spacing: -0.02em; margin-bottom: 14px;" data-i18n="editorial.purchTitle">
+                One purchase. Yours forever.
+            </h2>
+            <p style="font-size: 16px; color: var(--filmkit-text-secondary, var(--portal-muted)); line-height: 1.6; max-width: 680px; margin-bottom: 16px;" data-i18n="editorial.purchBody">
+                All 24 cameras. All 64 lenses. All 100 films. All 40 filters. The entire collection, included in one purchase. No ads. No subscriptions. No in-app purchases. Just you, your camera, and endless creative possibilities.
+            </p>
+            <p style="font-size: 15px; font-weight: 500; color: var(--filmkit-text-primary, var(--portal-text)); font-style: italic; margin-bottom: 36px;" data-i18n="editorial.tagline">
+                A little more film. A little more feeling.
+            </p>
+
+            <h2 class="fk-section-h2" style="font-size: 28px; font-weight: 600; color: var(--filmkit-text-primary, var(--portal-text)); letter-spacing: -0.02em; margin-bottom: 14px;" data-i18n="faq.title">
+                Frequently asked questions.
+            </h2>
+            <div style="font-size: 14px; line-height: 1.6; color: var(--filmkit-text-secondary, var(--portal-muted));">
+                <p style="margin-bottom: 12px;"><strong data-i18n="faq.q1">What is FILMKIT?</strong><br/><span data-i18n="faq.a1">FILMKIT is a modular analog film camera and creative photography app for Android. It combines camera bodies, vintage-inspired lenses, film simulations, optical filters, and a digital darkroom.</span></p>
+                <p style="margin-bottom: 12px;"><strong data-i18n="faq.q2">Can I build my own camera?</strong><br/><span data-i18n="faq.a2">Yes. FILMKIT allows you to combine compatible camera bodies, lenses, films, and optical filters to create your own photographic character.</span></p>
+                <p style="margin-bottom: 12px;"><strong data-i18n="faq.q3">Can I see film effects before taking a photo?</strong><br/><span data-i18n="faq.a3">FILMKIT provides real-time previews of supported film simulations and creative optical effects live in the viewfinder.</span></p>
+                <p style="margin-bottom: 12px;"><strong data-i18n="faq.q4">Does FILMKIT require a subscription?</strong><br/><span data-i18n="faq.a4">No. FILMKIT is a paid application with a one-time purchase. The included collection is available without advertising, subscriptions, or in-app purchases.</span></p>
+                <p style="margin-bottom: 12px;"><strong data-i18n="faq.q5">Where can I download FILMKIT?</strong><br/><span data-i18n="faq.a5">FILMKIT is available through its official Google Play listing for supported Android devices: Download on Google Play ↗.</span></p>
+            </div>
+        </section>
+
+        <!-- 3. MINIMAL FOOTER -->
         <footer class="fk-minimal-footer">
             <nav class="fk-footer-nav">
                 <a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a> ·
-                <a href="support.html" data-i18n="footer.support">Support</a> ·
-                <a href="#" id="theme-toggle-btn" style="cursor: pointer; text-decoration: none;" onclick="ThemeModeService.toggleThemeMode(); return false;">🌙 Dark Mode</a> ·
-                <span>
-                    <label for="fk-language-select" data-i18n="footer.language" style="margin-right: 4px;">Language:</label>
-                    <select id="fk-language-select" class="skin-select" style="font-size: 11px; padding: 2px 6px;"></select>
-                </span>
+                <a href="support.html" data-i18n="footer.support">Support</a>
             </nav>
             <div data-i18n="footer.copyright">© 2026 S²olstice. All rights reserved.</div>
         </footer>

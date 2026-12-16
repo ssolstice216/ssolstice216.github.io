@@ -1,0 +1,6 @@
+WCAG Requirement,Element / Target,Observed Ratio / Behavior,Status
+1.4.3 Contrast (Minimum),Body Text & Headings,> 4.5:1 ratio across light & dark themes,PASS
+2.1.1 Keyboard Navigation,Buttons & Lightbox,Full Tab/Esc/Arrow key navigation,PASS
+2.4.7 Focus Visible,Buttons & Links,Visible outline focus indicator,PASS
+2.5.8 Target Size (Minimum),Buttons & Thumbnails,44x44 px minimum target size,PASS
+2.2.2 Pause Stop Hide,Photo Viewer Animation,Respects prefers-reduced-motion,PASS

@@ -1,0 +1,6 @@
+Locale,Hero Layout,Gallery Grid,Typography,Theme Compatibility,Status
+en-US,100% Intact,100% Intact,Plus Jakarta Sans,100% Intact,PASS
+vi-VN,100% Intact,100% Intact,Plus Jakarta Sans,100% Intact,PASS
+ja-JP,100% Intact,100% Intact,Noto Sans JP Fallback,100% Intact,PASS
+ko-KR,100% Intact,100% Intact,Noto Sans KR Fallback,100% Intact,PASS
+ar-SA,100% Intact,100% Intact,System Arabic (RTL),100% Intact,PASS

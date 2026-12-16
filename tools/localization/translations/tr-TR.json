@@ -1,0 +1,65 @@
+{
+  "brand": {
+    "title": "FILMKIT",
+    "subtitle": "Analog Film Kamerası"
+  },
+  "hero": {
+    "headlineFirst": "Kameranı tasarla.",
+    "headlineSecond": "Filmini keşfet.",
+    "description": "24 kamera gövdesi, 64 lens, 100 film ve 40 filtreyi birleştirerek tamamen sana özel bir tarz oluştur.",
+    "purchaseMessage": "Tek seferlik satın alma. Abonelik yok.",
+    "downloadAction": "Google Play'den İndir ↗"
+  },
+  "editorial": {
+    "sec1Title": "Tüm analog dünyan.",
+    "sec1Body": "FILMKIT, analog fotoğrafçılığın ruhunu cebinize getiriyor. Modüler bir film kamerası, vintage lensler, film simülasyonları ve dijital karanlık oda — hepsi tek bir Android uygulamasında.",
+    "sec2Title": "Çekim yapmadan önce kameranı tasarla.",
+    "sec2Body": "Her gövde, lens, film ve filtre kombinasyonu kendi karakterine sahiptir. Vizörde seçimlerinizin canlanışını izleyin.",
+    "camTitle": "24 Kamera",
+    "camBody": "Klasik 35mm vizörlü kameraları, mekanik SLR'ları, orta formatı ve şipşak kameraları keşfedin.",
+    "lensTitle": "64 Lens",
+    "lensBody": "Sabit odaklı, geniş açı, tele, döner bokeh, balıkgözü ve iğne deliği lensleri deneyimleyin.",
+    "filmTitle": "100 Film",
+    "filmBody": "Doğal renkler, sinematik tonlar ve klasik siyah-beyaz film simülasyonlarını keşfedin.",
+    "filterTitle": "40 Filtre",
+    "filterBody": "Sis, difüzyon, yıldız efektleri ve renk filtreleriyle ışığı yumuşatın.",
+    "workflowTitle": "Çek. İşle. Biriktir.",
+    "shootTitle": "Çek",
+    "shootBody": "Kameranı oluştur, filmini seç ve vizörde canlı olarak deneyimle.",
+    "devTitle": "İşle",
+    "devBody": "Dijital karanlık odada fotoğraflarınızı tahribatsız düzenleme ve LUT'larla yeniden keşfedin.",
+    "collectTitle": "Biriktir",
+    "collectBody": "Fotoğraflarınızı sanal film makaralarında düzenleyin ve favori tariflerinizi kaydedin.",
+    "purchTitle": "Tek seferlik satın alma. Sonsuza kadar sizin.",
+    "purchBody": "24 kamera, 64 lens, 100 film, 40 filtrenin tamamı tek satın almaya dahildir. Reklam ve abonelik yok.",
+    "tagline": "Biraz daha film. Biraz daha duygu."
+  },
+  "faq": {
+    "title": "Sıkça sorulan sorular",
+    "q1": "FILMKIT nedir?",
+    "a1": "FILMKIT, Android için modüler analog film kamerası ve karanlık oda uygulamasıdır.",
+    "q2": "Kendi kameramı tasarlayabilir miyim?",
+    "a2": "Evet, gövde, lens, film ve filtreleri özgürce birleştirebilirsiniz.",
+    "q3": "Çekimden önce efekti görebilir miyim?",
+    "a3": "Evet, vizör canlı önizleme sunar.",
+    "q4": "Abonelik gerekiyor mu?",
+    "a4": "Hayır, tek seferlik satın almadır.",
+    "q5": "Nereden indirebilirim?",
+    "a5": "Google Play Store'dan indirebilirsiniz: Google Play'den İndir ↗."
+  },
+  "footer": {
+    "privacy": "Gizlilik Politikası",
+    "support": "Destek",
+    "copyright": "© 2026 S²olstice. Tüm hakları saklıdır.",
+    "language": "Dil:",
+    "dark": "Karanlık Mod",
+    "light": "Aydınlık Mod"
+  },
+  "viewer": {
+    "close": "Kapat",
+    "previous": "Önceki fotoğraf",
+    "next": "Sonraki fotoğraf",
+    "zoomIn": "Yakınlaştır",
+    "zoomOut": "Uzaklaştır"
+  }
+}

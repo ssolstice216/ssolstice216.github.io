@@ -1,0 +1,6 @@
+Dataset,Provider,Availability Status,Required Action
+Local Source & Validation,Repository,VERIFIED,Automated test passed
+Search Console Property,Google,ACCESS_REQUIRED,Owner verify property ssolstice.dev
+Sitemap Submission,Google Search Console,ACCESS_REQUIRED,Owner submit sitemap.xml in GSC
+Play Store Acquisition,Google Play Console,ACCESS_REQUIRED,Owner export com.s2.filmkit acquisition data
+Financial Revenue,Google Play Console,ACCESS_REQUIRED,Owner export com.s2.filmkit financial data

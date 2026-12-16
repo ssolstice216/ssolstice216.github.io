@@ -1,0 +1,65 @@
+{
+  "brand": {
+    "title": "FILMKIT",
+    "subtitle": "Cámara de Película Analógica"
+  },
+  "hero": {
+    "headlineFirst": "Diseña tu cámara.",
+    "headlineSecond": "Encuentra tu película.",
+    "description": "Combina 24 cuerpos de cámara, 64 objetivos, 100 películas y 40 filtros para crear tu propio estilo único.",
+    "purchaseMessage": "Pago único. Sin suscripción.",
+    "downloadAction": "Disponible en Google Play ↗"
+  },
+  "editorial": {
+    "sec1Title": "Todo tu mundo analógico.",
+    "sec1Body": "FILMKIT lleva el espíritu de la fotografía analógica a tu bolsillo. Una cámara modular, ópticas vintage, simulaciones de película y un cuarto oscuro digital — todo en una app Android.",
+    "sec2Title": "Arma tu cámara antes de disparar.",
+    "sec2Body": "Cada combinación tiene su propio carácter. Explora la colección y observa tus selecciones en tiempo real en el visor.",
+    "camTitle": "24 Cámaras",
+    "camBody": "Explora telemétricas de 35mm, réflex mecánicas, formato medio, instantáneas y panorámicas.",
+    "lensTitle": "64 Objetivos",
+    "lensBody": "Descubre lentes fijas, gran angular, teleobjetivo, bokeh desenfocado, ojo de pez y estenopeica.",
+    "filmTitle": "100 Películas",
+    "filmBody": "Explora simulaciones de película con colores naturales, tonos cinematográficos y blanco y negro.",
+    "filterTitle": "40 Filtros",
+    "filterBody": "Experimenta con efectos de difusión, estrella y filtros de color.",
+    "workflowTitle": "Dispara. Revela. Colecciona.",
+    "shootTitle": "Dispara",
+    "shootBody": "Diseña tu cámara, elige tu película y vive la experiencia en tiempo real.",
+    "devTitle": "Revela",
+    "devBody": "Redescubre tus fotos en el cuarto oscuro digital con edición no destructiva y LUTs.",
+    "collectTitle": "Colecciona",
+    "collectBody": "Organiza tus fotos en rollos de película virtuales y crea hojas de contacto.",
+    "purchTitle": "Pago único. Tuyo para siempre.",
+    "purchBody": "Las 24 cámaras, 64 objetivos, 100 películas y 40 filtros incluidos en un solo pago. Sin anuncios, sin suscripciones, sin compras integradas.",
+    "tagline": "Un poco más de grano. Mucho más sentimiento."
+  },
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "q1": "¿Qué es FILMKIT?",
+    "a1": "FILMKIT es una app de cámara de película analógica modular para Android.",
+    "q2": "¿Puedo diseñar mi propia cámara?",
+    "a2": "Sí, puedes combinar libremente cuerpos, objetivos, películas y filtros.",
+    "q3": "¿Puedo ver los efectos antes de disparar?",
+    "a3": "Sí, el visor ofrece vista previa en tiempo real.",
+    "q4": "¿Requiere suscripción?",
+    "a4": "No, es un pago único sin cobros recurrentes.",
+    "q5": "¿Dónde la puedo descargar?",
+    "a5": "En Google Play Store: Disponible en Google Play ↗."
+  },
+  "footer": {
+    "privacy": "Política de privacidad",
+    "support": "Soporte técnico",
+    "copyright": "© 2026 S²olstice. Todos los derechos reservados.",
+    "language": "Idioma:",
+    "dark": "Modo oscuro",
+    "light": "Modo claro"
+  },
+  "viewer": {
+    "close": "Cerrar",
+    "previous": "Foto anterior",
+    "next": "Foto siguiente",
+    "zoomIn": "Acercar",
+    "zoomOut": "Alejar"
+  }
+}

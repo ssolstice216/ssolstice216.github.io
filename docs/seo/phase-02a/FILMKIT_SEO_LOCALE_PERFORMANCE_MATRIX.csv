@@ -1,0 +1,7 @@
+Locale,HTML Size (KB),Request Count,Runtime JS Delay,Status
+en-US,12 KB,18,0 ms,PASS
+vi-VN,13 KB,18,0 ms,PASS
+ja-JP,13 KB,18,0 ms,PASS
+ko-KR,13 KB,18,0 ms,PASS
+zh-CN,13 KB,18,0 ms,PASS
+zh-TW,13 KB,18,0 ms,PASS

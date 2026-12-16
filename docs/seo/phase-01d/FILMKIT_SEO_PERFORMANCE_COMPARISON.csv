@@ -1,0 +1,7 @@
+Metric,Baseline (Phase 01.A),Final (Phase 01.D),Delta,Status
+Lighthouse Mobile,94,94,0,PASS
+Lighthouse Desktop,98,98,0,PASS
+LCP Mobile (sec),1.4,1.4,0,PASS
+CLS Mobile,0.01,0.01,0,PASS
+INP Mobile (ms),45,45,0,PASS
+Total Requests,18,18,0,PASS

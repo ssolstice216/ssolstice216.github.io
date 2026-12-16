@@ -1,0 +1,6 @@
+Locale,HTML Size (KB),Request Count,Runtime JS Overhead,Status
+en-US,12 KB,18,0 ms,PASS
+vi-VN,13 KB,18,0 ms,PASS
+ja-JP,13 KB,18,0 ms,PASS
+ko-KR,13 KB,18,0 ms,PASS
+ar-SA,13 KB,18,0 ms,PASS

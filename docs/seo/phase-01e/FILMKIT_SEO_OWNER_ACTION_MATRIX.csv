@@ -1,0 +1,6 @@
+Action ID,Target Interface,Action Description,Status
+ACT-01,Git Repository,Push git commits to main branch to deploy site,PENDING OWNER PUSH
+ACT-02,Google Search Console,Verify domain property ssolstice.dev in GSC,ACCESS REQUIRED
+ACT-03,Google Search Console,Resubmit https://ssolstice.dev/sitemap.xml in GSC,ACCESS REQUIRED
+ACT-04,Google Search Console,Request URL Inspection for /filmkit/ /privacy.html /support.html,ACCESS REQUIRED
+ACT-05,Google Play Console,Export 28-day acquisition report for com.s2.filmkit,ACCESS REQUIRED

@@ -1,0 +1,65 @@
+{
+  "brand": {
+    "title": "FILMKIT",
+    "subtitle": "Kamera Film Analog"
+  },
+  "hero": {
+    "headlineFirst": "Rakit kameramu sendiri.",
+    "headlineSecond": "Temukan karakter filmmu.",
+    "description": "Kombinasikan 24 bodi kamera, 64 lensa, 100 stok film, dan 40 filter untuk menciptakan gaya foto unik milikmu.",
+    "purchaseMessage": "Sekali bayar. Tanpa biaya langganan.",
+    "downloadAction": "Dapatkan di Google Play ↗"
+  },
+  "editorial": {
+    "sec1Title": "Dunia analog lengkap milikmu.",
+    "sec1Body": "FILMKIT membawa jiwa fotografi analog ke dalam saku Anda. Kamera film modular, lensa vintage, simulasi film, dan kamar gelap digital — semuanya dalam satu aplikasi Android.",
+    "sec2Title": "Rakit kameramu sebelum memotret.",
+    "sec2Body": "Setiap kombinasi bodi, lensa, film, dan filter memiliki karakter unik. Lihat pilihan kreatifmu langsung di jendela bidik.",
+    "camTitle": "24 Kamera",
+    "camBody": "Jelajahi rangefinder 35mm klasik, SLR mekanis, medium format, kamera instan, dan panorama.",
+    "lensTitle": "64 Lensa",
+    "lensBody": "Temukan lensa prime klasik, sudut lebar, tele, bokeh lembut, fisheye, dan pinhole.",
+    "filmTitle": "100 Stok Film",
+    "filmBody": "Eksplorasi simulasi film dengan warna alami, nada sinematik, dan foto hitam putih klasik.",
+    "filterTitle": "40 Filter",
+    "filterBody": "Eksperimen dengan filter kabut, difusi, efek bintang, dan filter warna.",
+    "workflowTitle": "Potret. Cuci. Koleksi.",
+    "shootTitle": "Potret",
+    "shootBody": "Rakit kameramu, pilih film, dan nikmati hasil langsung di jendela bidik.",
+    "devTitle": "Cuci Foto",
+    "devBody": "Olah foto kembali di kamar gelap digital dengan editan non-destruktif dan LUT.",
+    "collectTitle": "Koleksi",
+    "collectBody": "Organisir foto ke rol film virtual, buat lembar kontak, dan simpan resep favoritmu.",
+    "purchTitle": "Sekali bayar. Milikmu selamanya.",
+    "purchBody": "Semua 24 kamera, 64 lensa, 100 film, 40 filter termasuk dalam sekali bayar. Tanpa iklan, tanpa langganan.",
+    "tagline": "Sentuhan film. Sentuhan rasa."
+  },
+  "faq": {
+    "title": "Pertanyaan sering diajukan",
+    "q1": "Apa itu FILMKIT?",
+    "a1": "FILMKIT adalah aplikasi kamera film analog modular dan kamar gelap digital untuk Android.",
+    "q2": "Bisakah merakit kamera sendiri?",
+    "a2": "Bisa, Anda bebas mengombinasikan bodi, lensa, film, dan filter.",
+    "q3": "Bisakah melihat efek sebelum memotret?",
+    "a3": "Bisa, jendela bidik menampilkan pratinjau langsung.",
+    "q4": "Apakah perlu biaya berlangganan?",
+    "a4": "Tidak, ini pembelian sekali bayar tanpa biaya bulanan.",
+    "q5": "Di mana bisa diunduh?",
+    "a5": "Tersedia di Google Play Store: Dapatkan di Google Play ↗."
+  },
+  "footer": {
+    "privacy": "Kebijakan Privasi",
+    "support": "Dukungan Teknis",
+    "copyright": "© 2026 S²olstice. Hak cipta dilindungi undang-undang.",
+    "language": "Bahasa:",
+    "dark": "Mode gelap",
+    "light": "Mode terang"
+  },
+  "viewer": {
+    "close": "Tutup",
+    "previous": "Foto sebelumnya",
+    "next": "Foto berikutnya",
+    "zoomIn": "Perbesar",
+    "zoomOut": "Perkecil"
+  }
+}

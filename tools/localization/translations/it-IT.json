@@ -1,0 +1,65 @@
+{
+  "brand": {
+    "title": "FILMKIT",
+    "subtitle": "Fotocamera Analogica"
+  },
+  "hero": {
+    "headlineFirst": "Crea la tua fotocamera.",
+    "headlineSecond": "Trova la tua pellicola.",
+    "description": "Combina 24 corpi macchina, 64 obiettivi, 100 pellicole e 40 filtri per creare uno stile unico e personale.",
+    "purchaseMessage": "Acquisto singolo. Nessun abbonamento.",
+    "downloadAction": "Disponibile su Google Play ↗"
+  },
+  "editorial": {
+    "sec1Title": "Il tuo mondo analogico completo.",
+    "sec1Body": "FILMKIT porta l'anima della fotografia analogica nel tuo taschino. Una fotocamera modulare, ottiche vintage, simulazioni di pellicola e una camera oscura digitale — tutto in un'unica app Android.",
+    "sec2Title": "Assembla la tua fotocamera prima di scattare.",
+    "sec2Body": "Ogni combinazione ha un suo carattere unico. Sperimenta e osserva il risultato in tempo reale nel mirino.",
+    "camTitle": "24 Fotocamere",
+    "camBody": "Esplora telemetri 35mm, reflex meccaniche, medio formato, istantanee e panoramiche.",
+    "lensTitle": "64 Obiettivi",
+    "lensBody": "Scopri obiettivi fissi, grandangoli, teleobiettivi, sfocature artistiche, bokeh e fisheye.",
+    "filmTitle": "100 Pellicole",
+    "filmBody": "Simulazioni con colori naturali, toni cinematografici e bianco e nero classico.",
+    "filterTitle": "40 Filtri",
+    "filterBody": "Sperimenta con filtri di diffusione, effetto stella e filtri colorati.",
+    "workflowTitle": "Scatta. Sviluppa. Colleziona.",
+    "shootTitle": "Scatta",
+    "shootBody": "Crea la tua fotocamera, scegli la pellicola e scatta in tempo reale.",
+    "devTitle": "Sviluppa",
+    "devBody": "Ritrova i tuoi scatti nella camera oscura digitale con editing non distruttivo e LUT.",
+    "collectTitle": "Colleziona",
+    "collectBody": "Organizza i tuoi scatti in rullini virtuali e crea provini a contatto.",
+    "purchTitle": "Acquisto singolo. Tuo per sempre.",
+    "purchBody": "Tutti i 24 corpi, 64 obiettivi, 100 pellicole e 40 filtri inclusi in un solo acquisto. Senza pubblicità o abbonamenti.",
+    "tagline": "Un po' più di grana. Molta più emozione."
+  },
+  "faq": {
+    "title": "Domande frequenti",
+    "q1": "Che cos'è FILMKIT?",
+    "a1": "FILMKIT è un'applicazione fotocamera analogica modulare per Android.",
+    "q2": "Posso creare la mia fotocamera?",
+    "a2": "Sì, puoi combinare liberamente corpi, obiettivi, pellicole e filtri.",
+    "q3": "Posso antefare l'effetto prima di scattare?",
+    "a3": "Sì, il mirino mostra un'anteprima in tempo reale.",
+    "q4": "Richiede un abbonamento?",
+    "a4": "No, è un acquisto singolo senza costi ricorrenti.",
+    "q5": "Dove si scarica?",
+    "a5": "Sul Google Play Store: Disponibile su Google Play ↗."
+  },
+  "footer": {
+    "privacy": "Informativa sulla privacy",
+    "support": "Supporto tecnico",
+    "copyright": "© 2026 S²olstice. Tutti i diritti riservati.",
+    "language": "Lingua:",
+    "dark": "Modalità scura",
+    "light": "Modalità chiara"
+  },
+  "viewer": {
+    "close": "Chiudi",
+    "previous": "Foto precedente",
+    "next": "Foto successiva",
+    "zoomIn": "Ingrandisci",
+    "zoomOut": "Riduci"
+  }
+}

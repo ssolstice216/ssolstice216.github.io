@@ -1,0 +1,65 @@
+{
+  "brand": {
+    "title": "FILMKIT",
+    "subtitle": "Appareil Photo Argentique"
+  },
+  "hero": {
+    "headlineFirst": "Créez votre appareil.",
+    "headlineSecond": "Trouvez votre film.",
+    "description": "Combinez 24 boîtiers, 64 objectifs, 100 films et 40 filtres pour composer votre propre style photographique.",
+    "purchaseMessage": "Achat unique. Sans abonnement.",
+    "downloadAction": "Disponible sur Google Play ↗"
+  },
+  "editorial": {
+    "sec1Title": "Votre univers argentique complet.",
+    "sec1Body": "FILMKIT apporte l'esprit de la photographie argentique dans votre poche. Un appareil photo modulaire, une collection d'optiques vintage, une bibliothèque d'émulations de films et une chambre noire personnelle — le tout dans une seule application Android.",
+    "sec2Title": "Composez votre appareil avant de photographier.",
+    "sec2Body": "Chaque combinaison de boîtier, d'objectif, de film et de filtre possède son propre caractère. Explorez la collection et voyez vos choix prendre vie dans le viseur.",
+    "camTitle": "24 Boîtiers",
+    "camBody": "Découvrez des télémétriques 35mm, réflexes mécaniques, moyen format, appareils instantanés, panoramiques et expérimentaux.",
+    "lensTitle": "64 Objectifs",
+    "lensBody": "Explorez des focales fixes, grands-angles, téléobjectifs, flous artistiques, bokeh tournoyants, fisheye et sténopés.",
+    "filmTitle": "100 Films",
+    "filmBody": "Découvrez des émulations aux couleurs naturelles, tons cinématographiques, palettes nostalgiques et noir et blanc classique.",
+    "filterTitle": "40 Filtres",
+    "filterBody": "Expérimentez les filtres de diffusion, d'étoile et de couleur pour adoucir les hautes lumières.",
+    "workflowTitle": "Photographiez. Développez. Collectionnez.",
+    "shootTitle": "Photographiez",
+    "shootBody": "Composez votre appareil, choisissez votre film et visualisez le rendu en direct dans le viseur.",
+    "devTitle": "Développez",
+    "devBody": "Redécouvrez vos photos dans votre chambre noire numérique avec retouche non destructive, doubles expositions et LUTs.",
+    "collectTitle": "Collectionnez",
+    "collectBody": "Organisez vos photos en pellicules virtuelles, créez des planches-contacts et sauvegardez vos recettes.",
+    "purchTitle": "Un achat unique. À vous pour toujours.",
+    "purchBody": "Les 24 boîtiers, 64 objectifs, 100 films et 40 filtres inclus dans un seul achat. Sans pub. Sans abonnement. Sans achats intégrés.",
+    "tagline": "Un peu plus de grain. Beaucoup plus d'émotion."
+  },
+  "faq": {
+    "title": "Foire aux questions",
+    "q1": "Qu'est-ce que FILMKIT ?",
+    "a1": "FILMKIT est une application d'appareil photo argentique modulaire et de chambre noire numérique pour Android.",
+    "q2": "Puis-je composer mon propre appareil ?",
+    "a2": "Oui, vous pouvez combiner librement boîtiers, objectifs, films et filtres.",
+    "q3": "Puis-je voir l'effet avant de prendre la photo ?",
+    "a3": "Oui, le viseur offre une prévisualisation en temps réel.",
+    "q4": "FILMKIT nécessite-t-il un abonnement ?",
+    "a4": "Non, c'est un achat unique sans abonnement récurrent.",
+    "q5": "Où télécharger l'application ?",
+    "a5": "Disponible sur le Google Play Store: Disponible sur Google Play ↗."
+  },
+  "footer": {
+    "privacy": "Politique de confidentialité",
+    "support": "Support technique",
+    "copyright": "© 2026 S²olstice. Tous droits réservés.",
+    "language": "Langue:",
+    "dark": "Mode sombre",
+    "light": "Mode clair"
+  },
+  "viewer": {
+    "close": "Fermer",
+    "previous": "Photo précédente",
+    "next": "Photo suivante",
+    "zoomIn": "Agrandir",
+    "zoomOut": "Réduire"
+  }
+}

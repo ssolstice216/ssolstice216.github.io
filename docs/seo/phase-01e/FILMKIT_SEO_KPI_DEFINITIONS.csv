@@ -1,0 +1,7 @@
+KPI Name,Category,Data Source,Formula / Definition
+Indexed Canonical URLs,Technical SEO,Search Console API / Inspection,Count of indexed URLs (/filmkit/ /privacy.html /support.html)
+Organic Search Impressions,Search,Google Search Console,Count of impressions in Google Search results
+Organic Search Clicks,Search,Google Search Console,Count of user clicks from Google Search results
+Organic Search CTR,Search,Google Search Console,Organic Clicks / Organic Impressions
+Play Store Acquisitions,Acquisition,Google Play Console,Count of first-time acquisitions of com.s2.filmkit
+Paid Orders,Financial,Google Play Financial,Count of paid orders for com.s2.filmkit

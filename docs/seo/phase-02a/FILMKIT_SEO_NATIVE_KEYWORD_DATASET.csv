@@ -1,0 +1,9 @@
+Locale,Native Keyword,English Meaning,Target Path,Priority
+en-US,film camera app,film camera app,filmkit/index.html,P0
+vi-VN,ứng dụng máy ảnh film,film camera app,filmkit/vi/index.html,P0
+ja-JP,フィルムカメラアプリ,film camera app,filmkit/ja/index.html,P0
+ko-KR,필름 카메라 앱,film camera app,filmkit/ko/index.html,P0
+zh-Hans-CN,胶片相机 App,film camera app,filmkit/zh-cn/index.html,P0
+zh-Hant-TW,底片相機 App,film camera app,filmkit/zh-tw/index.html,P0
+de-DE,Analogkamera App,analog camera app,filmkit/de/index.html,P0
+fr-FR,application photo argentique,analog photo app,filmkit/fr/index.html,P0

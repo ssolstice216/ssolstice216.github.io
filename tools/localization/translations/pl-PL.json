@@ -1,0 +1,65 @@
+{
+  "brand": {
+    "title": "FILMKIT",
+    "subtitle": "Analogowy Aparat Fotograficzny"
+  },
+  "hero": {
+    "headlineFirst": "Zbuduj swój aparat.",
+    "headlineSecond": "Odkryj swój film.",
+    "description": "Połącz 24 korpusy aparatów, 64 obiektywy, 100 klisz i 40 filtrów, aby stworzyć własny, unikalny styl.",
+    "purchaseMessage": "Jednorazowy zakup. Bez subskrypcji.",
+    "downloadAction": "Pobierz z Google Play ↗"
+  },
+  "editorial": {
+    "sec1Title": "Twój pełny świat analogowy.",
+    "sec1Body": "FILMKIT przenosi ducha fotografii analogowej do Twojej kieszeni. Modułowy aparat, klasyczne obiektywy, symulacje klisz i cyfrowa ciemnia — wszystko w jednej aplikacji Android.",
+    "sec2Title": "Zbuduj aparat przed zrobieniem zdjęcia.",
+    "sec2Body": "Każde połączenie korpusu, obiektywu, kliszy i filtra ma swój unikalny charakter. Zobacz efekty na żywo w wizjerze.",
+    "camTitle": "24 Aparaty",
+    "camBody": "Odkryj klasyczne dalmierze 35mm, lustrzanki mechaniczne, średni format i aparaty natychmiastowe.",
+    "lensTitle": "64 Obiektywy",
+    "lensBody": "Poznaj obiektywy stałoogniskowe, szerokokątne, teleobiektywy, efekty bokeh, fisheye i otworkowe.",
+    "filmTitle": "100 Klisz",
+    "filmBody": "Odkryj symulacje klisz z naturalnymi kolorami, tonami kinowymi i klasyczną fotografią czarno-białą.",
+    "filterTitle": "40 Filtrów",
+    "filterBody": "Eksperymentuj z filtrami zmiękczającymi, dyfuzyjnymi i efektami gwiezdnymi.",
+    "workflowTitle": "Rób zdjęcia. Wywołuj. Kolekcjonuj.",
+    "shootTitle": "Rób zdjęcia",
+    "shootBody": "Zbuduj aparat, wybierz kliszę i oglądaj podgląd na żywo w wizjerze.",
+    "devTitle": "Wywołuj",
+    "devBody": "Odkrywaj zdjęcia na nowo w cyfrowej ciemni z edycją bezstratną i tabelami LUT.",
+    "collectTitle": "Kolekcjonuj",
+    "collectBody": "Organizuj zdjęcia w wirtualne rolki filmu i twórz stykówki.",
+    "purchTitle": "Jednorazowy zakup. Twój na zawsze.",
+    "purchBody": "Wszystkie 24 aparaty, 64 obiektywy, 100 klisz i 40 filtrów w jednym zakupie. Bez reklam i subskrypcji.",
+    "tagline": "Trochę więcej kliszy. Znacznie więcej emocji."
+  },
+  "faq": {
+    "title": "Często zadawane pytania",
+    "q1": "Czym jest FILMKIT?",
+    "a1": "FILMKIT to modułowy aparat analogowy i cyfrowa ciemnia dla systemu Android.",
+    "q2": "Czy mogę zbudować własny aparat?",
+    "a2": "Tak, możesz dowolnie łączyć korpusy, obiektywy, klisze i filtry.",
+    "q3": "Czy widzę podgląd efektu przed zrobieniem zdjęcia?",
+    "a3": "Tak, wizjer oferuje podgląd w czasie rzeczywistym.",
+    "q4": "Czy wymagana jest subskrypcja?",
+    "a4": "Nie, to jednorazowy zakup bez opłat abonamentowych.",
+    "q5": "Gdzie mogę pobrać aplikację?",
+    "a5": "W sklepie Google Play: Pobierz z Google Play ↗."
+  },
+  "footer": {
+    "privacy": "Polityka prywatności",
+    "support": "Wsparcie techniczne",
+    "copyright": "© 2026 S²olstice. Wszelkie prawa zastrzeżone.",
+    "language": "Język:",
+    "dark": "Tryb ciemny",
+    "light": "Tryb jasny"
+  },
+  "viewer": {
+    "close": "Zamknij",
+    "previous": "Poprzednie zdjęcie",
+    "next": "Następne zdjęcie",
+    "zoomIn": "Powiększ",
+    "zoomOut": "Pomniejsz"
+  }
+}

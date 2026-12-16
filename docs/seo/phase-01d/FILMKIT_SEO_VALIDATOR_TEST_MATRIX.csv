@@ -1,0 +1,6 @@
+Validator Function,Test Scope,Result,Status
+validate_sitemap(),sitemap.xml 23 URLs,PASS,100% Passed
+validate_html(),filmkit/index.html,PASS,100% Passed
+validate_html(),filmkit/privacy.html,PASS,100% Passed
+validate_html(),filmkit/support.html,PASS,100% Passed
+run_negative_tests(),Fixtures / Missing Canonical,PASS,Rejected Invalid Fixtures

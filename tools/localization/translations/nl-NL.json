@@ -1,0 +1,65 @@
+{
+  "brand": {
+    "title": "FILMKIT",
+    "subtitle": "Analoge Filmcamera"
+  },
+  "hero": {
+    "headlineFirst": "Bouw je eigen camera.",
+    "headlineSecond": "Vind jouw filmstijl.",
+    "description": "Combineer 24 camerabodys, 64 lenzen, 100 films en 40 filters om je eigen unieke fotografielook te creëren.",
+    "purchaseMessage": "Eenmalige aankoop. Geen abonnement.",
+    "downloadAction": "Download op Google Play ↗"
+  },
+  "editorial": {
+    "sec1Title": "Jouw complete analoge wereld.",
+    "sec1Body": "FILMKIT brengt de ziel van analoge fotografie naar je smartphone. Een modulaire filmcamera, vintage lenzen, filmsimulaties en een digitale donkere kamer — alles in één Android-app.",
+    "sec2Title": "Bouw je camera voordat je fotografeert.",
+    "sec2Body": "Elke combinatie van body, lens, film en filter heeft een eigen karakter. Zie je keuzes live tot leven komen in de zoeker.",
+    "camTitle": "24 Camera's",
+    "camBody": "Ontdek klassieke 35mm meetzoekers, mechanische spiegelreflexen, middenformaat en instant camera's.",
+    "lensTitle": "64 Lenzen",
+    "lensBody": "Ervaar vaste brandpunten, groothoek, telelenzen, dreamy soft focus, swirly bokeh en fisheye.",
+    "filmTitle": "100 Films",
+    "filmBody": "Ontdek filmsimulaties met natuurlijke kleuren, cinematografische tonen en klassiek zwart-wit.",
+    "filterTitle": "40 Filters",
+    "filterBody": "Experimenteer met mist-, diffusie- en sterrenfilters om licht te verzachten.",
+    "workflowTitle": "Fotografeer. Ontwikkel. Verzamel.",
+    "shootTitle": "Fotografeer",
+    "shootBody": "Bouw je camera, kies je film en zie het resultaat live in de zoeker.",
+    "devTitle": "Ontwikkel",
+    "devBody": "Herontdek je foto's in de digitale donkere kamer met niet-destructieve bewerking en LUT's.",
+    "collectTitle": "Verzamel",
+    "collectBody": "Organiseer foto's in virtuele filmrollen en maak contactafdrukken.",
+    "purchTitle": "Eenmalige aankoop. Voor altijd van jou.",
+    "purchBody": "Alle 24 camera's, 64 lenzen, 100 films en 40 filters inbegrepen in één aankoop. Geen reclame, geen abonnement.",
+    "tagline": "Een beetje meer film. Veel meer gevoel."
+  },
+  "faq": {
+    "title": "Veelgestelde vragen",
+    "q1": "Wat is FILMKIT?",
+    "a1": "FILMKIT is een modulaire analoge filmcamera en donkere kamer app voor Android.",
+    "q2": "Kan ik mijn eigen camera bouwen?",
+    "a2": "Ja, je kunt vrij combineren tussen body's, lenzen, films en filters.",
+    "q3": "Kan ik het effect vooraf bekijken?",
+    "a3": "Ja, de zoeker toont een live realtime voorbeeld.",
+    "q4": "Is er een abonnement nodig?",
+    "a4": "Nee, het is een eenmalige aankoop zonder terugkerende kosten.",
+    "q5": "Waar kan ik de app downloaden?",
+    "a5": "In de Google Play Store: Download op Google Play ↗."
+  },
+  "footer": {
+    "privacy": "Privacybeleid",
+    "support": "Ondersteuning",
+    "copyright": "© 2026 S²olstice. Alle rechten voorbehouden.",
+    "language": "Taal:",
+    "dark": "Donkere modus",
+    "light": "Lichte modus"
+  },
+  "viewer": {
+    "close": "Sluiten",
+    "previous": "Vorige foto",
+    "next": "Volgende foto",
+    "zoomIn": "Inzoomen",
+    "zoomOut": "Uitzoomen"
+  }
+}

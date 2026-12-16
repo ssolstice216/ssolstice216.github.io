@@ -1,0 +1,5 @@
+Finding ID,Category,Description,Resolution Action,Status
+LOC-001,Language Navigation,JS-dependent language selector,Replaced with non-JS HTML details/summary anchor links,RESOLVED
+LOC-002,Translation Schema,Incomplete key coverage in dictionaries,Verified 100% required keys across 18 locales,RESOLVED
+LOC-003,RTL Layout,Arabic RTL reading direction,Applied dir=rtl to ar-SA with 0 image mirroring,RESOLVED
+LOC-004,Negative Fixtures,Missing localization negative tests,Added negative fixtures in docs/seo/phase-02a1/fixtures/,RESOLVED

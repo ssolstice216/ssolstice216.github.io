@@ -1,0 +1,65 @@
+{
+  "brand": {
+    "title": "FILMKIT",
+    "subtitle": "Analoge Filmkamera"
+  },
+  "hero": {
+    "headlineFirst": "Bauen Sie Ihre Kamera.",
+    "headlineSecond": "Finden Sie Ihren Film.",
+    "description": "Kombinieren Sie 24 Kameragehäuse, 64 Objektive, 100 Filme und 40 Filter für Ihren ganz persönlichen Look.",
+    "purchaseMessage": "Einmaliger Kauf. Kein Abonnement.",
+    "downloadAction": "Bei Google Play laden ↗"
+  },
+  "editorial": {
+    "sec1Title": "Ihre gesamte analoge Welt.",
+    "sec1Body": "FILMKIT bringt den Geist der analogen Fotografie in Ihre Tasche. Eine modulare Filmkamera, klassische Objektive, Filmsimulationen und eine Dunkelkammer — alles in einer Android-App.",
+    "sec2Title": "Stellen Sie Ihre Kamera vor der Aufnahme zusammen.",
+    "sec2Body": "Jede Kombination aus Gehäuse, Objektiv, Film und Filter hat ihren eigenen Charakter. Erleben Sie Ihre Auswahl live im Sucher.",
+    "camTitle": "24 Kameras",
+    "camBody": "Entdecken Sie 35mm-Messsucher, mechanische Spiegelreflexkameras, Mittelformat, Sofortbild und Panorama-Design.",
+    "lensTitle": "64 Objektive",
+    "lensBody": "Erleben Sie Festbrennweiten, Weitwinkel, Teleobjektive, Weichzeichner, Swirly Bokeh, Fisheye und Lochblenden.",
+    "filmTitle": "100 Filme",
+    "filmBody": "Entdecken Sie Filmsimulationen mit natürlichen Farben, nostalgischen Paletten und Schwarz-Weiß-Fotografie.",
+    "filterTitle": "40 Filter",
+    "filterBody": "Experimentieren Sie mit Nebel, Diffusion, Sterneneffekten und Farbfiltern.",
+    "workflowTitle": "Fotografieren. Entwickeln. Sammeln.",
+    "shootTitle": "Fotografieren",
+    "shootBody": "Bauen Sie Ihre Kamera, wählen Sie den Film und erleben Sie das Bild live im Sucher.",
+    "devTitle": "Entwickeln",
+    "devBody": "Entdecken Sie Ihre Fotos in der digitalen Dunkelkammer mit zerstörungsfreier Bearbeitung und LUTs neu.",
+    "collectTitle": "Sammeln",
+    "collectBody": "Organisieren Sie Ihre Fotos in virtuellen Filmrollen und erstellen Sie Kontaktabzüge.",
+    "purchTitle": "Einmaliger Kauf. Für immer Ihres.",
+    "purchBody": "Alle 24 Kameras, 64 Objektive, 100 Filme, 40 Filter. Die gesamte Sammlung in einem Kauf. Keine Werbung. Kein Abo. Keine In-App-Käufe.",
+    "tagline": "Ein bisschen mehr Film. Ein bisschen mehr Gefühl."
+  },
+  "faq": {
+    "title": "Häufig gestellte Fragen",
+    "q1": "Was ist FILMKIT?",
+    "a1": "FILMKIT ist eine modulare analoge Filmkamera-App für Android mit digitaler Dunkelkammer.",
+    "q2": "Kann ich meine eigene Kamera bauen?",
+    "a2": "Ja, Sie können Gehäuse, Objektive, Filme und Filter frei kombinieren.",
+    "q3": "Sehe ich den Effekt vor der Aufnahme?",
+    "a3": "Ja, der Sucher bietet eine Echtzeit-Vorschau.",
+    "q4": "Ist ein Abonnement erforderlich?",
+    "a4": "Nein, es ist ein einmaliger Kauf ohne Abo-Gebühren.",
+    "q5": "Wo kann ich die App herunterladen?",
+    "a5": "Im Google Play Store: Bei Google Play laden ↗."
+  },
+  "footer": {
+    "privacy": "Datenschutzrichtlinie",
+    "support": "Kundensupport",
+    "copyright": "© 2026 S²olstice. Alle Rechte vorbehalten.",
+    "language": "Sprache:",
+    "dark": "Dunkelmodus",
+    "light": "Hellmodus"
+  },
+  "viewer": {
+    "close": "Schließen",
+    "previous": "Vorheriges Foto",
+    "next": "Nächstes Foto",
+    "zoomIn": "Vergrößern",
+    "zoomOut": "Verkleinern"
+  }
+}

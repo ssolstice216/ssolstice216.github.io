@@ -1,0 +1,7 @@
+Functional Component,Test Action,Expected Behavior,Status
+Google Play CTA,Click CTA Button,Navigates to com.s2.filmkit Play Store page,PASS
+Photo Gallery,Click Thumbnail,Opens fullscreen dark photo viewer,PASS
+Photo Viewer,Press Esc / Click Close,Dismisses photo viewer & restores focus,PASS
+Theme Switcher,Select Theme from Selector,Updates data-skin dynamically,PASS
+Dark/Light Toggle,Click Theme Toggle,Toggles data-theme dark/light,PASS
+Internal Navigation,Click Privacy / Support,Navigates cleanly to privacy/support pages,PASS

@@ -1,0 +1,65 @@
+{
+  "brand": {
+    "title": "FILMKIT",
+    "subtitle": "底片模擬相機"
+  },
+  "hero": {
+    "headlineFirst": "打造你的專屬相機。",
+    "headlineSecond": "尋找你的底片質感。",
+    "description": "結合 24 款相機機身、64 款鏡頭、100 款底片與 40 款濾鏡，自由組合出完全屬於你的獨特風格。",
+    "purchaseMessage": "一次性購買。無訂閱費用。",
+    "downloadAction": "在 Google Play 下載 ↗"
+  },
+  "editorial": {
+    "sec1Title": "屬於你的完整底片世界。",
+    "sec1Body": "FILMKIT 將底片攝影的靈魂裝進你的口袋。一款模組化底片相機、復古光學鏡頭庫、底片模擬色彩庫以及個人暗房 — 盡在這一款 Android 應用程式中。自由組裝相機，探索專屬色彩。",
+    "sec2Title": "拍攝之前，組裝屬於你的相機。",
+    "sec2Body": "機身、鏡頭、底片與濾鏡的每一種組合都充滿個性。在取景器中實時感受你的創意碰撞。",
+    "camTitle": "24 款機身",
+    "camBody": "探索經典 35mm 旁軸、機械單眼、中畫幅、拍立得、寬幅及實驗性相機設計。",
+    "lensTitle": "64 款鏡頭",
+    "lensBody": "體驗定焦、廣角、長焦、夢幻柔焦、旋轉焦外、魚眼及針孔攝影。",
+    "filmTitle": "100 款底片",
+    "filmBody": "模擬自然色彩、電影底片色調、復古懷舊色調及經典黑白攝影。",
+    "filterTitle": "40 款濾鏡",
+    "filterBody": "嘗試柔光、擴散、星光及色彩濾鏡，軟化高光，重塑光影。",
+    "workflowTitle": "拍攝。暗房。收藏。",
+    "shootTitle": "拍攝",
+    "shootBody": "組裝相機，選擇鏡頭與底片，在取景器中實時預覽與拍攝。",
+    "devTitle": "暗房",
+    "devBody": "在數位暗房中透過無損編輯、雙重曝光與自訂 LUT 重新探索照片。",
+    "collectTitle": "收藏",
+    "collectBody": "將照片整理至虛擬底片卷，製作印相樣張(Contact Sheet)，保存專屬配方。",
+    "purchTitle": "一次購買，永久擁有。",
+    "purchBody": "包含全部 24 款機身、64 款鏡頭、100 款底片與 40 款濾鏡。一次買斷，無廣告，無訂閱，無內購。",
+    "tagline": "多一點底片質感，多一點情緒表達。"
+  },
+  "faq": {
+    "title": "常見問題",
+    "q1": "FILMKIT 是什麼？",
+    "a1": "FILMKIT 是一款 Android 平台上的模組化底片模擬相機與暗房應用程式。",
+    "q2": "我可以自己組裝相機嗎？",
+    "a2": "是的，你可以自由搭配機身、鏡頭、底片和濾鏡。",
+    "q3": "拍攝前可以實時預覽底片效果嗎？",
+    "a3": "可以，取景器支援實時渲染預覽。",
+    "q4": "FILMKIT 需要按月訂閱嗎？",
+    "a4": "不需要，FILMKIT 為一次性買斷制，無後續訂閱費用。",
+    "q5": "在哪裡可以下載？",
+    "a5": "可在 Google Play 商店搜尋並下載: 在 Google Play 下載 ↗。"
+  },
+  "footer": {
+    "privacy": "隱私權政策",
+    "support": "技術支援",
+    "copyright": "© 2026 S²olstice. 保留所有權利。",
+    "language": "語言:",
+    "dark": "深色模式",
+    "light": "淺色模式"
+  },
+  "viewer": {
+    "close": "關閉",
+    "previous": "上一張照片",
+    "next": "下一張照片",
+    "zoomIn": "放大",
+    "zoomOut": "縮小"
+  }
+}

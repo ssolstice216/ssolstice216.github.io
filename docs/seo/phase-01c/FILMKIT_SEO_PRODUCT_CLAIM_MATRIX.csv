@@ -1,0 +1,7 @@
+Claim,Source Evidence,Public Claim Verification,Status
+24 Camera Bodies,assets/js/product/filmkit-data.js,VERIFIED,PASS
+64 Optical Lenses,assets/js/product/filmkit-data.js,VERIFIED,PASS
+100 Film Emulsions,assets/js/product/filmkit-data.js,VERIFIED,PASS
+40 Optical Filters,assets/js/product/filmkit-data.js,VERIFIED,PASS
+One-Time Purchase No Subscription,filmkit/index.html & support.html,VERIFIED,PASS
+100% On-Device Local Processing,filmkit/privacy.html,VERIFIED,PASS

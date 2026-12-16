@@ -3,8 +3,38 @@
 <head>
     <meta charset="utf-8"/>
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-    <meta name="description" content="Official Support and Help Center for FILMKIT — A Film Photography Experience by SSOLSTICE."/>
-    <title>FILMKIT Support — SSOLSTICE</title>
+    <!-- TECHNICAL & SOCIAL SEO METADATA -->
+    <title>FILMKIT Support – Help, Purchases &amp; Troubleshooting</title>
+    <meta name="description" content="Get help with FILMKIT for Android. Find information about purchases, refunds, reinstalling the app, camera compatibility and technical issues."/>
+    <link rel="canonical" href="https://ssolstice.dev/filmkit/support.html"/>
+    <meta name="robots" content="index, follow"/>
+
+    <!-- OPEN GRAPH SOCIAL METADATA -->
+    <meta property="og:title" content="FILMKIT Support"/>
+    <meta property="og:description" content="Official help for FILMKIT, including purchases, compatibility and troubleshooting."/>
+    <meta property="og:type" content="website"/>
+    <meta property="og:url" content="https://ssolstice.dev/filmkit/support.html"/>
+    <meta property="og:site_name" content="FILMKIT"/>
+    <meta property="og:locale" content="en_US"/>
+    <meta property="og:image" content="https://ssolstice.dev/filmkit/assets/images/og-filmkit-cover.jpg"/>
+
+    <!-- TWITTER CARD METADATA -->
+    <meta name="twitter:card" content="summary_large_image"/>
+    <meta name="twitter:title" content="FILMKIT Support"/>
+    <meta name="twitter:description" content="Official help for FILMKIT, including purchases, compatibility and troubleshooting."/>
+    <meta name="twitter:image" content="https://ssolstice.dev/filmkit/assets/images/og-filmkit-cover.jpg"/>
+
+    <!-- SCHEMA.ORG STRUCTURED DATA -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": "https://ssolstice.dev/filmkit/support.html#webpage",
+      "url": "https://ssolstice.dev/filmkit/support.html",
+      "name": "FILMKIT Support – Help, Purchases & Troubleshooting",
+      "description": "Get help with FILMKIT for Android. Find information about purchases, refunds, reinstalling the app, camera compatibility and technical issues."
+    }
+    </script>
     <link rel="icon" type="image/svg+xml" href="../icon_filmkit.svg"/>
     <link rel="stylesheet" href="assets/fonts/fonts.css"/>
     <link rel="stylesheet" href="../assets/css/portal.css"/>
@@ -139,134 +169,131 @@
 <body>
 
     <div class="fk-info-container">
-        <!-- BRAND HEADER -->
-        <header class="fk-header-brand">
-            <img src="../icon_filmkit.svg" alt="FILMKIT" class="fk-brand-icon"/>
-            <div>
-                <div class="fk-brand-title">FILMKIT</div>
+        <!-- BRAND HEADER WITH TOP BAR RIGHT CONTROLS -->
+        <header class="fk-header-brand" style="display: flex; align-items: center; justify-content: space-between;">
+            <div style="display: flex; align-items: center; gap: 14px;">
+                <img src="../icon_filmkit.svg" alt="FILMKIT" class="fk-brand-icon"/>
+                <div>
+                    <div class="fk-brand-title">FILMKIT</div>
+                </div>
+            </div>
+            <div style="display: flex; align-items: center; gap: 14px; font-size: 13px;">
+                <a href="#" id="theme-toggle-btn" style="cursor: pointer; text-decoration: none; font-size: 13px; font-weight: 500;" onclick="ThemeModeService.toggleThemeMode(); return false;">🌙 Dark Mode</a>
+                <span>
+                    <label for="fk-language-select" data-i18n="footer.language" style="margin-right: 4px; font-size: 12px;">Language:</label>
+                    <select id="fk-language-select" class="skin-select" style="font-size: 12px; padding: 3px 8px;"></select>
+                </span>
             </div>
         </header>
 
         <main>
-            <h1 class="fk-info-h1">FILMKIT Support</h1>
+            <h1 class="fk-info-h1" data-i18n="supportPage.title">FILMKIT Support</h1>
 
-            <p>
+            <p data-i18n="supportPage.intro">
                 Need help with FILMKIT? We're here to help with technical issues, purchases, refunds, and any questions about the app.
             </p>
 
             <!-- CONTACT US -->
-            <h2 class="fk-info-h2">Contact us</h2>
+            <h2 class="fk-info-h2" data-i18n="supportPage.contactTitle">Contact us</h2>
             <p>
                 <strong>Email:</strong> <a href="mailto:filmkitsapp@gmail.com"><strong>filmkitsapp@gmail.com</strong></a>
             </p>
-            <p style="margin-top: 8px;">
+            <p style="margin-top: 8px;" data-i18n="supportPage.contactHelp">
                 For technical issues, questions, or feedback, please contact us directly. When reporting a problem, including the following information will help us understand and resolve it more quickly:
             </p>
             <ul style="padding-left: 20px; margin: 8px 0 16px;">
-                <li>Device manufacturer and model</li>
-                <li>Android version</li>
-                <li>FILMKIT version</li>
-                <li>Description of the issue</li>
-                <li>Steps to reproduce the issue</li>
-                <li>Screenshots or screen recordings, if available</li>
+                <li data-i18n="supportPage.itemDevice">Device manufacturer and model</li>
+                <li data-i18n="supportPage.itemAndroid">Android version</li>
+                <li data-i18n="supportPage.itemVersion">FILMKIT version</li>
+                <li data-i18n="supportPage.itemDesc">Description of the issue</li>
+                <li data-i18n="supportPage.itemSteps">Steps to reproduce the issue</li>
+                <li data-i18n="supportPage.itemScreenshots">Screenshots or screen recordings, if available</li>
             </ul>
-            <p>
+            <p data-i18n="supportPage.gpaNote">
                 For purchase or refund inquiries, please include your Google Play order number, which begins with <code>GPA.</code>
             </p>
 
             <!-- RESPONSE TIMES -->
-            <h2 class="fk-info-h2">Response times</h2>
-            <p>
+            <h2 class="fk-info-h2" data-i18n="supportPage.respTitle">Response times</h2>
+            <p data-i18n="supportPage.respBody">
                 We aim to respond to support requests within 3 business days.<br/>
                 Purchase and refund inquiries are prioritized, with a target response time of 24 hours.
             </p>
 
             <!-- PURCHASES -->
-            <h2 class="fk-info-h2">Purchases</h2>
-            <p>
+            <h2 class="fk-info-h2" data-i18n="supportPage.purchasesTitle">Purchases</h2>
+            <p data-i18n="supportPage.purchasesBody">
                 FILMKIT is a one-time paid application available through Google Play. Your purchase includes access to all features and collections included in the app.
             </p>
             <ul style="padding-left: 20px; margin: 8px 0 16px;">
-                <li>No subscriptions.</li>
-                <li>No in-app purchases.</li>
-                <li>No recurring fees.</li>
+                <li data-i18n="supportPage.noSub">No subscriptions.</li>
+                <li data-i18n="supportPage.noIap">No in-app purchases.</li>
+                <li data-i18n="supportPage.noFees">No recurring fees.</li>
             </ul>
-            <p>
+            <p data-i18n="supportPage.paymentsNote">
                 All payments are processed through Google Play. There is no subscription to manage or cancel.
             </p>
 
             <!-- REINSTALLING FILMKIT -->
-            <h2 class="fk-info-h2">Reinstalling FILMKIT</h2>
-            <p>
+            <h2 class="fk-info-h2" data-i18n="supportPage.reinstallTitle">Reinstalling FILMKIT</h2>
+            <p data-i18n="supportPage.reinstallBody">
                 If you have already purchased FILMKIT, you can reinstall it on a compatible Android device using the same Google account, subject to Google Play availability.<br/>
                 You do not need to purchase the app again.<br/>
                 If Google Play asks you to pay again, please check that you are signed in with the Google account used for your original purchase.
             </p>
 
             <!-- REFUNDS -->
-            <h2 class="fk-info-h2">Refunds</h2>
-            <p>
+            <h2 class="fk-info-h2" data-i18n="supportPage.refundsTitle">Refunds</h2>
+            <p data-i18n="supportPage.refundsBody">
                 Refund requests are handled in accordance with Google Play policies and applicable consumer protection laws.
             </p>
             <p style="margin-top: 10px;">
-                <strong>Within 48 hours of purchase</strong><br/>
-                You may request a refund directly through Google Play. Eligibility depends on the circumstances of your purchase and Google's refund policies.<br/>
-                👉 <a href="https://support.google.com/googleplay/answer/15574897?hl=en" target="_blank" rel="noopener noreferrer">Request a Google Play refund ↗</a>
+                <strong data-i18n="supportPage.within48Title">Within 48 hours of purchase</strong><br/>
+                <span data-i18n="supportPage.within48Body">You may request a refund directly through Google Play. Eligibility depends on the circumstances of your purchase and Google's refund policies.</span><br/>
+                👉 <a href="https://support.google.com/googleplay/answer/15574897?hl=en" target="_blank" rel="noopener noreferrer" data-i18n="supportPage.refundLink">Request a Google Play refund ↗</a>
             </p>
             <p style="margin-top: 10px;">
-                <strong>After 48 hours</strong><br/>
-                Please contact us directly at <a href="mailto:filmkitsapp@gmail.com">filmkitsapp@gmail.com</a> with your Google Play order number (GPA) and a description of the issue.<br/>
-                We review refund requests individually, particularly in cases involving accidental charges, device incompatibility, or technical problems that prevent the app from functioning as intended.
-            </p>
-            <p style="font-size: 13px; color: var(--portal-muted); margin-top: 6px;">
-                Nothing in this policy limits your statutory consumer rights.
+                <strong data-i18n="supportPage.after48Title">After 48 hours</strong><br/>
+                <span data-i18n="supportPage.after48Body">Please contact us directly at <a href="mailto:filmkitsapp@gmail.com">filmkitsapp@gmail.com</a> with your Google Play order number (GPA) and a description of the issue.<br/>
+                We review refund requests individually, particularly in cases involving accidental charges, device incompatibility, or technical problems that prevent the app from functioning as intended.</span>
             </p>
 
             <!-- UNDERSTANDING THE FILM EXPERIENCE -->
-            <h2 class="fk-info-h2">Understanding the film experience</h2>
-            <p>
+            <h2 class="fk-info-h2" data-i18n="supportPage.filmExpTitle">Understanding the film experience</h2>
+            <p data-i18n="supportPage.filmExpBody">
                 FILMKIT is designed to recreate the character and imperfections of analog photography. Different combinations of camera bodies, lenses, film stocks, and optical filters produce different visual results.
-            </p>
-            <p style="margin-top: 8px;">
-                Characteristics such as film grain, halation, bloom, color shifts, light leaks, vignetting, lens distortion, and film borders may be intentional parts of the photographic experience.<br/>
-                These characteristics are not necessarily technical defects. If an effect appears incorrectly or prevents the app from functioning as intended, please contact us.
             </p>
 
             <!-- DEVICE COMPATIBILITY -->
-            <h2 class="fk-info-h2">Device compatibility</h2>
-            <p>
+            <h2 class="fk-info-h2" data-i18n="supportPage.compatTitle">Device compatibility</h2>
+            <p data-i18n="supportPage.compatBody">
                 FILMKIT uses your device's camera hardware and image processing capabilities. Available camera features, image quality, and processing performance may vary depending on your device, Android version, and hardware capabilities.<br/>
                 If you experience crashes, camera freezes, capture failures, or problems saving photos, please let us know so we can investigate.
             </p>
 
             <!-- FEEDBACK & SUGGESTIONS -->
-            <h2 class="fk-info-h2">Feedback &amp; suggestions</h2>
-            <p>
+            <h2 class="fk-info-h2" data-i18n="supportPage.feedbackTitle">Feedback &amp; suggestions</h2>
+            <p data-i18n="supportPage.feedbackBody">
                 FILMKIT is built for people who enjoy the character, creativity, and experience of film photography.<br/>
                 We welcome your feedback, feature suggestions, and ideas for new cameras, lenses, films, and creative tools. Your feedback helps shape the future of FILMKIT.
             </p>
 
             <!-- DEVELOPER -->
-            <h2 class="fk-info-h2">Developer</h2>
+            <h2 class="fk-info-h2" data-i18n="supportPage.devTitle">Developer</h2>
             <p>
                 <strong>SSOLSTICE</strong><br/>
                 <strong>Website:</strong> <a href="https://ssolstice.dev/filmkit/">https://ssolstice.dev/filmkit/</a><br/>
                 <strong>Email:</strong> <a href="mailto:filmkitsapp@gmail.com">filmkitsapp@gmail.com</a><br/>
                 <strong>Privacy Policy:</strong> <a href="privacy.html">FILMKIT</a><br/>
-                <span style="font-size: 13px; color: var(--portal-muted); font-style: italic; margin-top: 4px; display: inline-block;">Made in Vietnam with love.</span>
+                <span style="font-size: 13px; color: var(--portal-muted); font-style: italic; margin-top: 4px; display: inline-block;" data-i18n="supportPage.madeInVn">Made in Vietnam with love.</span>
             </p>
         </main>
 
-        <!-- MINIMAL FOOTER WITH COMPACT LANGUAGE SELECTOR -->
+        <!-- MINIMAL FOOTER -->
         <footer class="fk-minimal-footer">
             <nav class="fk-footer-nav">
                 <a href="index.html">← Back to FILMKIT</a> ·
-                <a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a> ·
-                <a href="#" id="theme-toggle-btn" style="cursor: pointer; text-decoration: none;" onclick="ThemeModeService.toggleThemeMode(); return false;">🌙 Dark Mode</a> ·
-                <span>
-                    <label for="fk-language-select" data-i18n="footer.language" style="margin-right: 4px;">Language:</label>
-                    <select id="fk-language-select" class="skin-select" style="font-size: 11px; padding: 2px 6px;"></select>
-                </span>
+                <a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a>
             </nav>
             <div data-i18n="footer.copyright">© 2026 S²olstice. All rights reserved.</div>
         </footer>

@@ -1,0 +1,65 @@
+{
+  "brand": {
+    "title": "FILMKIT",
+    "subtitle": "Câmera Analógica de Filme"
+  },
+  "hero": {
+    "headlineFirst": "Monte sua câmera.",
+    "headlineSecond": "Encontre seu filme.",
+    "description": "Combine 24 corpos de câmera, 64 lentes, 100 filmes e 40 filtros para criar um visual totalmente seu.",
+    "purchaseMessage": "Compra única. Sem assinatura.",
+    "downloadAction": "Baixar no Google Play ↗"
+  },
+  "editorial": {
+    "sec1Title": "Seu mundo analógico completo.",
+    "sec1Body": "O FILMKIT traz a alma da fotografia analógica para o seu bolso. Uma câmera modular, lentes vintage, emulações de filme e câmara escura digital — tudo em um aplicativo Android.",
+    "sec2Title": "Monte sua câmera antes de fotografar.",
+    "sec2Body": "Cada combinação de corpo, lente, filme e filtro tem sua própria personalidade. Veja suas escolhas ganharem vida no visor.",
+    "camTitle": "24 Câmeras",
+    "camBody": "Explore câmeras 35mm clássicas, SLRs mecânicas, médio formato, instantâneas e panorâmicas.",
+    "lensTitle": "64 Lentes",
+    "lensBody": "Descubra lentes fixas, grande-angulares, teleobjetivas, bokeh suave, olho de peixe e estenopeica.",
+    "filmTitle": "100 Filmes",
+    "filmBody": "Explore simulações de filme com cores naturais, tons cinematográficos e preto e branco clássico.",
+    "filterTitle": "40 Filtros",
+    "filterBody": "Experimente filtros de névoa, difusão, efeito estrela e filtros coloridos.",
+    "workflowTitle": "Fotografe. Revele. Colecione.",
+    "shootTitle": "Fotografe",
+    "shootBody": "Monte sua câmera, escolha seu filme e fotografe com visualização em tempo real.",
+    "devTitle": "Revele",
+    "devBody": "Redescubra suas fotos na câmara escura digital com edição não destrutiva e LUTs.",
+    "collectTitle": "Colecione",
+    "collectBody": "Organize suas fotos em rolos de filme virtuais e crie folhas de contato.",
+    "purchTitle": "Compra única. Sua para sempre.",
+    "purchBody": "Todas as 24 câmeras, 64 lentes, 100 filmes e 40 filtros incluídos em um único pagamento. Sem anúncios, sem assinatura, sem compras no app.",
+    "tagline": "Mais grão. Mais sentimento."
+  },
+  "faq": {
+    "title": "Perguntas frequentes",
+    "q1": "O que é o FILMKIT?",
+    "a1": "O FILMKIT é um aplicativo de câmera analógica modular e câmara escura para Android.",
+    "q2": "Posso montar minha própria câmera?",
+    "a2": "Sim, você pode combinar corpos, lentes, filmes e filtros livremente.",
+    "q3": "Posso ver o efeito antes de fotografar?",
+    "a3": "Sim, o visor oferece pré-visualização em tempo real.",
+    "q4": "Precisa de assinatura mensal?",
+    "a4": "Não, é uma compra única sem cobranças recorrentes.",
+    "q5": "Onde posso baixar?",
+    "a5": "Disponível na Google Play Store: Baixar no Google Play ↗."
+  },
+  "footer": {
+    "privacy": "Política de Privacidade",
+    "support": "Suporte Técnico",
+    "copyright": "© 2026 S²olstice. Todos os direitos reservados.",
+    "language": "Idioma:",
+    "dark": "Modo escuro",
+    "light": "Modo claro"
+  },
+  "viewer": {
+    "close": "Fechar",
+    "previous": "Foto anterior",
+    "next": "Próxima foto",
+    "zoomIn": "Aumentar zoom",
+    "zoomOut": "Diminuir zoom"
+  }
+}

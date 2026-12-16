@@ -1,0 +1,10 @@
+Audit Category,Weight,Score,Status,Primary Finding
+Crawlability & Indexability,20%,45,P0,FILMKIT pages missing from sitemap.xml
+Metadata & Technical SEO,15%,50,P0,Missing rel=canonical & Open Graph tags
+Content & Search Intent,20%,85,PASS,Strong editorial headline & product messaging
+Performance & Core Web Vitals,15%,88,PASS,Lightweight WebP assets & fast rendering
+Mobile Experience,10%,90,PASS,0 horizontal overflow & fluid layout
+Structured Data & Social,8%,30,P1,Missing JSON-LD SoftwareApplication schema
+Accessibility & Semantics,7%,80,PASS,Clean HTML5 & 44px+ touch targets
+Google Play Conversion,5%,85,PASS,Direct package CTA com.s2.filmkit
+Overall Total,100%,67.5,AUDIT COMPLETE,Read-only audit complete with access limitations

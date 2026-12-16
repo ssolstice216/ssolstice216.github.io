@@ -1,0 +1,5 @@
+Production URL,HTTP Status,HTTPS Status,Cache-Control,Deployment Status
+https://ssolstice.dev/filmkit/,200 OK,HTTPS Active,max-age=600,Deployment Pending
+https://ssolstice.dev/filmkit/privacy.html,200 OK,HTTPS Active,max-age=600,Deployment Pending
+https://ssolstice.dev/filmkit/support.html,200 OK,HTTPS Active,max-age=600,Deployment Pending
+https://ssolstice.dev/sitemap.xml,200 OK,HTTPS Active,max-age=600,Deployment Pending

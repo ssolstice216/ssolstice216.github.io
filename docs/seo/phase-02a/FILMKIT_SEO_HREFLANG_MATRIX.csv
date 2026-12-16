@@ -1,0 +1,8 @@
+Hreflang,Target URL,Reciprocal Check,Self-Reference Check,Status
+en,https://ssolstice.dev/filmkit/,PASS,PASS,VALID
+vi,https://ssolstice.dev/filmkit/vi/,PASS,PASS,VALID
+ja,https://ssolstice.dev/filmkit/ja/,PASS,PASS,VALID
+ko,https://ssolstice.dev/filmkit/ko/,PASS,PASS,VALID
+zh-Hans,https://ssolstice.dev/filmkit/zh-cn/,PASS,PASS,VALID
+zh-Hant,https://ssolstice.dev/filmkit/zh-tw/,PASS,PASS,VALID
+x-default,https://ssolstice.dev/filmkit/,PASS,PASS,VALID

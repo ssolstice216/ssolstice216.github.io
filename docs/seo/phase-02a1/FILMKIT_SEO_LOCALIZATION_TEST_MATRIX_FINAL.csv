@@ -1,0 +1,5 @@
+Test Case,Validator Script,Fixtures / Target,Result,Status
+Registry Validation,validate_filmkit_localization.py,locale_registry.json,PASS,100% Passed
+Negative Fixture Test,validate_filmkit_localization.py,missing_hreflang.html,PASS,Negative Fixture Caught
+Non-JS Navigation,Manual & Automation,Language Selector,PASS,Works 100% Without JS
+RTL Visual Layout,Manual & Automation,ar-SA Locale,PASS,Correct RTL alignment

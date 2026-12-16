@@ -1,0 +1,20 @@
+[
+  { "slug": "en", "code": "en-US", "hreflang": "en", "name": "English (US)", "nativeName": "English (US)", "dir": "ltr", "canonical": "https://ssolstice.dev/filmkit/", "path": "filmkit/index.html", "isDefault": true },
+  { "slug": "vi", "code": "vi-VN", "hreflang": "vi", "name": "Vietnamese", "nativeName": "Tiếng Việt", "dir": "ltr", "canonical": "https://ssolstice.dev/filmkit/vi/", "path": "filmkit/vi/index.html" },
+  { "slug": "ja", "code": "ja-JP", "hreflang": "ja", "name": "Japanese", "nativeName": "日本語", "dir": "ltr", "canonical": "https://ssolstice.dev/filmkit/ja/", "path": "filmkit/ja/index.html" },
+  { "slug": "ko", "code": "ko-KR", "hreflang": "ko", "name": "Korean", "nativeName": "한국어", "dir": "ltr", "canonical": "https://ssolstice.dev/filmkit/ko/", "path": "filmkit/ko/index.html" },
+  { "slug": "zh-cn", "code": "zh-Hans-CN", "hreflang": "zh-Hans", "name": "Chinese (Simplified)", "nativeName": "简体中文", "dir": "ltr", "canonical": "https://ssolstice.dev/filmkit/zh-cn/", "path": "filmkit/zh-cn/index.html" },
+  { "slug": "zh-tw", "code": "zh-Hant-TW", "hreflang": "zh-Hant", "name": "Chinese (Traditional)", "nativeName": "繁體中文", "dir": "ltr", "canonical": "https://ssolstice.dev/filmkit/zh-tw/", "path": "filmkit/zh-tw/index.html" },
+  { "slug": "fr", "code": "fr-FR", "hreflang": "fr", "name": "French", "nativeName": "Français", "dir": "ltr", "canonical": "https://ssolstice.dev/filmkit/fr/", "path": "filmkit/fr/index.html" },
+  { "slug": "de", "code": "de-DE", "hreflang": "de", "name": "German", "nativeName": "Deutsch", "dir": "ltr", "canonical": "https://ssolstice.dev/filmkit/de/", "path": "filmkit/de/index.html" },
+  { "slug": "es", "code": "es-419", "hreflang": "es", "name": "Spanish", "nativeName": "Español", "dir": "ltr", "canonical": "https://ssolstice.dev/filmkit/es/", "path": "filmkit/es/index.html" },
+  { "slug": "pt-br", "code": "pt-BR", "hreflang": "pt-BR", "name": "Portuguese (Brazil)", "nativeName": "Português (Brasil)", "dir": "ltr", "canonical": "https://ssolstice.dev/filmkit/pt-br/", "path": "filmkit/pt-br/index.html" },
+  { "slug": "it", "code": "it-IT", "hreflang": "it", "name": "Italian", "nativeName": "Italiano", "dir": "ltr", "canonical": "https://ssolstice.dev/filmkit/it/", "path": "filmkit/it/index.html" },
+  { "slug": "ru", "code": "ru-RU", "hreflang": "ru", "name": "Russian", "nativeName": "Русский", "dir": "ltr", "canonical": "https://ssolstice.dev/filmkit/ru/", "path": "filmkit/ru/index.html" },
+  { "slug": "th", "code": "th-TH", "hreflang": "th", "name": "Thai", "nativeName": "ไทย", "dir": "ltr", "canonical": "https://ssolstice.dev/filmkit/th/", "path": "filmkit/th/index.html" },
+  { "slug": "id", "code": "id-ID", "hreflang": "id", "name": "Indonesian", "nativeName": "Bahasa Indonesia", "dir": "ltr", "canonical": "https://ssolstice.dev/filmkit/id/", "path": "filmkit/id/index.html" },
+  { "slug": "tr", "code": "tr-TR", "hreflang": "tr", "name": "Turkish", "nativeName": "Türkçe", "dir": "ltr", "canonical": "https://ssolstice.dev/filmkit/tr/", "path": "filmkit/tr/index.html" },
+  { "slug": "nl", "code": "nl-NL", "hreflang": "nl", "name": "Dutch", "nativeName": "Nederlands", "dir": "ltr", "canonical": "https://ssolstice.dev/filmkit/nl/", "path": "filmkit/nl/index.html" },
+  { "slug": "pl", "code": "pl-PL", "hreflang": "pl", "name": "Polish", "nativeName": "Polski", "dir": "ltr", "canonical": "https://ssolstice.dev/filmkit/pl/", "path": "filmkit/pl/index.html" },
+  { "slug": "ar", "code": "ar-SA", "hreflang": "ar", "name": "Arabic", "nativeName": "العربية", "dir": "rtl", "canonical": "https://ssolstice.dev/filmkit/ar/", "path": "filmkit/ar/index.html" }
+]

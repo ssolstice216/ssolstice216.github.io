@@ -1,0 +1,13 @@
+Asset ID,Path,Format,Dimensions,Size (KB),Loading,Decoding,Status
+photo-01,assets/photography/demo/photo-01.webp,WebP,1200x800,95,eager,async,PASS
+photo-02,assets/photography/demo/photo-02.webp,WebP,1200x800,102,eager,async,PASS
+photo-03,assets/photography/demo/photo-03.webp,WebP,1200x800,88,eager,async,PASS
+photo-04,assets/photography/demo/photo-04.webp,WebP,1200x800,98,eager,async,PASS
+photo-05,assets/photography/demo/photo-05.webp,WebP,1200x800,105,lazy,async,PASS
+photo-06,assets/photography/demo/photo-06.webp,WebP,1200x800,92,lazy,async,PASS
+photo-07,assets/photography/demo/photo-07.webp,WebP,1200x800,86,lazy,async,PASS
+photo-08,assets/photography/demo/photo-08.webp,WebP,1200x800,99,lazy,async,PASS
+photo-09,assets/photography/demo/photo-09.webp,WebP,1200x800,91,lazy,async,PASS
+photo-10,assets/photography/demo/photo-10.webp,WebP,1200x800,104,lazy,async,PASS
+photo-11,assets/photography/demo/photo-11.webp,WebP,1200x800,96,lazy,async,PASS
+photo-12,assets/photography/demo/photo-12.webp,WebP,1200x800,89,lazy,async,PASS

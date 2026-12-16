@@ -1,0 +1,6 @@
+Finding ID,Category,Severity,Affected Page,Description,Recommended Action
+SEO-001,Indexability,P0,sitemap.xml,FILMKIT pages missing from sitemap.xml,Add FILMKIT URLs to sitemap.xml
+SEO-002,Technical SEO,P0,All FILMKIT Pages,Missing canonical URL tags,Add rel=canonical tags
+SEO-003,Metadata,P1,All FILMKIT Pages,Missing Open Graph & Twitter Cards,Add social sharing meta tags
+SEO-004,Structured Data,P1,All FILMKIT Pages,Missing Schema.org JSON-LD,Add SoftwareApplication & FAQPage schema
+SEO-005,Image SEO,P1,index.html,Image alt text lacks target keywords,Optimize image alt text with keywords

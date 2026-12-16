@@ -1,0 +1,65 @@
+{
+  "brand": {
+    "title": "FILMKIT",
+    "subtitle": "胶片模拟相机"
+  },
+  "hero": {
+    "headlineFirst": "打造你的专属相机。",
+    "headlineSecond": "寻找你的胶片质感。",
+    "description": "结合 24 款相机机身、64 款镜头、100 款胶卷和 40 款滤镜，组合出完全属于你的独特色彩。",
+    "purchaseMessage": "一次性购买。无订阅费用。",
+    "downloadAction": "在 Google Play 获取 ↗"
+  },
+  "editorial": {
+    "sec1Title": "属于你的完整胶片世界。",
+    "sec1Body": "FILMKIT 将胶片摄影的灵魂装进你的口袋。一款模块化胶片相机、复古光学镜头库、胶卷模拟色彩库以及个人暗房 — 尽在这一款 Android 应用中。自由组装相机，探索专属色彩。",
+    "sec2Title": "拍摄之前，组装属于你的相机。",
+    "sec2Body": "机身、镜头、胶卷与滤镜的每一种组合都充满个性。在取景器中实时感受你的创意碰撞。",
+    "camTitle": "24 款机身",
+    "camBody": "探索经典 35mm 旁轴、机械单反、中画幅、拍立得、宽幅及实验性相机设计。",
+    "lensTitle": "64 款镜头",
+    "lensBody": "体验定焦、广角、长焦、梦幻柔焦、旋转焦外、鱼眼及针孔摄影。",
+    "filmTitle": "100 款胶卷",
+    "filmBody": "模拟自然色彩、电影胶片色调、复古怀旧色调及经典黑白摄影。",
+    "filterTitle": "40 款滤镜",
+    "filterBody": "尝试柔光、扩散、星光及色彩滤镜，软化高光，重塑光影。",
+    "workflowTitle": "拍摄。暗房。收藏。",
+    "shootTitle": "拍摄",
+    "shootBody": "组装相机，选择镜头与胶卷，在取景器中实时预览与拍摄。",
+    "devTitle": "暗房",
+    "devBody": "在数字暗房中通过无损编辑、双重曝光与自定义 LUT 重新探索照片。",
+    "collectTitle": "收藏",
+    "collectBody": "将照片整理至虚拟胶卷，制作印相样张(Contact Sheet)，保存专属配方。",
+    "purchTitle": "一次购买，永久拥有。",
+    "purchBody": "包含全部 24 款机身、64 款镜头、100 款胶卷与 40 款滤镜。一次买断，无广告，无订阅，无内购。",
+    "tagline": "多一点胶片质感，多一点情绪表达。"
+  },
+  "faq": {
+    "title": "常见问题",
+    "q1": "FILMKIT 是什么？",
+    "a1": "FILMKIT 是一款 Android 平台上的模块化胶片模拟相机与暗房应用。",
+    "q2": "我可以自己组装相机吗？",
+    "a2": "是的，你可以自由搭配机身、镜头、胶卷和滤镜。",
+    "q3": "拍摄前可以实时预览胶片效果吗？",
+    "a3": "可以，取景器支持实时渲染预览。",
+    "q4": "FILMKIT 需要按月订阅吗？",
+    "a4": "不需要，FILMKIT 为一次性买断制，无后续订阅费用。",
+    "q5": "在哪里可以下载？",
+    "a5": "可在 Google Play 商店搜索并下载: 在 Google Play 获取 ↗。"
+  },
+  "footer": {
+    "privacy": "隐私政策",
+    "support": "技术支持",
+    "copyright": "© 2026 S²olstice. 保留所有权利。",
+    "language": "语言:",
+    "dark": "深色模式",
+    "light": "浅色模式"
+  },
+  "viewer": {
+    "close": "关闭",
+    "previous": "上一张照片",
+    "next": "下一张照片",
+    "zoomIn": "放大",
+    "zoomOut": "缩小"
+  }
+}

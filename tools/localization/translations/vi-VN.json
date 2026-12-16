@@ -1,0 +1,65 @@
+{
+  "brand": {
+    "title": "FILMKIT",
+    "subtitle": "Máy ảnh Film Analog"
+  },
+  "hero": {
+    "headlineFirst": "Xây dựng máy ảnh của bạn.",
+    "headlineSecond": "Khám phá phong cách film riêng.",
+    "description": "Kết hợp 24 thân máy, 64 ống kính, 100 cuộn film và 40 kính lọc để tạo ra góc nhìn độc bản của riêng bạn.",
+    "purchaseMessage": "Thanh toán một lần. Không đăng ký thuê bao.",
+    "downloadAction": "Tải trên Google Play ↗"
+  },
+  "editorial": {
+    "sec1Title": "Thế giới film analog của riêng bạn.",
+    "sec1Body": "FILMKIT mang tinh thần nhiếp ảnh analog vào trong túi áo bạn. Một máy ảnh film mô-đun, bộ sưu tập ống kính cổ điển, thư viện giả lập màu film và phòng rửa ảnh cá nhân — tất cả trong một ứng dụng Android. Tự dựng máy ảnh, khám phá các sự kết hợp yêu thích và trải nghiệm chất ảnh film độc bản của riêng bạn.",
+    "sec2Title": "Xây dựng máy ảnh trước khi bấm máy.",
+    "sec2Body": "Mỗi sự kết hợp thân máy, ống kính, film và kính lọc đều mang cá tính riêng. Khám phá bộ sưu tập, tự dựng máy ảnh và chứng kiến lựa chọn sáng tạo của bạn hiện lên sống động ngay trong ống ngắm.",
+    "camTitle": "24 Thân máy",
+    "camBody": "Khám phá các dòng 35mm rangefinder, SLR cơ học, medium format, máy ảnh lấy liền, panorama, compact và kiểu dáng thử nghiệm.",
+    "lensTitle": "64 Ống kính",
+    "lensBody": "Khám phá ống kính prime kinh điển, góc rộng, tele, mờ nhòe dreamy, bokeh xoáy, hiệu ứng fisheye, ống kính đồ chơi và pinhole.",
+    "filmTitle": "100 Cuộn film",
+    "filmBody": "Mô phỏng màu film tự nhiên, tông màu điện ảnh, gam màu hoài niệm, màu sắc biểu cảm và nhiếp ảnh đen trắng kinh điển.",
+    "filterTitle": "40 Kính lọc",
+    "filterBody": "Thử nghiệm kính lọc sương mờ, khuếch tán sáng, hiệu ứng ngôi sao, kính lọc màu sắc để làm dịu vùng sáng và biến chuyển ánh sáng.",
+    "workflowTitle": "Chụp. Rửa ảnh. Sưu tầm.",
+    "shootTitle": "Chụp",
+    "shootBody": "Tự dựng máy ảnh, chọn ống kính, chọn cuộn film và trải nghiệm hình ảnh thời gian thực ngay trong ống ngắm.",
+    "devTitle": "Rửa ảnh",
+    "devBody": "Khám phá lại bức ảnh trong phòng rửa ảnh kỹ thuật số với chỉnh sửa phi phá hủy, chồng ảnh double exposure và LUTs.",
+    "collectTitle": "Sưu tầm",
+    "collectBody": "Quản lý ảnh chụp theo cuộn film ảo, tạo bản in contact sheet và lưu giữ các công thức nhiếp ảnh yêu thích.",
+    "purchTitle": "Mua một lần. Sở hữu vĩnh viễn.",
+    "purchBody": "Trọn bộ 24 thân máy, 64 ống kính, 100 cuộn film, 40 kính lọc. Tất cả trong một lần mua. Không quảng cáo. Không đăng ký thuê bao. Không mua thêm trong app.",
+    "tagline": "Thêm một chút film. Thêm nhiều cảm xúc."
+  },
+  "faq": {
+    "title": "Các câu hỏi thường gặp.",
+    "q1": "FILMKIT là gì?",
+    "a1": "FILMKIT là ứng dụng máy ảnh film analog mô-đun và nhiếp ảnh sáng tạo cho Android, tích hợp thân máy, ống kính cổ điển, giả lập màu film, kính lọc và phòng rửa ảnh Darkroom.",
+    "q2": "Tôi có thể tự dựng máy ảnh không?",
+    "a2": "Có. FILMKIT cho phép bạn kết hợp linh hoạt thân máy, ống kính, film và kính lọc tương thích theo phong cách riêng.",
+    "q3": "Tôi có thể xem trước hiệu ứng film trước khi chụp không?",
+    "a3": "FILMKIT cung cấp chế độ xem trước thời gian thực trực tiếp ngay trong ống ngắm (viewfinder).",
+    "q4": "FILMKIT có yêu cầu đăng ký thuê bao không?",
+    "a4": "Không. FILMKIT là ứng dụng trả phí mua một lần duy nhất, không phí định kỳ hay quảng cáo.",
+    "q5": "Tải FILMKIT ở đâu?",
+    "a5": "FILMKIT có sẵn trên trang Google Play chính thức dành cho thiết bị Android tương thích: Tải trên Google Play ↗."
+  },
+  "footer": {
+    "privacy": "Chính sách riêng tư",
+    "support": "Hỗ trợ kỹ thuật",
+    "copyright": "© 2026 S²olstice. Đã đăng ký bản quyền.",
+    "language": "Ngôn ngữ:",
+    "dark": "Chế độ tối",
+    "light": "Chế độ sáng"
+  },
+  "viewer": {
+    "close": "Đóng",
+    "previous": "Bức ảnh trước",
+    "next": "Bức ảnh tiếp theo",
+    "zoomIn": "Phóng to",
+    "zoomOut": "Thu nhỏ"
+  }
+}

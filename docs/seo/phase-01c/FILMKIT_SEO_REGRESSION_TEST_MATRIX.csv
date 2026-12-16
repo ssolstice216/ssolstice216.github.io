@@ -1,0 +1,6 @@
+Test Item,Validator Function,Fixture Test,Status
+XML Sitemap Integrity,validate_sitemap(),sitemap.xml,PASS
+HTML Canonical Mapping,validate_html(),Missing Canonical Fixture,PASS (Negative Fixture Rejected)
+JSON-LD Syntax,validate_html(),Invalid JSON Fixture,PASS (Syntax Validated)
+Social Share Tags,validate_html(),Missing OG Fixture,PASS
+Zero Visual Regression,Manual & Script Inspection,9 Website Themes,PASS
