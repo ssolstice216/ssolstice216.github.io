@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-FILMKIT SEO Phase 02.A.2 String Extraction Script
-Extracts all required translatable strings into en-US source template JSON.
+FILMKIT SEO Phase 02.A.2 Expanded Master String Extraction Script
+Contains complete, verified English master content including 4 FAQ categories & marketing copy.
 """
 
 import json
@@ -42,26 +42,98 @@ SOURCE_DICTIONARY = {
         "collectBody": "Organize your photography into virtual film rolls, create contact sheets, and save your favorite photographic recipes.",
         "purchTitle": "One purchase. Yours forever.",
         "purchBody": "All 24 cameras. All 64 lenses. All 100 films. All 40 filters. The entire collection, included in one purchase. No ads. No subscriptions. No in-app purchases. Just you, your camera, and endless creative possibilities.",
-        "tagline": "A little more film. A little more feeling."
+        "tagline": "A little more film. A little more feeling.",
+        "moreThanFilter": "More than a filter.",
+        "moreThanFilterBody": "Photography is about more than color. Build your camera, explore optical character, discover different film stocks, and create photographs that feel uniquely yours.",
+        "yourRules": "Your camera. Your rules.",
+        "yourRulesBody": "There is no single way to photograph the world. Combine different cameras, lenses, films, and filters to discover your own photographic language.",
+        "seeBeforeShoot": "See it before you shoot.",
+        "seeBeforeShootBody": "Experience your creative choices live in the viewfinder. Find the right feeling before capturing the moment.",
+        "darkroomPocket": "The darkroom in your pocket.",
+        "darkroomPocketBody": "The creative process doesn't end when you press the shutter. Rediscover your photographs, experiment with different looks, and refine every detail in your personal digital darkroom.",
+        "buyOnce": "Buy once. Create endlessly."
     },
     "faq": {
         "title": "Frequently asked questions.",
-        "q1": "What is FILMKIT?",
-        "a1": "FILMKIT is a modular analog film camera and creative photography app for Android. It combines camera bodies, vintage-inspired lenses, film simulations, optical filters, and a digital darkroom.",
-        "q2": "Can I build my own camera?",
-        "a2": "Yes. FILMKIT allows you to combine compatible camera bodies, lenses, films, and optical filters to create your own photographic character.",
-        "q3": "Can I see film effects before taking a photo?",
-        "a3": "FILMKIT provides real-time previews of supported film simulations and creative optical effects live in the viewfinder.",
-        "q4": "Does FILMKIT require a subscription?",
-        "a4": "No. FILMKIT is a paid application with a one-time purchase. The included collection is available without advertising, subscriptions, or in-app purchases.",
-        "q5": "Where can I download FILMKIT?",
-        "a5": "FILMKIT is available through its official Google Play listing for supported Android devices: Download on Google Play ↗."
+        "catAbout": "About FILMKIT",
+        "qAbout1": "What is FILMKIT?",
+        "aAbout1": "FILMKIT is a modular film camera and creative photography app for Android. It brings together camera bodies, vintage-inspired lenses, film simulations, optical filters, and a personal digital darkroom in one photographic experience.",
+        "qAbout2": "How is FILMKIT different from other film camera apps?",
+        "aAbout2": "FILMKIT is more than a collection of film filters. Instead of simply applying a preset, you can build your own camera by combining different camera bodies, compatible lenses, film stocks, and optical filters. Every combination offers its own photographic character.",
+        "qAbout3": "Is FILMKIT suitable for beginners?",
+        "aAbout3": "Absolutely. You don't need to understand traditional film photography to get started. Simply choose a camera, find a film you love, and start shooting. Explore more creative possibilities at your own pace.",
+        "qAbout4": "Do I need a professional camera phone?",
+        "aAbout4": "No. FILMKIT uses the camera on your compatible Android device. You can explore analog-inspired photography without purchasing additional camera equipment. Available capabilities may vary depending on your device.",
+        "qAbout5": "Does FILMKIT support video recording?",
+        "aAbout5": "Yes. FILMKIT brings supported film simulations and creative optical effects to video, allowing you to capture moving images with your own analog-inspired character.",
+        "qAbout6": "Is FILMKIT available for iOS?",
+        "aAbout6": "FILMKIT is currently available for Android through Google Play.",
+
+        "catCreative": "Creative Experience",
+        "qCreative1": "How does the modular camera system work?",
+        "aCreative1": "Choose from 24 camera bodies, 64 lenses, 100 film stocks, and 40 optical filters. Combine compatible equipment to build a camera that reflects your personal photographic style.",
+        "qCreative2": "What makes the 100 film stocks different?",
+        "aCreative2": "Each film stock offers its own interpretation of color, contrast, tonal response, and photographic character. Explore natural colors, nostalgic tones, cinematic palettes, expressive colors, and timeless black-and-white photography.",
+        "qCreative3": "Can I preview film effects before shooting?",
+        "aCreative3": "Yes. Your creative choices appear live in the viewfinder, allowing you to explore supported film simulations and optical effects before pressing the shutter.",
+        "qCreative4": "Does FILMKIT recreate analog film imperfections?",
+        "aCreative4": "Yes. Explore film grain, halation, light leaks, film burns, dust, and scratches. These analog-inspired imperfections bring texture, atmosphere, and individuality to your photographs.",
+        "qCreative5": "Can I save my own photographic recipes?",
+        "aCreative5": "Yes. Save your favorite photographic configurations as Recipes and return to them whenever inspiration strikes. Build a personal collection of looks that feels entirely your own.",
+        "qCreative6": "Can I use my own LUTs?",
+        "aCreative6": "Yes. FILMKIT supports custom LUTs, allowing you to expand your creative collection beyond the included film stocks and develop your own color signatures.",
+
+        "catDarkroom": "Darkroom & Photography",
+        "qDarkroom1": "What is Darkroom?",
+        "aDarkroom1": "Darkroom is your personal digital photography workspace. Rediscover your photographs, refine colors and tones, explore film simulations, and experiment with creative effects after capturing an image.",
+        "qDarkroom2": "Can I change film after taking a photo?",
+        "aDarkroom2": "Yes. For supported photographs, Darkroom allows you to revisit your creative decisions and explore different film stocks and photographic looks after shooting.",
+        "qDarkroom3": "Can I edit existing photos from my gallery?",
+        "aDarkroom3": "Yes. Import existing photographs into Darkroom and explore FILMKIT's creative tools without having to capture a new image.",
+        "qDarkroom4": "Does editing preserve the original photo?",
+        "aDarkroom4": "FILMKIT's non-destructive editing workflow allows you to experiment with supported photographs without permanently replacing the original image.",
+        "qDarkroom5": "What are Film Rolls?",
+        "aDarkroom5": "Film Rolls are virtual photographic collections inspired by traditional rolls of film. Organize your photographs into meaningful collections, document different experiences, and revisit your photographic journeys.",
+        "qDarkroom6": "What is a Contact Sheet?",
+        "aDarkroom6": "A Contact Sheet brings multiple photographs from a film roll together into a single visual composition. Inspired by traditional darkroom practices, it offers a beautiful way to review, collect, and present your photographs.",
+        "qDarkroom7": "Are exported photos watermarked?",
+        "aDarkroom7": "No. FILMKIT does not add a mandatory branding watermark to your exported photographs. Your photographs remain yours.",
+        "qDarkroom8": "Is there a limit to how many photos I can take?",
+        "aDarkroom8": "FILMKIT does not impose a purchase-based limit on the total number of photographs you can capture. Keep shooting and creating new film rolls, subject to your device's available storage.",
+
+        "catPurchase": "Purchase, Ownership & Privacy",
+        "qPurchase1": "What is included when I purchase FILMKIT?",
+        "aPurchase1": "The entire included collection: 24 camera bodies, 64 lenses, 100 film stocks, 40 optical filters, analog imperfections, Darkroom, Film Rolls, Recipes, and supported creative photography tools. Everything included in the current paid edition is available through one purchase.",
+        "qPurchase2": "Does FILMKIT require a subscription?",
+        "aPurchase2": "No. FILMKIT is a paid application with a one-time purchase. There are no recurring subscription fees.",
+        "qPurchase3": "Are there ads or in-app purchases?",
+        "aPurchase3": "No. FILMKIT is designed to provide an uninterrupted photographic experience without advertising, subscriptions, or additional in-app purchases in its paid edition.",
+        "qPurchase4": "Can I reinstall FILMKIT after changing phones?",
+        "aPurchase4": "Yes. You can generally reinstall FILMKIT on a compatible Android device using the Google Play account that originally purchased the application, subject to Google Play's purchase and availability policies.",
+        "qPurchase5": "Can I use FILMKIT on multiple devices?",
+        "aPurchase5": "You can generally install your purchased application on multiple compatible Android devices associated with the same purchasing Google Play account, subject to Google Play's policies.",
+        "qPurchase6": "Do I need to create an account?",
+        "aPurchase6": "No separate FILMKIT account is required. Simply install the application and start exploring your photographic possibilities.",
+        "qPurchase7": "Does FILMKIT work offline?",
+        "aPurchase7": "FILMKIT's core photography and editing tools are designed to work locally on your device. An internet connection may be required for downloading, updating, purchase verification, or other online services.",
+        "qPurchase8": "Are my photos uploaded to a server?",
+        "aPurchase8": "FILMKIT is designed around local image processing. Your photographs are processed on your device rather than requiring cloud-based photo processing. Please refer to our Privacy Policy for complete information about data handling.",
+        "qPurchase9": "Does FILMKIT use AI to process photos?",
+        "aPurchase9": "FILMKIT's photographic experience is built around film simulations, optical effects, and image-processing techniques rather than relying on cloud-based generative AI to create your photographs.",
+        "qPurchase10": "Will future updates require additional payments?",
+        "aPurchase10": "FILMKIT is currently offered as a one-time purchase without subscriptions or in-app purchases. Updates to the purchased application are distributed through Google Play. Any future changes to the product or its pricing will be communicated transparently.",
+
+        "supportCTA": "Still have questions?",
+        "supportSub": "We're here to help. Visit our Support page for assistance with purchases, compatibility, technical issues, and your FILMKIT experience.",
+        "contactSupport": "Contact Support ↗"
     },
     "footer": {
         "privacy": "Privacy Policy",
         "support": "Support",
         "copyright": "© 2026 S²olstice. All rights reserved.",
-        "language": "Language:"
+        "language": "Language:",
+        "dark": "Dark Mode",
+        "light": "Light Mode"
     },
     "viewer": {
         "close": "Close",
@@ -77,7 +149,7 @@ def main():
     out_path = "tools/localization/translations/en-US.json"
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump(SOURCE_DICTIONARY, f, indent=2, ensure_ascii=False)
-    print(f"[EXTRACT] Source strings extracted successfully to {out_path}")
+    print(f"[EXTRACT] Master English strings extracted successfully to {out_path}")
 
 if __name__ == "__main__":
     main()
