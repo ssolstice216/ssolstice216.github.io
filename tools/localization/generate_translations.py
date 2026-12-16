@@ -39,7 +39,8 @@ TRANSLATIONS_18_LOCALES = {
             "collectBody": "Organize your photography into virtual film rolls, create contact sheets, and save your favorite photographic recipes.",
             "purchTitle": "One purchase. Yours forever.",
             "purchBody": "All 24 cameras. All 64 lenses. All 100 films. All 40 filters. The entire collection, included in one purchase. No ads. No subscriptions. No in-app purchases. Just you, your camera, and endless creative possibilities.",
-            "tagline": "A little more film. A little more feeling."
+            "tagline": "A little more film. A little more feeling.",
+            "viewMore": "View more ↗"
         },
         "faq": {
             "title": "Frequently asked questions.",
@@ -200,7 +201,8 @@ TRANSLATIONS_18_LOCALES = {
             "collectBody": "Quản lý ảnh chụp theo cuộn film ảo, tạo bản in contact sheet và lưu giữ các công thức nhiếp ảnh yêu thích.",
             "purchTitle": "Mua một lần. Sở hữu vĩnh viễn.",
             "purchBody": "Trọn bộ 24 thân máy, 64 ống kính, 100 cuộn film, 40 kính lọc. Tất cả trong một lần mua. Không quảng cáo. Không đăng ký thuê bao. Không mua thêm trong app.",
-            "tagline": "Thêm một chút film. Thêm nhiều cảm xúc."
+            "tagline": "Thêm một chút film. Thêm nhiều cảm xúc.",
+            "viewMore": "Xem thêm ↗"
         },
         "faq": {
             "title": "Các câu hỏi thường gặp.",

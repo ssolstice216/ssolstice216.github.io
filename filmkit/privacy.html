@@ -46,7 +46,7 @@
         .fk-minimal-container {
             max-width: 1600px;
             margin: 0 auto;
-            padding: 40px 48px;
+            padding: 40px 64px;
             background-color: transparent;
             border: none;
             box-shadow: none;
@@ -57,30 +57,38 @@
             word-break: break-word;
         }
 
-        .fk-minimal-container main {
-            max-width: 900px;
-        }
-
         .fk-minimal-container main p, .fk-minimal-container main ul {
             max-width: 72ch;
         }
 
-        @media (min-width: 1441px) {
+        @media (min-width: 1920px) {
             .fk-minimal-container {
-                padding: 48px 64px;
+                padding: 48px 128px;
             }
         }
 
-        @media (max-width: 1024px) {
+        @media (min-width: 1440px) and (max-width: 1919px) {
             .fk-minimal-container {
-                padding: 32px 32px;
+                padding: 48px 96px;
             }
         }
 
-        @media (max-width: 640px) {
+        @media (max-width: 1023px) {
+            .fk-minimal-container {
+                padding: 32px 40px;
+            }
+        }
+
+        @media (max-width: 767px) {
+            .fk-minimal-container {
+                padding: 24px 24px;
+            }
+        }
+
+        @media (max-width: 479px) {
             .fk-minimal-container {
                 font-size: 14px;
-                padding: 24px 20px;
+                padding: 20px 20px;
             }
         }
 

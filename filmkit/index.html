@@ -102,7 +102,7 @@
         .fk-minimal-container {
             max-width: 1600px;
             margin: 0 auto;
-            padding: 40px 48px;
+            padding: 40px 64px;
             background-color: transparent;
             border: none;
             box-shadow: none;
@@ -111,21 +111,33 @@
             word-break: break-word;
         }
 
-        @media (min-width: 1441px) {
+        @media (min-width: 1920px) {
             .fk-minimal-container {
-                padding: 48px 64px;
+                padding: 48px 128px;
             }
         }
 
-        @media (max-width: 1024px) {
+        @media (min-width: 1440px) and (max-width: 1919px) {
             .fk-minimal-container {
-                padding: 32px 32px;
+                padding: 48px 96px;
             }
         }
 
-        @media (max-width: 640px) {
+        @media (max-width: 1023px) {
             .fk-minimal-container {
-                padding: 24px 20px;
+                padding: 32px 40px;
+            }
+        }
+
+        @media (max-width: 767px) {
+            .fk-minimal-container {
+                padding: 24px 24px;
+            }
+        }
+
+        @media (max-width: 479px) {
+            .fk-minimal-container {
+                padding: 20px 20px;
             }
         }
 
@@ -485,6 +497,111 @@
             }
         }
 
+        /* COLLECTION GRID & CONTAINER LAYOUT (PREVENT OVERFLOW) */
+        .fk-collection-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 36px 32px;
+            margin-bottom: 44px;
+            width: 100%;
+        }
+
+        .fk-collection-grid > div {
+            min-width: 0;
+            max-width: 100%;
+        }
+
+        /* CURATED COLLECTION ARTWORK HORIZONTAL SCROLL CONTAINER */
+        .fk-artwork-scroll-container {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: nowrap;
+            width: 100%;
+            min-width: 0;
+            max-width: 100%;
+            overflow-x: auto;
+            overflow-y: hidden;
+            scroll-behavior: smooth;
+            -webkit-overflow-scrolling: touch;
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+            margin-bottom: 14px;
+            padding-bottom: 4px;
+            cursor: grab;
+            user-select: none;
+        }
+
+        .fk-artwork-scroll-container > * {
+            flex-shrink: 0;
+        }
+
+        .fk-artwork-scroll-container:active {
+            cursor: grabbing;
+        }
+
+        .fk-artwork-scroll-container::-webkit-scrollbar {
+            display: none;
+        }
+
+        .fk-artwork-item {
+            height: 48px;
+            width: auto;
+            max-width: 64px;
+            object-fit: contain;
+            display: block;
+            border: none;
+            background: transparent;
+            color: var(--filmkit-text-primary, var(--portal-text));
+            opacity: 0.88;
+            transition: opacity 0.2s ease, transform 0.2s ease;
+            flex-shrink: 0;
+        }
+
+        .fk-artwork-item:hover {
+            opacity: 1;
+            transform: translateY(-2px);
+        }
+
+        .fk-collection-header-row {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            margin-bottom: 6px;
+        }
+
+        .fk-view-more-link {
+            font-size: 12px;
+            font-weight: 400;
+            color: var(--filmkit-text-secondary, var(--portal-muted));
+            text-decoration: none;
+            transition: color 0.15s ease, opacity 0.15s ease;
+            white-space: nowrap;
+            padding: 4px 0;
+            display: inline-block;
+        }
+
+        .fk-view-more-link:hover {
+            color: var(--portal-link-hover, var(--filmkit-text-primary));
+            opacity: 0.85;
+            text-decoration: underline;
+        }
+
+        @media (max-width: 640px) {
+            .fk-collection-grid {
+                grid-template-columns: 1fr !important;
+                gap: 28px !important;
+            }
+            .fk-artwork-scroll-container {
+                gap: 8px;
+                margin-bottom: 10px;
+            }
+            .fk-artwork-item {
+                height: 40px;
+                max-width: 52px;
+            }
+        }
+
         /* MINIMAL FOOTER */
         .fk-minimal-footer {
             font-family: var(--filmkit-font-family);
@@ -583,21 +700,137 @@
                 Every camera, lens, film, and filter combination has its own character. Explore the collection, build your camera, and see your creative choices come to life in the viewfinder.
             </p>
 
-            <div class="fk-collection-grid" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin-bottom: 36px;">
+            <div class="fk-collection-grid">
                 <div>
-                    <h3 style="font-size: 18px; font-weight: 600; color: var(--filmkit-text-primary, var(--portal-text)); margin-bottom: 6px;" data-i18n="editorial.camTitle">24 Cameras</h3>
+                    <!-- 1. CAMERAS (16 Items Horizontal Scroll) -->
+                    <div class="fk-artwork-scroll-container">
+                        <img src="assets/images/collection/cameras/cam_01.svg" alt="35mm Rangefinder Camera" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/cameras/cam_02.svg" alt="Mechanical SLR Camera" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/cameras/cam_03.svg" alt="Medium Format Camera" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/cameras/cam_04.svg" alt="Instant Camera" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/cameras/cam_05.svg" alt="Panoramic Camera" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/cameras/cam_06.svg" alt="Compact Toy Camera" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/cameras/cam_07.svg" alt="Twin Lens Reflex" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/cameras/cam_08.svg" alt="Folding Bellows Camera" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/cameras/cam_09.svg" alt="Half Frame Camera" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/cameras/cam_10.svg" alt="Large Format Monorail" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/cameras/cam_11.svg" alt="Press Field Camera" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/cameras/cam_12.svg" alt="Stereo 3D Dual Lens" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/cameras/cam_13.svg" alt="Subminiature Spy Camera" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/cameras/cam_14.svg" alt="Metal Point &amp; Shoot" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/cameras/cam_15.svg" alt="Electronic SLR" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/cameras/cam_16.svg" alt="Modular System Back" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                    </div>
+                    <div class="fk-collection-header-row">
+                        <h3 style="font-size: 18px; font-weight: 600; color: var(--filmkit-text-primary, var(--portal-text));" data-i18n="editorial.camTitle">24 Cameras</h3>
+                        <a href="https://play.google.com/store/apps/details?id=com.s2.filmkit&referrer=utm_source%3Dssolstice_dev%26utm_medium%3Dwebsite%26utm_campaign%3Dfilmkit_landing_viewmore" target="_blank" rel="noopener noreferrer" class="fk-view-more-link" data-i18n="editorial.viewMore">View more ↗</a>
+                    </div>
                     <p style="font-size: 14px; color: var(--filmkit-text-secondary, var(--portal-muted)); line-height: 1.5;" data-i18n="editorial.camBody">Explore classic 35mm rangefinders, mechanical SLRs, medium format, instant, panoramic, compact, and experimental camera designs.</p>
                 </div>
                 <div>
-                    <h3 style="font-size: 18px; font-weight: 600; color: var(--filmkit-text-primary, var(--portal-text)); margin-bottom: 6px;" data-i18n="editorial.lensTitle">64 Lenses</h3>
+                    <!-- 2. LENSES (24 Items Horizontal Scroll) -->
+                    <div class="fk-artwork-scroll-container">
+                        <img src="assets/images/collection/lenses/lens_01.svg" alt="Classic Prime 50mm" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/lens_02.svg" alt="Wide Angle 28mm" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/lens_03.svg" alt="Telephoto 85mm" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/lens_04.svg" alt="Soft Focus Lens" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/lens_05.svg" alt="Swirly Bokeh Lens" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/lens_06.svg" alt="Fisheye 180 Lens" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/lens_07.svg" alt="Toy Glass Lens" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/lens_08.svg" alt="Pinhole Lens" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/lens_09.svg" alt="Optical Lens 09" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/lens_10.svg" alt="Optical Lens 10" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/lens_11.svg" alt="Optical Lens 11" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/lens_12.svg" alt="Optical Lens 12" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/lens_13.svg" alt="Optical Lens 13" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/lens_14.svg" alt="Optical Lens 14" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/lens_15.svg" alt="Optical Lens 15" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/lens_16.svg" alt="Optical Lens 16" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/lens_17.svg" alt="Optical Lens 17" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/lens_18.svg" alt="Optical Lens 18" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/lens_19.svg" alt="Optical Lens 19" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/lens_20.svg" alt="Optical Lens 20" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/lens_21.svg" alt="Optical Lens 21" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/lens_22.svg" alt="Optical Lens 22" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/lens_23.svg" alt="Optical Lens 23" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/lens_24.svg" alt="Optical Lens 24" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                    </div>
+                    <div class="fk-collection-header-row">
+                        <h3 style="font-size: 18px; font-weight: 600; color: var(--filmkit-text-primary, var(--portal-text));" data-i18n="editorial.lensTitle">64 Lenses</h3>
+                        <a href="https://play.google.com/store/apps/details?id=com.s2.filmkit&referrer=utm_source%3Dssolstice_dev%26utm_medium%3Dwebsite%26utm_campaign%3Dfilmkit_landing_viewmore" target="_blank" rel="noopener noreferrer" class="fk-view-more-link" data-i18n="editorial.viewMore">View more ↗</a>
+                    </div>
                     <p style="font-size: 14px; color: var(--filmkit-text-secondary, var(--portal-muted)); line-height: 1.5;" data-i18n="editorial.lensBody">Discover classic primes, wide-angle lenses, telephoto lenses, dreamy soft focus, swirly bokeh, fisheye distortion, toy optics, and pinhole photography.</p>
                 </div>
                 <div>
-                    <h3 style="font-size: 18px; font-weight: 600; color: var(--filmkit-text-primary, var(--portal-text)); margin-bottom: 6px;" data-i18n="editorial.filmTitle">100 Films</h3>
+                    <!-- 3. FILMS (32 Items Horizontal Scroll) -->
+                    <div class="fk-artwork-scroll-container">
+                        <img src="assets/images/collection/films/roll_kodak_portra_400.webp" alt="FILMKIT Kodak Portra 400 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/roll_cinestill_800t.webp" alt="FILMKIT CineStill 800T Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/roll_kodak_gold_200.webp" alt="FILMKIT Kodak Gold 200 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/roll_fuji_superia_400.webp" alt="FILMKIT Fuji Superia 400 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/roll_ilford_delta_hp5_400.webp" alt="FILMKIT Ilford HP5 400 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/roll_kodak_tri_x_400.webp" alt="FILMKIT Kodak Tri-X 400 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/roll_agfa_vista_200.webp" alt="FILMKIT Agfa Vista 200 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/roll_kodak_ektar_100.webp" alt="FILMKIT Kodak Ektar 100 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/roll_lomography_800.webp" alt="FILMKIT Lomography 800 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/roll_polaroid_690.webp" alt="FILMKIT Polaroid 690 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/roll_agfa_precisa_100.webp" alt="FILMKIT Agfa Precisa 100 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/roll_fuji_provia_100.webp" alt="FILMKIT Fuji Provia 100 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/roll_fuji_velvia_50.webp" alt="FILMKIT Fuji Velvia 50 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/roll_kodak_kodachrome_64.webp" alt="FILMKIT Kodak Kodachrome 64 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/roll_kodak_tmax_400.webp" alt="FILMKIT Kodak T-Max 400 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/roll_ilford_delta_100.webp" alt="FILMKIT Ilford Delta 100 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/roll_agfa_apx_100.webp" alt="FILMKIT Agfa APX 100 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/roll_fuji_astia_100f.webp" alt="FILMKIT Fuji Astia 100F Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/roll_fuji_reala500d.webp" alt="FILMKIT Fuji Reala 500D Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/roll_fuji_sensia_100.webp" alt="FILMKIT Fuji Sensia 100 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/roll_ilford_fp4_plus_125.webp" alt="FILMKIT Ilford FP4 Plus 125 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/roll_ilford_xp2.webp" alt="FILMKIT Ilford XP2 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/roll_kodak_color_plus_200.webp" alt="FILMKIT Kodak ColorPlus 200 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/roll_kodak_ektachrome.webp" alt="FILMKIT Kodak Ektachrome Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/roll_kodak_portra_160.webp" alt="FILMKIT Kodak Portra 160 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/roll_kodak_portra_800.webp" alt="FILMKIT Kodak Portra 800 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/roll_kodak_ultramax_400.webp" alt="FILMKIT Kodak UltraMax 400 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/roll_kodak_vision3.webp" alt="FILMKIT Kodak Vision3 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/roll_lomography_negative_400.webp" alt="FILMKIT Lomography Negative 400 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/roll_lomography_redscale_100.webp" alt="FILMKIT Lomography Redscale 100 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/roll_polaroid_667_bw.webp" alt="FILMKIT Polaroid 667 B&amp;W Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/roll_rollei_retro_80s.webp" alt="FILMKIT Rollei Retro 80s Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                    </div>
+                    <div class="fk-collection-header-row">
+                        <h3 style="font-size: 18px; font-weight: 600; color: var(--filmkit-text-primary, var(--portal-text));" data-i18n="editorial.filmTitle">100 Films</h3>
+                        <a href="https://play.google.com/store/apps/details?id=com.s2.filmkit&referrer=utm_source%3Dssolstice_dev%26utm_medium%3Dwebsite%26utm_campaign%3Dfilmkit_landing_viewmore" target="_blank" rel="noopener noreferrer" class="fk-view-more-link" data-i18n="editorial.viewMore">View more ↗</a>
+                    </div>
                     <p style="font-size: 14px; color: var(--filmkit-text-secondary, var(--portal-muted)); line-height: 1.5;" data-i18n="editorial.filmBody">Explore film simulations with natural colors, cinematic tones, nostalgic palettes, expressive colors, and classic black-and-white photography.</p>
                 </div>
                 <div>
-                    <h3 style="font-size: 18px; font-weight: 600; color: var(--filmkit-text-primary, var(--portal-text)); margin-bottom: 6px;" data-i18n="editorial.filterTitle">40 Filters</h3>
+                    <!-- 4. FILTERS (20 Items Horizontal Scroll) -->
+                    <div class="fk-artwork-scroll-container">
+                        <img src="assets/images/collection/filters/filter_01.svg" alt="Black Mist Filter" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/filters/filter_02.svg" alt="Soft Diffusion Filter" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/filters/filter_03.svg" alt="Starburst Filter" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/filters/filter_04.svg" alt="Warm Amber Filter" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/filters/filter_05.svg" alt="Cool Blue Filter" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/filters/filter_06.svg" alt="Prism Refraction Filter" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/filters/filter_07.svg" alt="Polarizer Filter" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/filters/filter_08.svg" alt="Color Gradient Filter" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/filters/filter_09.svg" alt="Optical Filter 09" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/filters/filter_10.svg" alt="Optical Filter 10" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/filters/filter_11.svg" alt="Optical Filter 11" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/filters/filter_12.svg" alt="Optical Filter 12" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/filters/filter_13.svg" alt="Optical Filter 13" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/filters/filter_14.svg" alt="Optical Filter 14" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/filters/filter_15.svg" alt="Optical Filter 15" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/filters/filter_16.svg" alt="Optical Filter 16" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/filters/filter_17.svg" alt="Optical Filter 17" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/filters/filter_18.svg" alt="Optical Filter 18" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/filters/filter_19.svg" alt="Optical Filter 19" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/filters/filter_20.svg" alt="Optical Filter 20" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                    </div>
+                    <div class="fk-collection-header-row">
+                        <h3 style="font-size: 18px; font-weight: 600; color: var(--filmkit-text-primary, var(--portal-text));" data-i18n="editorial.filterTitle">40 Filters</h3>
+                        <a href="https://play.google.com/store/apps/details?id=com.s2.filmkit&referrer=utm_source%3Dssolstice_dev%26utm_medium%3Dwebsite%26utm_campaign%3Dfilmkit_landing_viewmore" target="_blank" rel="noopener noreferrer" class="fk-view-more-link" data-i18n="editorial.viewMore">View more ↗</a>
+                    </div>
                     <p style="font-size: 14px; color: var(--filmkit-text-secondary, var(--portal-muted)); line-height: 1.5;" data-i18n="editorial.filterBody">Experiment with mist, diffusion, star effects, color filters, and other creative optical effects to soften highlights and transform light.</p>
                 </div>
             </div>
@@ -789,6 +1022,33 @@
             <div data-i18n="footer.copyright">© 2026 S²olstice. All rights reserved.</div>
         </footer>
     </div>
+
+    <!-- MOUSE-DRAG HORIZONTAL SCROLL FOR CURATED ARTWORK CONTAINERS -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const scrollContainers = document.querySelectorAll('.fk-artwork-scroll-container');
+            scrollContainers.forEach(function(container) {
+                let isDown = false;
+                let startX;
+                let scrollLeft;
+
+                container.addEventListener('mousedown', function(e) {
+                    isDown = true;
+                    startX = e.pageX - container.offsetLeft;
+                    scrollLeft = container.scrollLeft;
+                });
+                container.addEventListener('mouseleave', function() { isDown = false; });
+                container.addEventListener('mouseup', function() { isDown = false; });
+                container.addEventListener('mousemove', function(e) {
+                    if (!isDown) return;
+                    e.preventDefault();
+                    const x = e.pageX - container.offsetLeft;
+                    const walk = (x - startX) * 1.5;
+                    container.scrollLeft = scrollLeft - walk;
+                });
+            });
+        });
+    </script>
 
 </body>
 </html>
