@@ -511,11 +511,11 @@
             max-width: 100%;
         }
 
-        /* CURATED COLLECTION ARTWORK HORIZONTAL SCROLL CONTAINER */
+        /* CURATED COLLECTION ARTWORK HORIZONTAL SCROLL CONTAINER (2X SIZE) */
         .fk-artwork-scroll-container {
             display: flex;
             align-items: center;
-            gap: 12px;
+            gap: 16px;
             flex-wrap: nowrap;
             width: 100%;
             min-width: 0;
@@ -526,8 +526,8 @@
             -webkit-overflow-scrolling: touch;
             scrollbar-width: none;
             -ms-overflow-style: none;
-            margin-bottom: 14px;
-            padding-bottom: 4px;
+            margin-bottom: 18px;
+            padding-bottom: 6px;
             cursor: grab;
             user-select: none;
         }
@@ -545,22 +545,22 @@
         }
 
         .fk-artwork-item {
-            height: 48px;
+            height: 96px;
             width: auto;
-            max-width: 64px;
+            max-width: 128px;
             object-fit: contain;
             display: block;
             border: none;
             background: transparent;
             color: var(--filmkit-text-primary, var(--portal-text));
-            opacity: 0.88;
+            opacity: 0.92;
             transition: opacity 0.2s ease, transform 0.2s ease;
             flex-shrink: 0;
         }
 
         .fk-artwork-item:hover {
             opacity: 1;
-            transform: translateY(-2px);
+            transform: translateY(-3px);
         }
 
         .fk-collection-header-row {
@@ -593,12 +593,12 @@
                 gap: 28px !important;
             }
             .fk-artwork-scroll-container {
-                gap: 8px;
-                margin-bottom: 10px;
+                gap: 12px;
+                margin-bottom: 14px;
             }
             .fk-artwork-item {
-                height: 40px;
-                max-width: 52px;
+                height: 80px;
+                max-width: 104px;
             }
         }
 
@@ -702,24 +702,24 @@
 
             <div class="fk-collection-grid">
                 <div>
-                    <!-- 1. CAMERAS (16 Items Horizontal Scroll) -->
+                    <!-- 1. CAMERAS (16 Authentic FILMKIT Camera WebP Assets) -->
                     <div class="fk-artwork-scroll-container">
-                        <img src="assets/images/collection/cameras/cam_01.svg" alt="35mm Rangefinder Camera" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/cameras/cam_02.svg" alt="Mechanical SLR Camera" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/cameras/cam_03.svg" alt="Medium Format Camera" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/cameras/cam_04.svg" alt="Instant Camera" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/cameras/cam_05.svg" alt="Panoramic Camera" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/cameras/cam_06.svg" alt="Compact Toy Camera" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/cameras/cam_07.svg" alt="Twin Lens Reflex" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/cameras/cam_08.svg" alt="Folding Bellows Camera" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/cameras/cam_09.svg" alt="Half Frame Camera" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/cameras/cam_10.svg" alt="Large Format Monorail" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/cameras/cam_11.svg" alt="Press Field Camera" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/cameras/cam_12.svg" alt="Stereo 3D Dual Lens" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/cameras/cam_13.svg" alt="Subminiature Spy Camera" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/cameras/cam_14.svg" alt="Metal Point &amp; Shoot" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/cameras/cam_15.svg" alt="Electronic SLR" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/cameras/cam_16.svg" alt="Modular System Back" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/cameras/gear_body_classic_35.webp" alt="FILMKIT Classic 35 Camera" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/cameras/gear_body_field_45.webp" alt="FILMKIT Field 45 Camera" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/cameras/gear_body_fisheye_compact.webp" alt="FILMKIT Fisheye Compact Camera" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/cameras/gear_body_folding_35.webp" alt="FILMKIT Folding 35 Camera" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/cameras/gear_body_instant_79.webp" alt="FILMKIT Instant 79 Camera" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/cameras/gear_body_mechanical_slr.webp" alt="FILMKIT Mechanical SLR Camera" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/cameras/gear_body_panorama_65.webp" alt="FILMKIT Panorama 65 Camera" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/cameras/gear_body_pinhole_box.webp" alt="FILMKIT Pinhole Box Camera" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/cameras/gear_body_premium_compact.webp" alt="FILMKIT Premium Compact Camera" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/cameras/gear_body_square_66.webp" alt="FILMKIT Square 66 Camera" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/cameras/gear_body_toy_120.webp" alt="FILMKIT Toy 120 Camera" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/cameras/gear_body_twin_lens.webp" alt="FILMKIT Twin Lens Camera" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/cameras/gear_body_compact_35.webp" alt="FILMKIT Compact 35 Camera" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/cameras/gear_body_half_frame.webp" alt="FILMKIT Half Frame Camera" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/cameras/gear_body_instant_mini.webp" alt="FILMKIT Instant Mini Camera" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/cameras/gear_body_instant_wide.webp" alt="FILMKIT Instant Wide Camera" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
                     </div>
                     <div class="fk-collection-header-row">
                         <h3 style="font-size: 18px; font-weight: 600; color: var(--filmkit-text-primary, var(--portal-text));" data-i18n="editorial.camTitle">24 Cameras</h3>
@@ -728,32 +728,32 @@
                     <p style="font-size: 14px; color: var(--filmkit-text-secondary, var(--portal-muted)); line-height: 1.5;" data-i18n="editorial.camBody">Explore classic 35mm rangefinders, mechanical SLRs, medium format, instant, panoramic, compact, and experimental camera designs.</p>
                 </div>
                 <div>
-                    <!-- 2. LENSES (24 Items Horizontal Scroll) -->
+                    <!-- 2. LENSES (24 Authentic FILMKIT Lens WebP Assets) -->
                     <div class="fk-artwork-scroll-container">
-                        <img src="assets/images/collection/lenses/lens_01.svg" alt="Classic Prime 50mm" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/lenses/lens_02.svg" alt="Wide Angle 28mm" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/lenses/lens_03.svg" alt="Telephoto 85mm" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/lenses/lens_04.svg" alt="Soft Focus Lens" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/lenses/lens_05.svg" alt="Swirly Bokeh Lens" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/lenses/lens_06.svg" alt="Fisheye 180 Lens" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/lenses/lens_07.svg" alt="Toy Glass Lens" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/lenses/lens_08.svg" alt="Pinhole Lens" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/lenses/lens_09.svg" alt="Optical Lens 09" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/lenses/lens_10.svg" alt="Optical Lens 10" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/lenses/lens_11.svg" alt="Optical Lens 11" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/lenses/lens_12.svg" alt="Optical Lens 12" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/lenses/lens_13.svg" alt="Optical Lens 13" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/lenses/lens_14.svg" alt="Optical Lens 14" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/lenses/lens_15.svg" alt="Optical Lens 15" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/lenses/lens_16.svg" alt="Optical Lens 16" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/lenses/lens_17.svg" alt="Optical Lens 17" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/lenses/lens_18.svg" alt="Optical Lens 18" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/lenses/lens_19.svg" alt="Optical Lens 19" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/lenses/lens_20.svg" alt="Optical Lens 20" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/lenses/lens_21.svg" alt="Optical Lens 21" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/lenses/lens_22.svg" alt="Optical Lens 22" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/lenses/lens_23.svg" alt="Optical Lens 23" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/lenses/lens_24.svg" alt="Optical Lens 24" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/gear_lens_50mm.webp" alt="FILMKIT 50mm Lens" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/gear_lens_builtin_twin_80.webp" alt="FILMKIT Built-in Twin 80 Lens" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/gear_lens_dream_50.webp" alt="FILMKIT Dream 50 Lens" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/gear_lens_fisheye_8.webp" alt="FILMKIT Fisheye 8 Lens" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/gear_lens_pinhole.webp" alt="FILMKIT Pinhole Lens" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/gear_lens_soft_85.webp" alt="FILMKIT Soft 85 Lens" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/gear_lens_swirl_58.webp" alt="FILMKIT Swirl 58 Lens" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/gear_lens_tele_200.webp" alt="FILMKIT Tele 200 Lens" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/gear_lens_toy_32.webp" alt="FILMKIT Toy 32 Lens" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/gear_lens_ultra_14.webp" alt="FILMKIT Ultra 14 Lens" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/gear_lens_vortex_35.webp" alt="FILMKIT Vortex 35 Lens" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/gear_lens_zoom_28_70.webp" alt="FILMKIT Zoom 28-70 Lens" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/gear_lens_24mm.webp" alt="FILMKIT 24mm Lens" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/gear_lens_35mm.webp" alt="FILMKIT 35mm Lens" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/gear_lens_85mm.webp" alt="FILMKIT 85mm Lens" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/gear_lens_classic_45.webp" alt="FILMKIT Classic 45 Lens" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/gear_lens_classic_50.webp" alt="FILMKIT Classic 50 Lens" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/gear_lens_compact_38.webp" alt="FILMKIT Compact 38 Lens" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/gear_lens_fisheye.webp" alt="FILMKIT Fisheye Lens" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/gear_lens_portrait_105.webp" alt="FILMKIT Portrait 105 Lens" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/gear_lens_retro_28.webp" alt="FILMKIT Retro 28 Lens" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/gear_lens_tele_135.webp" alt="FILMKIT Tele 135 Lens" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/gear_lens_vintage_35.webp" alt="FILMKIT Vintage 35 Lens" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/lenses/gear_lens_wide_28.webp" alt="FILMKIT Wide 28 Lens" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
                     </div>
                     <div class="fk-collection-header-row">
                         <h3 style="font-size: 18px; font-weight: 600; color: var(--filmkit-text-primary, var(--portal-text));" data-i18n="editorial.lensTitle">64 Lenses</h3>
@@ -762,40 +762,40 @@
                     <p style="font-size: 14px; color: var(--filmkit-text-secondary, var(--portal-muted)); line-height: 1.5;" data-i18n="editorial.lensBody">Discover classic primes, wide-angle lenses, telephoto lenses, dreamy soft focus, swirly bokeh, fisheye distortion, toy optics, and pinhole photography.</p>
                 </div>
                 <div>
-                    <!-- 3. FILMS (32 Items Horizontal Scroll) -->
+                    <!-- 3. FILMS (32 Authentic FILMKIT Film Canister WebP Assets) -->
                     <div class="fk-artwork-scroll-container">
-                        <img src="assets/images/collection/films/roll_kodak_portra_400.webp" alt="FILMKIT Kodak Portra 400 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/films/roll_cinestill_800t.webp" alt="FILMKIT CineStill 800T Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/films/roll_kodak_gold_200.webp" alt="FILMKIT Kodak Gold 200 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/films/roll_fuji_superia_400.webp" alt="FILMKIT Fuji Superia 400 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/films/roll_ilford_delta_hp5_400.webp" alt="FILMKIT Ilford HP5 400 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/films/roll_kodak_tri_x_400.webp" alt="FILMKIT Kodak Tri-X 400 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/films/roll_agfa_vista_200.webp" alt="FILMKIT Agfa Vista 200 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/films/roll_kodak_ektar_100.webp" alt="FILMKIT Kodak Ektar 100 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/films/roll_lomography_800.webp" alt="FILMKIT Lomography 800 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/films/roll_polaroid_690.webp" alt="FILMKIT Polaroid 690 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/films/roll_agfa_precisa_100.webp" alt="FILMKIT Agfa Precisa 100 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/films/roll_fuji_provia_100.webp" alt="FILMKIT Fuji Provia 100 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/films/roll_fuji_velvia_50.webp" alt="FILMKIT Fuji Velvia 50 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/films/roll_kodak_kodachrome_64.webp" alt="FILMKIT Kodak Kodachrome 64 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/films/roll_kodak_tmax_400.webp" alt="FILMKIT Kodak T-Max 400 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/films/roll_ilford_delta_100.webp" alt="FILMKIT Ilford Delta 100 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/films/roll_agfa_apx_100.webp" alt="FILMKIT Agfa APX 100 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/films/roll_fuji_astia_100f.webp" alt="FILMKIT Fuji Astia 100F Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/films/roll_fuji_reala500d.webp" alt="FILMKIT Fuji Reala 500D Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/films/roll_fuji_sensia_100.webp" alt="FILMKIT Fuji Sensia 100 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/films/roll_ilford_fp4_plus_125.webp" alt="FILMKIT Ilford FP4 Plus 125 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/films/roll_ilford_xp2.webp" alt="FILMKIT Ilford XP2 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/films/roll_kodak_color_plus_200.webp" alt="FILMKIT Kodak ColorPlus 200 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/films/roll_kodak_ektachrome.webp" alt="FILMKIT Kodak Ektachrome Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/films/roll_kodak_portra_160.webp" alt="FILMKIT Kodak Portra 160 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/films/roll_kodak_portra_800.webp" alt="FILMKIT Kodak Portra 800 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/films/roll_kodak_ultramax_400.webp" alt="FILMKIT Kodak UltraMax 400 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/films/roll_kodak_vision3.webp" alt="FILMKIT Kodak Vision3 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/films/roll_lomography_negative_400.webp" alt="FILMKIT Lomography Negative 400 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/films/roll_lomography_redscale_100.webp" alt="FILMKIT Lomography Redscale 100 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/films/roll_polaroid_667_bw.webp" alt="FILMKIT Polaroid 667 B&amp;W Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/films/roll_rollei_retro_80s.webp" alt="FILMKIT Rollei Retro 80s Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/gear_film_solaris_200.webp" alt="FILMKIT Solaris 200 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/gear_film_chroma_100.webp" alt="FILMKIT Chroma 100 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/gear_film_cobalt_800t.webp" alt="FILMKIT Cobalt 800T Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/gear_film_cyanotype_12.webp" alt="FILMKIT Cyanotype 12 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/gear_film_expired_1998.webp" alt="FILMKIT Expired 1998 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/gear_film_instant_cream.webp" alt="FILMKIT Instant Cream Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/gear_film_matinee_500t.webp" alt="FILMKIT Matinee 500T Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/gear_film_noir_1600.webp" alt="FILMKIT Noir 1600 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/gear_film_purple_400.webp" alt="FILMKIT Purple 400 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/gear_film_silver_400.webp" alt="FILMKIT Silver 400 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/gear_film_velvet_400.webp" alt="FILMKIT Velvet 400 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/gear_film_vivid_50.webp" alt="FILMKIT Vivid 50 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/gear_film_aerochrome_400.webp" alt="FILMKIT Aerochrome 400 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/gear_film_amber_400.webp" alt="FILMKIT Amber 400 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/gear_film_amber_800.webp" alt="FILMKIT Amber 800 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/gear_film_archive_200d.webp" alt="FILMKIT Archive 200D Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/gear_film_atelier_400.webp" alt="FILMKIT Atelier 400 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/gear_film_aurora_200.webp" alt="FILMKIT Aurora 200 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/gear_film_autochrome_10.webp" alt="FILMKIT Autochrome 10 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/gear_film_bleach_250.webp" alt="FILMKIT Bleach 250 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/gear_film_cedar_200.webp" alt="FILMKIT Cedar 200 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/gear_film_charcoal_400.webp" alt="FILMKIT Charcoal 400 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/gear_film_chroma_pro_100.webp" alt="FILMKIT Chroma Pro 100 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/gear_film_coastal_400.webp" alt="FILMKIT Coastal 400 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/gear_film_daguerre_25.webp" alt="FILMKIT Daguerre 25 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/gear_film_delta_100.webp" alt="FILMKIT Delta 100 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/gear_film_editorial_400.webp" alt="FILMKIT Editorial 400 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/gear_film_instant_indigo.webp" alt="FILMKIT Instant Indigo Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/gear_film_nocturne_800t.webp" alt="FILMKIT Nocturne 800T Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/gear_film_pan_400.webp" alt="FILMKIT Pan 400 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/gear_film_silk_400.webp" alt="FILMKIT Silk 400 Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/films/gear_film_tungsten_320t.webp" alt="FILMKIT Tungsten 320T Film Roll" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
                     </div>
                     <div class="fk-collection-header-row">
                         <h3 style="font-size: 18px; font-weight: 600; color: var(--filmkit-text-primary, var(--portal-text));" data-i18n="editorial.filmTitle">100 Films</h3>
@@ -804,28 +804,28 @@
                     <p style="font-size: 14px; color: var(--filmkit-text-secondary, var(--portal-muted)); line-height: 1.5;" data-i18n="editorial.filmBody">Explore film simulations with natural colors, cinematic tones, nostalgic palettes, expressive colors, and classic black-and-white photography.</p>
                 </div>
                 <div>
-                    <!-- 4. FILTERS (20 Items Horizontal Scroll) -->
+                    <!-- 4. FILTERS (20 Authentic FILMKIT Optical Filter WebP Assets) -->
                     <div class="fk-artwork-scroll-container">
-                        <img src="assets/images/collection/filters/filter_01.svg" alt="Black Mist Filter" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/filters/filter_02.svg" alt="Soft Diffusion Filter" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/filters/filter_03.svg" alt="Starburst Filter" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/filters/filter_04.svg" alt="Warm Amber Filter" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/filters/filter_05.svg" alt="Cool Blue Filter" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/filters/filter_06.svg" alt="Prism Refraction Filter" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/filters/filter_07.svg" alt="Polarizer Filter" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/filters/filter_08.svg" alt="Color Gradient Filter" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/filters/filter_09.svg" alt="Optical Filter 09" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/filters/filter_10.svg" alt="Optical Filter 10" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/filters/filter_11.svg" alt="Optical Filter 11" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/filters/filter_12.svg" alt="Optical Filter 12" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/filters/filter_13.svg" alt="Optical Filter 13" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/filters/filter_14.svg" alt="Optical Filter 14" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/filters/filter_15.svg" alt="Optical Filter 15" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/filters/filter_16.svg" alt="Optical Filter 16" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/filters/filter_17.svg" alt="Optical Filter 17" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/filters/filter_18.svg" alt="Optical Filter 18" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/filters/filter_19.svg" alt="Optical Filter 19" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
-                        <img src="assets/images/collection/filters/filter_20.svg" alt="Optical Filter 20" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/filters/gear_filter_black_mist_1_4.webp" alt="FILMKIT Black Mist 1/4 Filter" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/filters/gear_filter_bw_red.webp" alt="FILMKIT B&amp;W Red Filter" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/filters/gear_filter_color_cyan.webp" alt="FILMKIT Cyan Filter" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/filters/gear_filter_color_lavender.webp" alt="FILMKIT Lavender Filter" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/filters/gear_filter_color_rose.webp" alt="FILMKIT Rose Filter" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/filters/gear_filter_cool_80a.webp" alt="FILMKIT Cool 80A Filter" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/filters/gear_filter_soft_focus_dream.webp" alt="FILMKIT Soft Focus Dream Filter" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/filters/gear_filter_star_4pt.webp" alt="FILMKIT Star 4-Pt Filter" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/filters/gear_filter_star_8pt.webp" alt="FILMKIT Star 8-Pt Filter" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/filters/gear_filter_star_diagonal.webp" alt="FILMKIT Star Diagonal Filter" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/filters/gear_filter_warm_amber.webp" alt="FILMKIT Warm Amber Filter" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/filters/gear_filter_white_mist_1_2.webp" alt="FILMKIT White Mist 1/2 Filter" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/filters/gear_filter_black_mist_1.webp" alt="FILMKIT Black Mist 1 Filter" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/filters/gear_filter_black_mist_1_16.webp" alt="FILMKIT Black Mist 1/16 Filter" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/filters/gear_filter_black_mist_1_8.webp" alt="FILMKIT Black Mist 1/8 Filter" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/filters/gear_filter_bw_green.webp" alt="FILMKIT B&amp;W Green Filter" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/filters/gear_filter_bw_orange.webp" alt="FILMKIT B&amp;W Orange Filter" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/filters/gear_filter_bw_yellow.webp" alt="FILMKIT B&amp;W Yellow Filter" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/filters/gear_filter_cc_cool.webp" alt="FILMKIT Color CC Cool Filter" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
+                        <img src="assets/images/collection/filters/gear_filter_cc_warm.webp" alt="FILMKIT Color CC Warm Filter" class="fk-artwork-item" loading="lazy" width="52" height="42"/>
                     </div>
                     <div class="fk-collection-header-row">
                         <h3 style="font-size: 18px; font-weight: 600; color: var(--filmkit-text-primary, var(--portal-text));" data-i18n="editorial.filterTitle">40 Filters</h3>
