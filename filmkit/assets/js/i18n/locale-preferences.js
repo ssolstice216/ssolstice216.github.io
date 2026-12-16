@@ -28,7 +28,21 @@
         return DEFAULT_LOCALE;
     }
 
+    function getPathLocale() {
+        try {
+            const path = window.location.pathname;
+            const match = path.match(/\/filmkit\/([a-z]{2}(?:-[a-z]{2})?)\//i);
+            if (match && match[1] && root.LocaleRegistry) {
+                return root.LocaleRegistry.normalizeLocale(match[1]);
+            }
+        } catch (e) {}
+        return null;
+    }
+
     function getSavedLocale() {
+        const pathLocale = getPathLocale();
+        if (pathLocale) return pathLocale;
+
         const urlLocale = getURLParamLocale();
         if (urlLocale) return urlLocale;
 

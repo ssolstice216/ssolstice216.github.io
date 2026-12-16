@@ -39,7 +39,16 @@
   --filmkit-font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 }
 
-/* NON-LATIN HEADLINE REFINEMENT (REMOVE UNNATURAL FORCED UPPERCASE) */
+/* HEADLINE LINE-HEIGHT & DIACRITIC SPACING REFINEMENTS */
+.filmkit-headline, .fk-headline {
+  line-height: 1.22 !important;
+}
+
+:lang(vi) .filmkit-headline, :lang(vi) .fk-headline {
+  line-height: 1.25 !important;
+}
+
+/* NON-LATIN HEADLINE REFINEMENT (REMOVE UNNATURAL FORCED UPPERCASE & ENSURE DIACRITIC SPACING) */
 :lang(ja) .filmkit-headline, :lang(ja) .fk-headline,
 :lang(ko) .filmkit-headline, :lang(ko) .fk-headline,
 :lang(zh) .filmkit-headline, :lang(zh) .fk-headline,
@@ -48,5 +57,5 @@
   text-transform: none !important;
   letter-spacing: 0 !important;
   word-spacing: normal !important;
-  line-height: 1.16 !important;
+  line-height: 1.25 !important;
 }

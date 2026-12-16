@@ -78,6 +78,39 @@
         }
     }
 
+    function syncLanguageSelector(localeCode) {
+        const locales = root.LocaleRegistry ? root.LocaleRegistry.LOCALES : [];
+        const activeLocaleCode = localeCode || (root.LocalizationService ? root.LocalizationService.getCurrentLocale() : null) || (root.LocalePreferences ? root.LocalePreferences.getSavedLocale() : 'en-US');
+        const activeLocale = locales.find(l => l.code === activeLocaleCode || l.slug === activeLocaleCode) || locales[0] || { code: 'en-US', nativeName: 'English (US)' };
+
+        const btn = document.querySelector('.fk-lang-trigger-btn span');
+        if (btn) {
+            btn.textContent = activeLocale.nativeName;
+        }
+
+        document.querySelectorAll('.fk-lang-menu-item').forEach((item, idx) => {
+            const loc = locales[idx];
+            if (loc) {
+                const isSelected = loc.code === activeLocale.code;
+                if (isSelected) {
+                    item.classList.add('selected');
+                    if (!item.querySelector('.fk-lang-check')) {
+                        item.insertAdjacentHTML('beforeend', '<span class="fk-lang-check">✓</span>');
+                    }
+                } else {
+                    item.classList.remove('selected');
+                    const check = item.querySelector('.fk-lang-check');
+                    if (check) check.remove();
+                }
+            }
+        });
+
+        const selectElem = document.getElementById('fk-language-select');
+        if (selectElem) {
+            selectElem.value = activeLocale.code;
+        }
+    }
+
     function closeAllLangMenus() {
         document.querySelectorAll('.fk-lang-menu.open').forEach(m => {
             m.classList.remove('open');
@@ -91,11 +124,19 @@
         if (e.key === 'Escape') closeAllLangMenus();
     });
 
+    window.addEventListener('filmkitLanguageChanged', function(e) {
+        const loc = e.detail ? e.detail.locale : null;
+        syncLanguageSelector(loc);
+    });
+
     window.changeWebsiteLanguage = function(localeCode) {
         if (root.LocalizationService) {
             root.LocalizationService.changeLanguage(localeCode);
         }
     };
 
-    document.addEventListener('DOMContentLoaded', initLanguageSelector);
+    document.addEventListener('DOMContentLoaded', function() {
+        initLanguageSelector();
+        syncLanguageSelector();
+    });
 })(typeof window !== 'undefined' ? window : this);
