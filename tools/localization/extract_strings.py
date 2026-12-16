@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 FILMKIT SEO Phase 02.A.2 Expanded Master String Extraction Script
-Contains complete, verified English master content including 4 FAQ categories & marketing copy.
+Contains complete, verified English master content including 4 FAQ categories, marketing copy & support page strings.
 """
 
 import json
@@ -126,6 +126,44 @@ SOURCE_DICTIONARY = {
         "supportCTA": "Still have questions?",
         "supportSub": "We're here to help. Visit our Support page for assistance with purchases, compatibility, technical issues, and your FILMKIT experience.",
         "contactSupport": "Contact Support ↗"
+    },
+    "supportPage": {
+        "title": "FILMKIT Support",
+        "intro": "Need help with FILMKIT? We're here to help with technical issues, purchases, refunds, and any questions about the app.",
+        "contactTitle": "Contact us",
+        "contactHelp": "For technical issues, questions, or feedback, please contact us directly. When reporting a problem, including the following information will help us understand and resolve it more quickly:",
+        "itemDevice": "Device manufacturer and model",
+        "itemAndroid": "Android version",
+        "itemVersion": "FILMKIT version",
+        "itemDesc": "Description of the issue",
+        "itemSteps": "Steps to reproduce the issue",
+        "itemScreenshots": "Screenshots or screen recordings, if available",
+        "gpaNote": "For purchase or refund inquiries, please include your Google Play order number, which begins with GPA.",
+        "respTitle": "Response times",
+        "respBody": "We aim to respond to support requests within 3 business days.<br/>Purchase and refund inquiries are prioritized, with a target response time of 24 hours.",
+        "purchasesTitle": "Purchases",
+        "purchasesBody": "FILMKIT is a one-time paid application available through Google Play. Your purchase includes access to all features and collections included in the app.",
+        "noSub": "No subscriptions.",
+        "noIap": "No in-app purchases.",
+        "noFees": "No recurring fees.",
+        "paymentsNote": "All payments are processed through Google Play. There is no subscription to manage or cancel.",
+        "reinstallTitle": "Reinstalling FILMKIT",
+        "reinstallBody": "If you have already purchased FILMKIT, you can reinstall it on a compatible Android device using the same Google account, subject to Google Play availability.<br/>You do not need to purchase the app again.<br/>If Google Play asks you to pay again, please check that you are signed in with the Google account used for your original purchase.",
+        "refundsTitle": "Refunds",
+        "refundsBody": "Refund requests are handled in accordance with Google Play policies and applicable consumer protection laws.",
+        "within48Title": "Within 48 hours of purchase",
+        "within48Body": "You may request a refund directly through Google Play. Eligibility depends on the circumstances of your purchase and Google's refund policies.",
+        "refundLink": "Request a Google Play refund ↗",
+        "after48Title": "After 48 hours",
+        "after48Body": "Please contact us directly at filmkitsapp@gmail.com with your Google Play order number (GPA) and a description of the issue.<br/>We review refund requests individually, particularly in cases involving accidental charges, device incompatibility, or technical problems that prevent the app from functioning as intended.",
+        "filmExpTitle": "Understanding the film experience",
+        "filmExpBody": "FILMKIT is designed to recreate the character and imperfections of analog photography. Different combinations of camera bodies, lenses, film stocks, and optical filters produce different visual results.",
+        "compatTitle": "Device compatibility",
+        "compatBody": "FILMKIT uses your device's camera hardware and image processing capabilities. Available camera features, image quality, and processing performance may vary depending on your device, Android version, and hardware capabilities.<br/>If you experience crashes, camera freezes, capture failures, or problems saving photos, please let us know so we can investigate.",
+        "feedbackTitle": "Feedback & suggestions",
+        "feedbackBody": "FILMKIT is built for people who enjoy the character, creativity, and experience of film photography.<br/>We welcome your feedback, feature suggestions, and ideas for new cameras, lenses, films, and creative tools. Your feedback helps shape the future of FILMKIT.",
+        "devTitle": "Developer",
+        "madeInVn": "Made in Vietnam with love."
     },
     "footer": {
         "privacy": "Privacy Policy",
