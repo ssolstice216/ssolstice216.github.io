@@ -101,7 +101,7 @@
         .fk-minimal-container {
             max-width: 1600px;
             margin: 0 auto;
-            padding: 40px 64px;
+            padding: 48px 140px;
             background-color: transparent;
             border: none;
             box-shadow: none;
@@ -112,23 +112,23 @@
 
         @media (min-width: 1441px) {
             .fk-minimal-container {
-                padding: 48px 80px;
+                padding: 64px 220px;
             }
         }
 
         @media (max-width: 1024px) {
             .fk-minimal-container {
-                padding: 24px 32px;
+                padding: 32px 64px;
             }
         }
 
         @media (max-width: 640px) {
             .fk-minimal-container {
-                padding: 16px 20px;
+                padding: 24px 28px;
             }
         }
 
-        /* BRAND IDENTITY SCALE & TOP BAR CONTROLS */
+        /* BRAND IDENTITY SCALE & MINIMAL EDITORIAL TOP BAR CONTROLS */
         .fk-header-brand {
             display: flex;
             align-items: center;
@@ -146,8 +146,110 @@
         .fk-top-controls {
             display: flex;
             align-items: center;
-            gap: 16px;
+            gap: 18px;
             font-size: 13px;
+        }
+
+        #theme-toggle-btn {
+            background: none;
+            border: none;
+            padding: 4px;
+            cursor: pointer;
+            color: var(--filmkit-text-primary, var(--portal-text));
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            transition: opacity 0.2s ease;
+            outline: none;
+        }
+
+        #theme-toggle-btn:hover {
+            opacity: 0.75;
+        }
+
+        .fk-lang-dropdown-wrapper {
+            position: relative;
+            display: inline-block;
+        }
+
+        .fk-lang-trigger-btn {
+            background: none;
+            border: none;
+            padding: 4px 6px;
+            cursor: pointer;
+            color: var(--filmkit-text-primary, var(--portal-text));
+            font-family: var(--filmkit-font-family);
+            font-size: 13px;
+            font-weight: 500;
+            display: inline-flex;
+            align-items: center;
+            transition: opacity 0.2s ease;
+            outline: none;
+        }
+
+        .fk-lang-trigger-btn:hover {
+            opacity: 0.75;
+        }
+
+        .fk-lang-menu {
+            position: absolute;
+            top: 100%;
+            right: 0;
+            margin-top: 6px;
+            min-width: 170px;
+            max-height: 280px;
+            overflow-y: auto;
+            background-color: var(--portal-surface, #ffffff);
+            border: 1px solid var(--portal-border, #e2e8f0);
+            border-radius: 6px;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+            padding: 4px 0;
+            z-index: 999;
+            display: none;
+            flex-direction: column;
+        }
+
+        :lang(ar) .fk-lang-menu {
+            right: auto;
+            left: 0;
+        }
+
+        .fk-lang-menu.open {
+            display: flex;
+        }
+
+        .fk-lang-menu-item {
+            background: none;
+            border: none;
+            padding: 8px 14px;
+            text-align: left;
+            font-family: var(--filmkit-font-family);
+            font-size: 13px;
+            color: var(--filmkit-text-primary, var(--portal-text));
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            transition: background-color 0.15s ease;
+            width: 100%;
+        }
+
+        :lang(ar) .fk-lang-menu-item {
+            text-align: right;
+        }
+
+        .fk-lang-menu-item:hover {
+            background-color: var(--portal-hover, rgba(0, 0, 0, 0.05));
+        }
+
+        .fk-lang-menu-item.selected {
+            font-weight: 600;
+        }
+
+        .fk-lang-check {
+            font-size: 12px;
+            opacity: 0.8;
+            margin-left: 8px;
         }
 
         .fk-brand-icon {
@@ -344,7 +446,7 @@
 <body>
 
     <div class="fk-minimal-container">
-        <!-- BRAND HEADER WITH TOP BAR RIGHT CONTROLS -->
+        <!-- BRAND HEADER WITH MINIMAL EDITORIAL TOP BAR CONTROLS -->
         <header class="fk-header-brand">
             <div class="fk-brand-left">
                 <img src="../icon_filmkit.svg" alt="FILMKIT" class="fk-brand-icon"/>
@@ -353,11 +455,10 @@
                 </div>
             </div>
             <div class="fk-top-controls">
-                <a href="#" id="theme-toggle-btn" style="cursor: pointer; text-decoration: none; font-size: 13px; font-weight: 500;" onclick="ThemeModeService.toggleThemeMode(); return false;">🌙 Dark Mode</a>
-                <span>
-                    <label for="fk-language-select" data-i18n="footer.language" style="margin-right: 4px; font-size: 12px;">Language:</label>
-                    <select id="fk-language-select" class="skin-select" style="font-size: 12px; padding: 3px 8px;"></select>
-                </span>
+                <button type="button" id="theme-toggle-btn" title="Toggle Dark/Light Mode" aria-label="Toggle Dark/Light Mode" onclick="ThemeModeService.toggleThemeMode(); return false;"></button>
+                <div id="fk-language-container">
+                    <select id="fk-language-select" class="skin-select" style="display:none;"></select>
+                </div>
             </div>
         </header>
 

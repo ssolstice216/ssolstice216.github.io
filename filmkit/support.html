@@ -65,7 +65,7 @@
         .fk-info-container {
             max-width: 1600px;
             margin: 0 auto;
-            padding: 40px 64px;
+            padding: 48px 140px;
             background-color: transparent;
             border: none;
             box-shadow: none;
@@ -82,21 +82,20 @@
 
         @media (min-width: 1441px) {
             .fk-info-container {
-                padding: 48px 80px;
+                padding: 64px 220px;
             }
         }
 
         @media (max-width: 1024px) {
             .fk-info-container {
-                padding: 24px 32px;
+                padding: 32px 64px;
             }
         }
 
         @media (max-width: 640px) {
             .fk-info-container {
                 font-size: 14px;
-                padding: 16px 20px;
-            }
+                padding: 24px 28px;
             }
         }
 
@@ -188,7 +187,7 @@
 <body>
 
     <div class="fk-info-container">
-        <!-- BRAND HEADER WITH TOP BAR RIGHT CONTROLS -->
+        <!-- BRAND HEADER WITH MINIMAL EDITORIAL TOP BAR CONTROLS -->
         <header class="fk-header-brand" style="display: flex; align-items: center; justify-content: space-between;">
             <div style="display: flex; align-items: center; gap: 14px;">
                 <img src="../icon_filmkit.svg" alt="FILMKIT" class="fk-brand-icon"/>
@@ -196,12 +195,11 @@
                     <div class="fk-brand-title">FILMKIT</div>
                 </div>
             </div>
-            <div style="display: flex; align-items: center; gap: 14px; font-size: 13px;">
-                <a href="#" id="theme-toggle-btn" style="cursor: pointer; text-decoration: none; font-size: 13px; font-weight: 500;" onclick="ThemeModeService.toggleThemeMode(); return false;">🌙 Dark Mode</a>
-                <span>
-                    <label for="fk-language-select" data-i18n="footer.language" style="margin-right: 4px; font-size: 12px;">Language:</label>
-                    <select id="fk-language-select" class="skin-select" style="font-size: 12px; padding: 3px 8px;"></select>
-                </span>
+            <div class="fk-top-controls" style="display: flex; align-items: center; gap: 18px; font-size: 13px;">
+                <button type="button" id="theme-toggle-btn" title="Toggle Dark/Light Mode" aria-label="Toggle Dark/Light Mode" onclick="ThemeModeService.toggleThemeMode(); return false;"></button>
+                <div id="fk-language-container">
+                    <select id="fk-language-select" class="skin-select" style="display:none;"></select>
+                </div>
             </div>
         </header>
 
