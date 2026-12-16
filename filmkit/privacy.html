@@ -43,10 +43,10 @@
     <script src="../assets/js/core/theme-mode-service.js"></script>
 
     <style>
-        .fk-info-container {
+        .fk-minimal-container {
             max-width: 1600px;
             margin: 0 auto;
-            padding: 48px 140px;
+            padding: 40px 48px;
             background-color: transparent;
             border: none;
             box-shadow: none;
@@ -57,26 +57,30 @@
             word-break: break-word;
         }
 
-        .fk-info-container main p, .fk-info-container main ul {
+        .fk-minimal-container main {
+            max-width: 900px;
+        }
+
+        .fk-minimal-container main p, .fk-minimal-container main ul {
             max-width: 72ch;
         }
 
         @media (min-width: 1441px) {
-            .fk-info-container {
-                padding: 64px 220px;
+            .fk-minimal-container {
+                padding: 48px 64px;
             }
         }
 
         @media (max-width: 1024px) {
-            .fk-info-container {
-                padding: 32px 64px;
+            .fk-minimal-container {
+                padding: 32px 32px;
             }
         }
 
         @media (max-width: 640px) {
-            .fk-info-container {
+            .fk-minimal-container {
                 font-size: 14px;
-                padding: 24px 28px;
+                padding: 24px 20px;
             }
         }
 
@@ -210,7 +214,7 @@
 </head>
 <body>
 
-    <div class="fk-info-container">
+    <div class="fk-minimal-container">
         <!-- BRAND HEADER WITH MINIMAL EDITORIAL TOP BAR CONTROLS -->
         <header class="fk-header-brand">
             <div class="fk-brand-left">
