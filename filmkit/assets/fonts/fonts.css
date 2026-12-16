@@ -1,7 +1,52 @@
-/* PLUS JAKARTA SANS FONT DEFINITION (JAPANESE MODERN TYPOGRAPHY) */
+/* PLUS JAKARTA SANS & MULTILINGUAL TYPOGRAPHY STACK */
 
 @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
 
 :root {
+  --filmkit-font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* LANGUAGE-SPECIFIC FONT STACKS & TYPOGRAPHY REFINEMENTS */
+:lang(vi) {
+  --filmkit-font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+:lang(ja) {
+  --filmkit-font-family: 'Plus Jakarta Sans', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Meiryo', sans-serif;
+}
+
+:lang(ko) {
+  --filmkit-font-family: 'Plus Jakarta Sans', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+}
+
+:lang(zh-Hans), :lang(zh-CN) {
+  --filmkit-font-family: 'Plus Jakarta Sans', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', 'Microsoft YaHei', sans-serif;
+}
+
+:lang(zh-Hant), :lang(zh-TW) {
+  --filmkit-font-family: 'Plus Jakarta Sans', 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif;
+}
+
+:lang(th) {
+  --filmkit-font-family: 'Plus Jakarta Sans', 'Sarabun', 'Thonburi', 'Noto Sans Thai', sans-serif;
+}
+
+:lang(ar) {
+  --filmkit-font-family: 'Plus Jakarta Sans', 'SF Arabic', 'Amiri', 'Noto Sans Arabic', 'Segoe UI', sans-serif;
+}
+
+:lang(ru) {
   --filmkit-font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* NON-LATIN HEADLINE REFINEMENT (REMOVE UNNATURAL FORCED UPPERCASE) */
+:lang(ja) .filmkit-headline, :lang(ja) .fk-headline,
+:lang(ko) .filmkit-headline, :lang(ko) .fk-headline,
+:lang(zh) .filmkit-headline, :lang(zh) .fk-headline,
+:lang(th) .filmkit-headline, :lang(th) .fk-headline,
+:lang(ar) .filmkit-headline, :lang(ar) .fk-headline {
+  text-transform: none !important;
+  letter-spacing: 0 !important;
+  word-spacing: normal !important;
+  line-height: 1.16 !important;
 }

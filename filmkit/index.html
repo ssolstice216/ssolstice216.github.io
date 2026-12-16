@@ -99,18 +99,32 @@
 
     <style>
         .fk-minimal-container {
-            max-width: 1080px;
+            max-width: 1600px;
             margin: 0 auto;
-            padding: 36px 32px;
+            padding: 40px 64px;
             background-color: transparent;
             border: none;
             box-shadow: none;
             font-family: var(--filmkit-font-family) !important;
+            overflow-wrap: break-word;
+            word-break: break-word;
         }
 
-        @media (max-width: 768px) {
+        @media (min-width: 1441px) {
             .fk-minimal-container {
-                padding: 20px 18px;
+                padding: 48px 80px;
+            }
+        }
+
+        @media (max-width: 1024px) {
+            .fk-minimal-container {
+                padding: 24px 32px;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .fk-minimal-container {
+                padding: 16px 20px;
             }
         }
 
@@ -190,7 +204,7 @@
             letter-spacing: -0.005em;
             margin-bottom: 10px;
             line-height: 1.5;
-            max-width: 640px;
+            max-width: 72ch;
         }
 
         @media (max-width: 768px) {
@@ -378,14 +392,14 @@
             <h2 class="fk-section-h2" style="font-size: 28px; font-weight: 600; color: var(--filmkit-text-primary, var(--portal-text)); letter-spacing: -0.02em; margin-bottom: 14px;" data-i18n="editorial.sec1Title">
                 Your entire analog world.
             </h2>
-            <p style="font-size: 16px; color: var(--filmkit-text-secondary, var(--portal-muted)); line-height: 1.6; max-width: 680px; margin-bottom: 36px;" data-i18n="editorial.sec1Body">
+            <p style="font-size: 16px; color: var(--filmkit-text-secondary, var(--portal-muted)); line-height: 1.6; max-width: 72ch; margin-bottom: 36px;" data-i18n="editorial.sec1Body">
                 FILMKIT brings the spirit of analog photography into your pocket. A modular film camera, a collection of vintage-inspired optics, a library of film simulations, and a personal darkroom — all in one Android app. Build your own camera, discover your favorite combinations, and experience a photographic look that is entirely your own.
             </p>
 
             <h2 class="fk-section-h2" style="font-size: 28px; font-weight: 600; color: var(--filmkit-text-primary, var(--portal-text)); letter-spacing: -0.02em; margin-bottom: 14px;" data-i18n="editorial.sec2Title">
                 Build your camera before you shoot.
             </h2>
-            <p style="font-size: 16px; color: var(--filmkit-text-secondary, var(--portal-muted)); line-height: 1.6; max-width: 680px; margin-bottom: 24px;" data-i18n="editorial.sec2Body">
+            <p style="font-size: 16px; color: var(--filmkit-text-secondary, var(--portal-muted)); line-height: 1.6; max-width: 72ch; margin-bottom: 24px;" data-i18n="editorial.sec2Body">
                 Every camera, lens, film, and filter combination has its own character. Explore the collection, build your camera, and see your creative choices come to life in the viewfinder.
             </p>
 
@@ -429,7 +443,7 @@
             <h2 class="fk-section-h2" style="font-size: 28px; font-weight: 600; color: var(--filmkit-text-primary, var(--portal-text)); letter-spacing: -0.02em; margin-bottom: 14px;" data-i18n="editorial.purchTitle">
                 One purchase. Yours forever.
             </h2>
-            <p style="font-size: 16px; color: var(--filmkit-text-secondary, var(--portal-muted)); line-height: 1.6; max-width: 680px; margin-bottom: 16px;" data-i18n="editorial.purchBody">
+            <p style="font-size: 16px; color: var(--filmkit-text-secondary, var(--portal-muted)); line-height: 1.6; max-width: 72ch; margin-bottom: 16px;" data-i18n="editorial.purchBody">
                 All 24 cameras. All 64 lenses. All 100 films. All 40 filters. The entire collection, included in one purchase. No ads. No subscriptions. No in-app purchases. Just you, your camera, and endless creative possibilities.
             </p>
             <p style="font-size: 15px; font-weight: 500; color: var(--filmkit-text-primary, var(--portal-text)); font-style: italic; margin-bottom: 36px;" data-i18n="editorial.tagline">

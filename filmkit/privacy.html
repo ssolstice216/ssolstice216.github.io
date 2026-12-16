@@ -62,22 +62,41 @@
 
     <style>
         .fk-info-container {
-            max-width: 840px;
+            max-width: 1600px;
             margin: 0 auto;
-            padding: 32px 24px;
+            padding: 40px 64px;
             background-color: transparent;
             border: none;
             box-shadow: none;
             font-family: var(--filmkit-font-family) !important;
             font-size: 15px;
             line-height: 1.7;
+            overflow-wrap: break-word;
+            word-break: break-word;
+        }
+
+        .fk-info-container main p, .fk-info-container main ul {
+            max-width: 72ch;
+        }
+
+        @media (min-width: 1441px) {
+            .fk-info-container {
+                padding: 48px 80px;
+            }
+        }
+
+        @media (max-width: 1024px) {
+            .fk-info-container {
+                padding: 24px 32px;
+            }
         }
 
         @media (max-width: 640px) {
             .fk-info-container {
                 font-size: 14px;
-                padding: 20px 16px;
+                padding: 16px 20px;
             }
+        }
         }
 
         .fk-header-brand {
